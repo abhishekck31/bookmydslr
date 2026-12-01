@@ -25,6 +25,8 @@ const nextConfig = {
   // Render <title>, description and canonical into <head> for every client.
   // By default Next 15 streams metadata into <body> for dynamic routes.
   htmlLimitedBots: /.*/,
+  // Up to 4 API attempts x 25s per page while prerendering (default limit is 60s).
+  staticPageGenerationTimeout: 180,
   async redirects() {
     const permanent = (source, destination) => ({ source, destination, permanent: true })
     return [

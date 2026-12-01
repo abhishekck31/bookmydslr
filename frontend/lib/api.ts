@@ -43,7 +43,8 @@ function shouldThrowOnFailure(): boolean {
     return typeof window === "undefined";
 }
 
-const REQUEST_TIMEOUT_MS = 12_000;
+// PythonAnywhere can take ~15s for the full product list; 12s made deploys fail.
+const REQUEST_TIMEOUT_MS = 25_000;
 const RETRY_DELAY_MS = 800;
 
 function resolveUrl(endpoint: string): string {

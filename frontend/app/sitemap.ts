@@ -4,6 +4,9 @@ import { marketingLandingPages } from "@/data/seo/landing-pages"
 import { PUBLISHED_LOCALITIES, localityPath } from "@/data/seo/localities"
 import { siteConfig } from "@/lib/seo/site"
 
+// Built on request, not at deploy: a slow product API must not fail the whole build.
+export const dynamic = "force-dynamic"
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticPages: MetadataRoute.Sitemap = [
     "",
