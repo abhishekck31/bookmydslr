@@ -96,7 +96,7 @@ export function CategoryProductsClient({ products, categoryTitle, globalSettings
     return (
         <div className="container py-8">
             <div className="mb-6">
-                <Link href="/products" className="flex items-center text-amber-500 hover:text-amber-600 mb-4">
+                <Link href="/rental-equipment" className="flex items-center text-amber-500 hover:text-amber-600 mb-4">
                     <ArrowLeft className="h-4 w-4 mr-1" /> Back to All Products
                 </Link>
                 <h1 className="text-3xl font-bold">{categoryTitle}</h1>

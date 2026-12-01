@@ -240,7 +240,7 @@ Delivery Method: ${deliveryInfo.deliveryMethod === "standard" ? "Standard Delive
                 <h3 className="text-lg font-medium mb-2">Your cart is empty</h3>
                 <p className="text-gray-600 mb-4">Looks like you haven't added any items to your cart yet.</p>
                 <Button asChild className="bg-gradient-to-r from-amber-500 to-yellow-300 text-black">
-                  <a href="/products">Browse Products</a>
+                  <a href="/rental-equipment">Browse Products</a>
                 </Button>
               </div>
             ) : (

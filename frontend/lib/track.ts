@@ -91,3 +91,19 @@ export function trackWhatsAppClick(event: ClickEvent): void {
     // tracking must never break the site
   }
 }
+
+/**
+ * Tap on a tel: link. GTM/GA4 only — calls are counted as `phone_call_click`
+ * so they can be compared with `whatsapp_click` in GA4.
+ */
+export function trackCallClick(placement: "header" | "mobile_bar" | "other" = "other"): void {
+  try {
+    if (typeof window === "undefined") return
+    const params = { event_category: "engagement", event_label: placement, call_placement: placement }
+    if (typeof window.gtag === "function") window.gtag("event", "phone_call_click", params)
+    window.dataLayer = window.dataLayer || []
+    window.dataLayer.push({ event: "phone_call_click", ...params })
+  } catch {
+    // Never block the call.
+  }
+}

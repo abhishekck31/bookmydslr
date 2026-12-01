@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils"
 import { pad2, whatsappLink, DEFAULT_WHATSAPP_MESSAGE } from "@/lib/film"
 import { useCart } from "@/components/cart-provider"
 import { WhatsAppIcon } from "./primitives"
-import { trackWhatsAppClick } from "@/lib/track"
+import { trackCallClick, trackWhatsAppClick } from "@/lib/track"
 
 /** Fixed bottom bar on small screens. Pages can render their own variant (PDP, cart). */
 export function MobileStickyBar({
@@ -35,6 +35,7 @@ export function MobileStickyBar({
         </Link>
         <a
           href={`tel:${siteConfig.phone}`}
+          onClick={() => trackCallClick("mobile_bar")}
           className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-border-strong text-foreground"
           aria-label={`Call ${siteConfig.phoneDisplay}`}
         >

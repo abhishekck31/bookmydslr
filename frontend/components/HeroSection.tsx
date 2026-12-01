@@ -34,7 +34,7 @@ export default function HeroSection() {
               transition={{ duration: 0.5, delay: 0.2 }}
             >
               <Button asChild size="lg" className="bg-white text-amber-600 hover:bg-gray-100">
-                <Link href="/products">Browse Equipment</Link>
+                <Link href="/rental-equipment">Browse Equipment</Link>
               </Button>
               <Button asChild size="lg" variant="outline" className="bg-white text-amber-600 hover:bg-gray-100">
                 <Link href="/how-it-works">How It Works</Link>

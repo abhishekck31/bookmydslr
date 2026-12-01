@@ -24,6 +24,8 @@ export interface ProductFilterRule {
   brandIncludes?: string[]
   categoryIncludes?: string[]
   nameIncludes?: string[]
+  /** Drop products whose name contains any of these (e.g. lenses on a body-only page). */
+  nameExcludes?: string[]
 }
 
 export interface MarketingLandingPageConfig {

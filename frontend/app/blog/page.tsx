@@ -16,6 +16,9 @@ export const metadata = buildMetadata({
   description:
     "Explore the SEO content roadmap for camera rentals, lenses, filmmaking gear, and creator-focused search demand in Bangalore.",
   path: "/blog",
+  // This is an internal content plan, not articles. Keep it out of Google
+  // until real posts exist (0 clicks from 2,033 impressions).
+  noIndex: true,
   keywords: [
     "camera rental blog",
     "DSLR vs mirrorless",

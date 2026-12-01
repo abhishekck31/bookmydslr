@@ -3,7 +3,8 @@ import { fetchCategories, fetchProducts } from "@/lib/api"
 import { ProductBrowser } from "@/components/film/product-browser"
 import { JsonLd } from "@/components/seo/json-ld"
 import { SeoContent } from "@/components/seo/seo-content"
-import { buildMetadata } from "@/lib/seo/metadata"
+import { BRAND_SUFFIX, buildMetadata, cleanCategoryName, fitDescription, fitTitle, withContact } from "@/lib/seo/metadata"
+import { formatINR } from "@/lib/film"
 import {
   buildBreadcrumbSchema,
   buildCollectionPageSchema,
@@ -13,6 +14,7 @@ import {
   buildCategoryLinks,
   buildCollectionFaqs,
   buildCollectionSections,
+  fromPrice,
 } from "@/lib/seo/page-content"
 
 export const revalidate = 300
@@ -35,13 +37,27 @@ export async function generateMetadata({
     })
   }
 
+  const products = (await fetchProducts()).filter((p) => p.category?.slug === category.slug)
+  const name = cleanCategoryName(category.name)
+  const from = fromPrice(products)
+  const rate = from ? formatINR(from) : null
   return buildMetadata({
-    title: `${category.name} Rental Bangalore | Book My DSLR`,
-    description: `Rent ${category.name.toLowerCase()} in Bangalore with fast support, flexible plans, and verified gear from Book My DSLR.`,
+    title: fitTitle(
+      rate && `${name} on Rent in Bangalore from ${rate}/day${BRAND_SUFFIX}`,
+      rate && `${name} Rental Bangalore from ${rate}/day${BRAND_SUFFIX}`,
+      rate && `${name} Rental Bangalore from ${rate}/day`,
+      rate && `${name} on Rent from ${rate}/day${BRAND_SUFFIX}`,
+      `${name} Rental Bangalore${BRAND_SUFFIX}`,
+    ),
+    description: fitDescription(
+      withContact(`Rent ${name} in Bangalore${rate ? ` from ${rate}/day` : ""}: ${products.length} ${products.length === 1 ? "item" : "items"} with live rates. Pickup in Kalyan Nagar or delivery.`),
+      withContact(`Rent ${name} in Bangalore${rate ? ` from ${rate}/day` : ""}. Pickup in Kalyan Nagar or delivery.`),
+      withContact(`${name} on rent in Bangalore${rate ? ` from ${rate}/day` : ""}. Pickup or delivery.`),
+    ),
     path: `/rental-equipment/${category.slug}`,
     keywords: [
-      `${category.name} rental Bangalore`,
-      `${category.name.toLowerCase()} on rent Bangalore`,
+      `${name} rental Bangalore`,
+      `${name.toLowerCase()} on rent Bangalore`,
       "camera rental Bangalore",
     ],
   })
@@ -69,7 +85,7 @@ export default async function CategoryPage({
       <JsonLd
         data={[
           buildCollectionPageSchema({
-            name: `${category.name} Rental Bangalore | Book My DSLR`,
+            name: `${cleanCategoryName(category.name)} Rental Bangalore | Book My DSLR`,
             description: `Rent ${category.name.toLowerCase()} in Bangalore with live inventory and local support.`,
             path: `/rental-equipment/${category.slug}`,
           }),
@@ -97,11 +113,11 @@ export default async function CategoryPage({
 
       <SeoContent
         eyebrow="The long read"
-        title={`${category.name} rentals in Bangalore`}
-        intro={`This category page is optimized to help Book My DSLR rank for ${category.name.toLowerCase()} rental searches in Bangalore while still giving ready-to-book users direct access to inventory.`}
+        title={`${cleanCategoryName(category.name)} rentals in Bangalore`}
+        intro="How renting works, pickup and delivery, and what to add to your kit."
         sections={buildCollectionSections({
-          title: category.name,
-          categoryLabel: `${category.name.toLowerCase()} rental Bangalore`,
+          title: cleanCategoryName(category.name),
+          categoryLabel: cleanCategoryName(category.name),
           audience: "photographers, filmmakers, creators, and production teams",
         })}
         faqs={faqs}

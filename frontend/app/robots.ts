@@ -18,7 +18,6 @@ export default function robots(): MetadataRoute.Robots {
           "/services",
           "/contact",
           "/how-it-works",
-          "/blog",
         ],
         disallow: [
           "/admin/",

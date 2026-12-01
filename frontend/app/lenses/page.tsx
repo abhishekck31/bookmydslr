@@ -1,30 +1,44 @@
 import { fetchCategories, fetchProducts } from "@/lib/api"
+import { groupOf, formatINR } from "@/lib/film"
 import { ProductBrowser } from "@/components/film/product-browser"
 import { JsonLd } from "@/components/seo/json-ld"
 import { SeoContent } from "@/components/seo/seo-content"
-import { buildMetadata } from "@/lib/seo/metadata"
+import { BRAND_SUFFIX, buildMetadata, fitDescription, fitTitle, withContact } from "@/lib/seo/metadata"
 import {
   buildBreadcrumbSchema,
   buildCollectionPageSchema,
   buildFaqSchema,
 } from "@/lib/seo/schema"
-import { buildCategoryLinks, buildCollectionFaqs, buildCollectionSections } from "@/lib/seo/page-content"
+import { buildCategoryLinks, buildCollectionFaqs, buildCollectionSections, fromPrice } from "@/lib/seo/page-content"
 
 export const revalidate = 300
 
 const faqs = buildCollectionFaqs("Lens Collection")
 
-export const metadata = buildMetadata({
-  title: "Lens Rental Bangalore | Lens Collection",
-  description:
-    "Browse camera lens rentals in Bangalore for portraits, weddings, wildlife, interviews, and filmmaking projects.",
-  path: "/lenses",
+export async function generateMetadata() {
+  const products = await fetchProducts()
+  const items = products.filter((p) => groupOf(p).key === "lenses")
+  const n = items.length
+  const from = fromPrice(items)
+  const rate = from ? formatINR(from) : null
+  return buildMetadata({
+    title: fitTitle(
+      rate && `Camera Lens on Rent in Bangalore from ${rate}/day${BRAND_SUFFIX}`,
+      rate && `Lens Rental Bangalore from ${rate}/day${BRAND_SUFFIX}`,
+      "Lens Rental Bangalore | Book My DSLR",
+    ),
+    description: fitDescription(
+      withContact(`Rent camera lenses in Bangalore${rate ? ` from ${rate}/day` : ""}: ${n} Canon, Sony and Nikon primes and zooms. Pickup in Kalyan Nagar or delivery.`),
+      withContact(`Rent camera lenses in Bangalore${rate ? ` from ${rate}/day` : ""}: Canon, Sony and Nikon mounts. Pickup or delivery.`),
+    ),
+    path: "/lenses",
   keywords: ["lens rental Bangalore", "camera lens rental Bangalore", "Canon lens rental Bangalore"],
-})
+  })
+}
 
 export default async function LensesPage() {
   const [products, categories] = await Promise.all([fetchProducts(), fetchCategories()])
-  const lenses = products.filter(p => p.category?.name?.toLowerCase().includes("lens"))
+  const lenses = products.filter((p) => groupOf(p).key === "lenses")
 
   return (
     <>
@@ -54,10 +68,10 @@ export default async function LensesPage() {
       <SeoContent
         eyebrow="The long read"
         title="Lens rentals in Bangalore for photo and video teams"
-        intro="This lens collection page is structured to rank for high-intent lens rental searches while helping users quickly compare the inventory they need for portraits, events, and productions."
+        intro="How renting works, pickup and delivery, and how to match a lens to your camera."
         sections={buildCollectionSections({
           title: "Lens Collection",
-          categoryLabel: "lens rental Bangalore",
+          categoryLabel: "Lenses",
           audience: "wedding teams, portrait photographers, creators, and filmmakers",
         })}
         faqs={faqs}

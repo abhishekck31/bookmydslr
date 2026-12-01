@@ -47,9 +47,10 @@ export async function generateMetadata({ params }: Params) {
   if (!l) return {}
 
   const products = await fetchProducts()
+  const facts = products.length ? summariseInventory(products) : null
   return buildMetadata({
-    title: localitySeoTitle(l),
-    description: localityMetaDescription(l, products.length ? summariseInventory(products) : null),
+    title: localitySeoTitle(l, facts),
+    description: localityMetaDescription(l, facts),
     path: localityPath(l),
     keywords: localityKeywords(l),
   })
@@ -71,7 +72,7 @@ export default async function CameraRentalLocalityPage({ params }: Params) {
       <JsonLd
         data={[
           buildLocalityPageSchema({
-            name: localitySeoTitle(l),
+            name: localitySeoTitle(l, facts),
             description: localityMetaDescription(l, facts),
             path,
             areaName: l.name,

@@ -5,6 +5,23 @@ import {
   ProductFilterRule,
   SeoNarrativeSection,
 } from "@/lib/seo/types"
+import { formatINR, getPricing, groupOf } from "@/lib/film"
+
+export { fromPrice } from "@/lib/film"
+import { siteConfig } from "@/lib/seo/site"
+import { DELIVERY_FROM, PICKUP_ADDRESS_LINE } from "@/lib/seo/locality-content"
+
+/*
+ * Customer-facing copy for the city, collection and product pages.
+ *
+ * Rules: only facts the business already states elsewhere on the site
+ * (pickup point, hours, 24-hour billing, delivery from DELIVERY_FROM,
+ * deposit wording). Prices come from the product data the page shows.
+ * Never write about SEO, rankings or "intent" in visible copy.
+ */
+
+const PHONE = siteConfig.phoneDisplay
+const HOURS = "8 am to 10 pm, every day"
 
 function includesAny(value: string | undefined, candidates: string[] = []) {
   if (!value) return false
@@ -19,8 +36,9 @@ export function matchesProductFilter(product: Product, filter?: ProductFilterRul
   const matchesCategory =
     !filter.categoryIncludes?.length || includesAny(product.category?.name, filter.categoryIncludes)
   const matchesName = !filter.nameIncludes?.length || includesAny(product.name, filter.nameIncludes)
+  const excluded = Boolean(filter.nameExcludes?.length) && includesAny(product.name, filter.nameExcludes)
 
-  return matchesBrand && matchesCategory && matchesName
+  return matchesBrand && matchesCategory && matchesName && !excluded
 }
 
 export function pickProducts(products: Product[], filter?: ProductFilterRule, limit = 8) {
@@ -37,54 +55,49 @@ export function pickProducts(products: Product[], filter?: ProductFilterRule, li
     .slice(0, limit)
 }
 
+/* ---------------------------------------------------------------- */
+/* City page (home + /camera-rental-bangalore)                       */
+/* ---------------------------------------------------------------- */
+
+const BOOKING_STEPS = [
+  "Pick your gear and dates on the site, or tell us what you're shooting and we'll suggest a kit.",
+  `Send the booking on WhatsApp or call ${PHONE}. We confirm availability before you pay.`,
+  `Collect from Kalyan Nagar, or have it delivered (from ${formatINR(DELIVERY_FROM)}, based on distance).`,
+  "Return it at the agreed time. Billing runs in 24-hour blocks from pickup.",
+]
+
 export function buildMainCitySections(): SeoNarrativeSection[] {
   return [
     {
-      title: "Why camera rental demand in Bangalore is so commercial",
+      title: "What you can rent",
       paragraphs: [
-        "People searching for camera rental Bangalore are usually not browsing casually. They are getting ready for a wedding, product shoot, event coverage assignment, YouTube recording day, podcast session, brand campaign, documentary, or college film project. That is why this page is built around real booking intent. It explains which categories matter, how local service works, and how Book My DSLR helps creators book equipment without the cost and risk of buying gear that may only be needed for a few days.",
-        "Commercial-intent local SEO works best when the page mirrors the questions a renter asks before calling: Which camera should I book? Can I also rent lenses, drones, lights, and support gear? How fast can I pick up? Do you cover my location in Bangalore? Is the inventory suitable for paid work? By answering those questions directly, this city page becomes both a landing page for search engines and a practical buying guide for photographers, filmmakers, content creators, and production teams.",
+        "DSLR and mirrorless bodies from Canon, Sony and Nikon, vlogging and cinema cameras, camcorders, lenses for every common mount, DJI drones, GoPro and Insta360 action cameras, gimbals, video and photo lights, wireless mics and recorders, tripods, monitors, batteries and adapters.",
+        "Every item on the site shows its current per-day rate and whether it's available right now, so you can build a kit before you message us.",
       ],
       bullets: [
-        "Primary intent: rent camera gear now, not just research",
-        "Top audiences: wedding teams, creators, ad-film crews, students, corporate AV teams",
-        "Core categories: cameras, lenses, drones, gimbals, lighting, audio, accessories",
+        "Cameras for weddings, events, YouTube, reels and short films",
+        "Lenses: wide, standard zoom, fast primes and telephoto",
+        "Support gear: gimbals, lights, audio, tripods and power",
       ],
     },
     {
-      title: "What people usually need before they book",
+      title: "How booking works",
       paragraphs: [
-        "Some renters know the exact model they want, but many start with a use case. A creator may need a mirrorless body for reels and YouTube. A wedding photographer may need two dependable cameras with a fast zoom pair. A filmmaker may need a broader production kit that includes camera, glass, gimbal, audio, tripod, and lighting support. Bangalore demand is especially diverse because the city mixes startup content work, commercial production, wedding coverage, and a large creator economy. This page helps bridge that gap between search intent and the right inventory path.",
-        "That is also why internal links matter. Instead of forcing every visitor into one generic product grid, the site now routes users toward exact-match landing pages for DSLR rental Bangalore, mirrorless camera rental Bangalore, Sony camera rental Bangalore, Canon camera rental Bangalore, lens rental Bangalore, filmmaking equipment rental Bangalore, and neighborhood pages around Kalyan Nagar, Hennur, and other Bangalore demand clusters. Better internal linking improves crawlability, semantic depth, and the conversion journey at the same time.",
+        "Most bookings are confirmed on WhatsApp in a few messages. You don't need an account to ask about availability.",
       ],
-      bullets: [
-        "Brand-specific demand: Sony, Canon, Nikon, DJI",
-        "Use-case demand: weddings, podcasts, branded content, interviews, short films",
-        "Local-intent demand: nearby rental, same-day pickup, quick delivery",
+      bullets: BOOKING_STEPS,
+    },
+    {
+      title: "Pickup in Kalyan Nagar, delivery across Bangalore",
+      paragraphs: [
+        `All gear is handed over from one pickup point: ${PICKUP_ADDRESS_LINE}. We're open ${HOURS}; book first so the gear is checked and ready when you arrive.`,
+        `If you can't come to Kalyan Nagar, we can deliver. Delivery starts at ${formatINR(DELIVERY_FROM)} and depends on the distance; we confirm the exact charge before you book.`,
       ],
     },
     {
-      title: "Why local trust signals matter for rankings and bookings",
+      title: "Not sure what to rent?",
       paragraphs: [
-        "For a rental business, proximity and trust are inseparable. Searchers want confidence that the business is real, reachable, and close enough to support an actual production deadline. That is why Book My DSLR needs clear NAP consistency, strong local landing pages, accurate business hours, and content that reflects service across Bangalore neighborhoods. The stronger these local signals are, the easier it becomes to rank for terms like camera rental near me, DSLR rental near me, camera rental Kalyan Nagar Bangalore, and camera rental Hennur Bangalore.",
-        "Trust signals also increase conversion once a visitor lands on the page. Transparent location details, visible contact paths, frequently asked questions, and product-first modules all reduce the hesitation that often stops local service pages from converting. SEO does not end at rankings. The page needs to reassure users that the business is responsive, inventory is real, and the booking path is practical for a shoot that may be happening the same day or the next morning.",
-      ],
-      bullets: [
-        "Location trust: address, phone, opening hours, neighborhood relevance",
-        "Conversion trust: product modules, FAQs, schema, and internal links",
-        "SEO trust: semantically rich local copy plus crawlable page architecture",
-      ],
-    },
-    {
-      title: "How this page supports long-term organic growth",
-      paragraphs: [
-        "This is not meant to be a thin hero page with one paragraph and a CTA. It is the anchor page for Bangalore demand and should accumulate the strongest backlinks, internal links, branded searches, and local authority signals on the site. From here, supporting pages can rank for narrower commercial terms while the main city page continues to capture broader demand. That structure is important if the goal is to rank across dozens of high-intent keywords rather than just a single vanity term.",
-        "As the site publishes more blog content, earns backlinks from photography communities, and tightens local business consistency, this city page becomes the hub that distributes authority to all the adjacent pages. That includes location pages, brand pages, category pages, and high-value product pages. The result is a search architecture that can scale toward larger traffic goals while keeping the strongest intent anchored around rental conversion pages.",
-      ],
-      bullets: [
-        "Hub page for Bangalore city-level rental demand",
-        "Distributes authority to local, brand, and category landing pages",
-        "Supports long-term growth across commercial and local keyword clusters",
+        "Tell us what you're shooting, where and for how long. For a wedding that might be two bodies, a 24–70mm and a 70–200mm with spare batteries; for a YouTube channel, a mirrorless body, a wireless mic and a light; for a short film, a camera with a gimbal, audio and a small lighting kit. We'll suggest options from what's free on your dates.",
       ],
     },
   ]
@@ -93,27 +106,35 @@ export function buildMainCitySections(): SeoNarrativeSection[] {
 export function buildMainCityFaqs(): FAQItem[] {
   return [
     {
-      question: "Which camera categories can I rent in Bangalore?",
-      answer:
-        "Book My DSLR supports Bangalore renters across DSLR cameras, mirrorless cameras, cinema-oriented video kits, lenses, drones, gimbals, tripods, microphones, lights, flashes, batteries, and other filmmaking accessories. The live inventory modules on the page are designed to bring users close to bookable gear instead of forcing them to guess what might be available.",
+      question: "How do I book a camera on rent in Bangalore?",
+      answer: `Add the gear and your dates to the cart and send the booking on WhatsApp, or call ${PHONE}. We confirm availability before you pay, then you collect from Kalyan Nagar or we deliver.`,
     },
     {
-      question: "Is Book My DSLR only for professionals?",
-      answer:
-        "No. The site serves photographers, filmmakers, students, YouTubers, podcasters, wedding teams, agencies, and first-time creators. The commercial pages are written so experienced professionals can move quickly, while newer renters can still understand which gear path fits their shoot.",
+      question: "Where is Book My DSLR located?",
+      answer: `Our pickup point is at ${PICKUP_ADDRESS_LINE}. We're open ${HOURS}.`,
     },
     {
-      question: "Do you support camera rental near Kalyan Nagar and Hennur?",
-      answer:
-        "Yes. Kalyan Nagar and Hennur are core local-intent areas for the business, and the site now includes dedicated location landing pages to strengthen local search relevance around those neighborhoods and nearby Bangalore zones.",
+      question: "Do you deliver cameras in Bangalore?",
+      answer: `Yes. Delivery starts at ${formatINR(DELIVERY_FROM)} and depends on the distance from Kalyan Nagar. We confirm the exact charge when you book.`,
     },
     {
-      question: "Why is this page longer than a normal category page?",
-      answer:
-        "Because broad commercial keywords like camera rental Bangalore require more topical depth than a simple product grid. The page needs inventory, local relevance, semantic breadth, FAQs, and internal links to compete for high-intent search demand and help visitors choose the right next step.",
+      question: "How is the rental period counted?",
+      answer: "In 24-hour blocks from the time you pick up. The minimum rental is one day, which suits single-day shoots, events and weddings.",
+    },
+    {
+      question: "How much does it cost to rent a camera per day?",
+      answer: "Each product shows its live per-day rate. Entry-level DSLRs are the cheapest option; full-frame mirrorless and cinema cameras cost more. Longer rentals can qualify for a duration discount.",
+    },
+    {
+      question: "Is a security deposit required?",
+      answer: "A refundable security deposit may apply for some equipment or for first-time renters. We tell you upfront when we confirm your booking.",
     },
   ]
 }
+
+/* ---------------------------------------------------------------- */
+/* Collection / category pages                                       */
+/* ---------------------------------------------------------------- */
 
 export function buildCollectionSections({
   title,
@@ -124,101 +145,99 @@ export function buildCollectionSections({
   categoryLabel: string
   audience: string
 }): SeoNarrativeSection[] {
+  const label = categoryLabel.toLowerCase()
   return [
     {
-      title: `How ${title.toLowerCase()} supports commercial-intent SEO`,
+      title: `Renting ${label} in Bangalore`,
       paragraphs: [
-        `${title} pages do more than display products. They help search engines connect the site with purchase-ready users looking for ${categoryLabel} in Bangalore. That means the page needs keyword relevance, category depth, supportive semantic language, and enough explanatory content to answer what kind of shoots the inventory is suitable for.`,
-        `This collection is especially important for ${audience}. Some visitors arrive with an exact model in mind. Others are still comparing categories and need context before they book. The long-form content beneath the collection helps the page rank for broader queries while the product grid serves people who are already ready to move forward.`,
+        `${title} listed here are available to rent by the day from our Kalyan Nagar pickup point. Each item shows its current per-day rate and whether it's free right now. This range is popular with ${audience}.`,
+        `To book, add the items and your dates to the cart and send it on WhatsApp, or call ${PHONE}. We confirm availability before you pay.`,
       ],
-      bullets: [
-        `Primary category intent: ${categoryLabel}`,
-        `Primary audience: ${audience}`,
-        "Supporting value: category depth, FAQs, and internal links",
-      ],
+      bullets: BOOKING_STEPS,
     },
     {
-      title: "Why these category pages need more than just a grid",
+      title: "Building a complete kit",
       paragraphs: [
-        "Search engines increasingly reward pages that demonstrate genuine topical understanding. A thin grid does not explain use cases, local service expectations, or how a renter should choose between options. Adding structured commercial copy, FAQs, and supporting links helps the category page rank for more variants while also improving engagement and conversion quality.",
-        "For a rental business, this matters even more because one product category often leads to another. A camera booking may also require a lens, tripod, gimbal, mic, flash, or lighting accessory. The page structure should anticipate that behavior and create clean internal pathways deeper into the catalog.",
-      ],
-      bullets: [
-        "Category pages attract both search engines and ready-to-book users",
-        "Supporting content expands relevance beyond one exact keyword",
-        "Cross-links encourage higher-value multi-item rentals",
+        "Most shoots need more than one item. A camera usually needs a spare battery and memory card, often a second lens, and a tripod or gimbal for video. Audio and lighting make the biggest difference for interviews and YouTube. Tell us the shoot and we'll suggest add-ons that work with what you've picked.",
       ],
     },
   ]
 }
 
 export function buildCollectionFaqs(categoryLabel: string): FAQItem[] {
+  const label = categoryLabel.replace(/ collection$/i, "").toLowerCase()
   return [
     {
-      question: `What kind of ${categoryLabel.toLowerCase()} can I rent here?`,
-      answer:
-        `This collection is designed to surface the most relevant ${categoryLabel.toLowerCase()} currently available on the site, while also helping visitors move into adjacent categories when they need a more complete kit.`,
+      question: `How do I rent ${label} from Book My DSLR?`,
+      answer: `Add the items and dates to your cart and send the booking on WhatsApp, or call ${PHONE}. We confirm availability, then you collect from Kalyan Nagar or we deliver (from ${formatINR(DELIVERY_FROM)}).`,
     },
     {
-      question: "Is this page optimized only for SEO or for actual booking intent too?",
-      answer:
-        "Both. The goal is to combine real inventory, strong category relevance, and practical answers so the page ranks for high-intent searches and still helps visitors make a booking decision.",
+      question: "Is the price shown per day?",
+      answer: "Yes. Every rate on the site is per day, billed in 24-hour blocks from pickup. Longer rentals can qualify for a duration discount.",
     },
     {
-      question: "Can I pair products from this category with other gear?",
-      answer:
-        "Yes. The internal linking structure is deliberately built to guide users into related pages for cameras, lenses, accessories, and broader rental equipment so they can assemble a complete shoot-ready setup.",
+      question: "Can I see the gear before renting?",
+      answer: `Yes. Gear is handed over at our Kalyan Nagar pickup point (${HOURS}), and you can check it there before you take it.`,
     },
   ]
 }
 
+/* ---------------------------------------------------------------- */
+/* Product pages                                                     */
+/* ---------------------------------------------------------------- */
+
+const PAIRING: Record<string, string> = {
+  cameras: "a spare battery and memory card, a second lens if you need a different focal length, and a tripod or gimbal for steady video. Add a wireless mic for vlogs and interviews.",
+  lenses: "a camera body with the matching mount. Check the mount in the product name (Canon EF/EF-S, Canon RF, Sony E, Nikon F or Z); we also rent lens adapters for some combinations.",
+  drones: "extra batteries for longer flying sessions. Before flying, check the DGCA Digital Sky airspace map: parts of Bangalore, including the areas around the airports, are restricted.",
+  action: "mounts and spare batteries for the activity you're shooting, and a mic adapter if you need better audio.",
+  gimbals: "a camera or phone within the gimbal's payload, plus a tripod for static shots.",
+  lighting: "light stands, a softbox or diffuser for softer light, and enough power or batteries for the shoot length.",
+  audio: "the right cable or adapter for your camera or phone, and spare batteries for wireless sets.",
+  accessories: "the camera or kit it's meant for. Message us if you're not sure it fits your setup.",
+}
+
 export function buildProductSections(product: Product): SeoNarrativeSection[] {
-  const category = product.category?.name ?? "camera gear"
+  const { price } = getPricing(product)
+  const group = groupOf(product).key
+  const rate = price > 0 ? `${formatINR(price)} per day` : "a per-day rate"
 
   return [
     {
-      title: `Why rent ${product.name} instead of buying it`,
+      title: `Renting the ${product.name}`,
       paragraphs: [
-        `Many users reach a product page like this because they already know the model or because they are comparing whether to rent or buy. For shoots with limited frequency, short production timelines, or one-off client requirements, renting ${product.name} is often the smarter commercial decision. It reduces upfront cost, keeps capital flexible, and gives photographers or filmmakers access to project-specific gear without a long-term ownership burden.`,
-        `That matters even more in Bangalore’s creator and production economy, where different jobs demand different setups. A wedding assignment, product shoot, interview day, or branded content piece may justify this exact model for a few days but not as a permanent purchase. That makes a product page like this valuable for both SEO and conversion, especially when it includes the model name, category, pricing context, and related gear paths.`,
+        `The ${product.name} rents for ${rate}, billed in 24-hour blocks from pickup. ${product.isAvailable ? "It's available right now" : "It's currently booked; message us for the next free dates"}.`,
+        `Collect it from our pickup point at ${PICKUP_ADDRESS_LINE} (${HOURS}), or have it delivered anywhere in Bangalore from ${formatINR(DELIVERY_FROM)}, depending on distance.`,
       ],
-      bullets: [
-        `Product: ${product.name}`,
-        `Category: ${category}`,
-        `Brand: ${product.brand || "Available brand"}`,
-      ],
+      bullets: BOOKING_STEPS,
     },
     {
-      title: `How ${product.name} fits real shoot scenarios`,
-      paragraphs: [
-        `${product.name} is best understood in the context of the jobs it helps complete. Product pages rank better and convert better when they describe who the gear is suitable for, what kinds of productions it supports, and how it fits into a broader rental kit. That is why this page is not limited to a title and price. It is positioned as a commercial landing page for renters comparing options before reaching out or adding the item to cart.`,
-        `The most effective product pages also connect visitors to adjacent pages that help complete the booking. A camera body leads naturally into lens rental, support gear, batteries, and location pages. A lens page may lead into compatible camera bodies. A gimbal or accessory page may lead into creator kits and filmmaking equipment pages. Those internal links strengthen the product’s SEO value while making the browsing path more useful.`,
-      ],
-      bullets: [
-        "Commercial use cases: events, branded content, creator shoots, short productions",
-        "Category-based internal links help users complete the rental kit",
-        "Long-form product copy improves topical depth beyond a basic catalog entry",
-      ],
+      title: "What to rent with it",
+      paragraphs: [`Most renters pair it with ${PAIRING[group] ?? PAIRING.accessories}`],
     },
   ]
 }
 
 export function buildProductFaqs(product: Product): FAQItem[] {
+  const { price } = getPricing(product)
   return [
     {
-      question: `Can I rent ${product.name} for a one-day shoot?`,
-      answer:
-        "Yes. Product pages are built to support both one-day and multi-day demand, depending on the rental plan you confirm with the team. One-day demand is especially common for creator shoots, events, and urgent commercial assignments.",
+      question: `How much does it cost to rent the ${product.name}?`,
+      answer: price > 0
+        ? `${formatINR(price)} per day, billed in 24-hour blocks from pickup. Longer rentals can qualify for a duration discount.`
+        : "The per-day rate is shown on this page. Billing runs in 24-hour blocks from pickup.",
     },
     {
-      question: `What else should I rent with ${product.name}?`,
-      answer:
-        "That depends on the shoot, but related products often include compatible lenses, batteries, memory cards, tripods, gimbals, microphones, flashes, or lighting gear. Product pages should guide users toward a fuller rental kit rather than treating each item as isolated.",
+      question: `Can I rent the ${product.name} for just one day?`,
+      answer: "Yes. The minimum rental is one day (24 hours from pickup).",
     },
     {
-      question: "Why does this product page include long-form content?",
-      answer:
-        "Because model-specific searches are often high-intent. Adding contextual content, FAQs, structured data, and related links helps the page rank for product-led searches while still giving renters the information they need before booking.",
+      question: `How do I book the ${product.name}?`,
+      answer: `Add it to the cart with your dates and send the booking on WhatsApp, or call ${PHONE}. We confirm availability before you pay.`,
+    },
+    {
+      question: "Is a security deposit required?",
+      answer: "A refundable security deposit may apply for some equipment or for first-time renters. We tell you upfront when we confirm your booking.",
     },
   ]
 }
@@ -227,8 +246,8 @@ export function buildCategoryLinks(category?: Category): InternalLink[] {
   const label = category?.name ?? "Rental Equipment"
 
   return [
-    { href: "/camera-rental-bangalore", label: "Camera Rental Bangalore", description: "The main city landing page for high-intent rental searches." },
+    { href: "/camera-rental-bangalore", label: "Camera Rental Bangalore", description: "Pickup, delivery and rental areas across Bangalore." },
     { href: "/rental-equipment", label: "All Rental Equipment", description: `Go beyond ${label} and browse the full inventory.` },
-    { href: "/contact", label: "Need a Custom Kit?", description: "Reach out for help building a project-specific rental setup." },
+    { href: "/contact", label: "Need a Custom Kit?", description: `Call or WhatsApp ${PHONE} and we'll put a kit together.` },
   ]
 }

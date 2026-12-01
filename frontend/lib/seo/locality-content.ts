@@ -1,6 +1,7 @@
 import type { Product } from "@/types"
-import { CATEGORY_GROUPS, formatINR, formatPercent, formatTierRange, groupOf, type DurationTier } from "@/lib/film"
+import { CATEGORY_GROUPS, formatINR, fromPrice, formatPercent, formatTierRange, groupOf, type DurationTier } from "@/lib/film"
 import { siteConfig } from "@/lib/seo/site"
+import { BRAND_SUFFIX, fitDescription, fitTitle, withContact } from "@/lib/seo/metadata"
 import {
   PUBLISHED_LOCALITIES,
   findLocalityByName,
@@ -196,16 +197,33 @@ export function buildLocalityFaqs(l: Locality, facts: InventoryFacts, tiers: Dur
 /* Metadata                                                          */
 /* ---------------------------------------------------------------- */
 
-export function localitySeoTitle(l: Locality): string {
-  return `Camera & DSLR Rental in ${l.name}, Bangalore | Book My DSLR`
+export function localitySeoTitle(l: Locality, facts?: InventoryFacts | null): string {
+  const n = l.name
+  const min = facts ? fromPrice(facts.groups.cameras.products) : null
+  const rate = min ? formatINR(min) : null
+  return fitTitle(
+    rate && `Camera Rental in ${n}, Bangalore – from ${rate}/day${BRAND_SUFFIX}`,
+    rate && `Camera Rental ${n}, Bangalore from ${rate}/day${BRAND_SUFFIX}`,
+    `Camera & DSLR Rental in ${n}, Bangalore${BRAND_SUFFIX}`,
+    `Camera Rental in ${n}, Bangalore${BRAND_SUFFIX}`,
+    `Camera Rental ${n}${BRAND_SUFFIX}`,
+  )
 }
 
 export function localityMetaDescription(l: Locality, facts: InventoryFacts | null): string {
-  const from = facts?.groups.cameras.minPrice ? ` Cameras from ${formatINR(facts.groups.cameras.minPrice)}/day.` : ""
-  const pickup =
-    l.proximity === "pickup" ? "Pickup right here in Kalyan Nagar" : l.proximity === "adjacent" ? "Pickup next door in Kalyan Nagar" : "Pickup in Kalyan Nagar"
-  const how = l.proximity === "outskirts" ? `${pickup}; delivery on request.` : `${pickup} or delivery from ${formatINR(DELIVERY_FROM)}.`
-  return `Camera on rent near ${l.name}: DSLR & mirrorless cameras, lenses, GoPro, drones and gimbals. ${how}${from}`
+  const min = facts ? fromPrice(facts.groups.cameras.products) : null
+  const from = min ? ` from ${formatINR(min)}/day` : ""
+  const how =
+    l.proximity === "pickup"
+      ? "Pickup right here"
+      : l.proximity === "outskirts"
+        ? "Pickup in Kalyan Nagar; delivery on request"
+        : `Pickup in Kalyan Nagar or delivery from ${formatINR(DELIVERY_FROM)}`
+  return fitDescription(
+    withContact(`Camera on rent in ${l.name}: DSLR & mirrorless${from}, lenses, GoPro, drones. ${how}.`),
+    withContact(`Camera on rent in ${l.name}: DSLR & mirrorless${from}, lenses, drones. ${how}.`),
+    withContact(`Camera on rent in ${l.name}${from}. ${how}.`),
+  )
 }
 
 export function localityKeywords(l: Locality): string[] {

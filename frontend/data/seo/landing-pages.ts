@@ -1,7 +1,21 @@
+import { formatINR } from "@/lib/film"
+import { siteConfig } from "@/lib/seo/site"
+import { DELIVERY_FROM, PICKUP_ADDRESS_LINE } from "@/lib/seo/locality-content"
 import {
   MarketingLandingPageConfig,
   SeoNarrativeSection,
 } from "@/lib/seo/types"
+
+/*
+ * Visible copy for /rentals/* pages. Write for renters, not search
+ * engines: no talk of keywords, rankings or "intent". Facts only — the
+ * product grid and its live prices come from the inventory.
+ */
+
+function listJoin(items: string[]): string {
+  if (items.length <= 1) return items.join("")
+  return `${items.slice(0, -1).join(", ")} and ${items[items.length - 1]}`
+}
 
 function buildIntentSections(config: {
   primaryKeyword: string
@@ -10,58 +24,28 @@ function buildIntentSections(config: {
   audience: string[]
   locations: string[]
 }): SeoNarrativeSection[] {
-  const keywordList = config.keywordVariants.join(", ")
-  const gearList = config.gear.join(", ")
-  const audienceList = config.audience.join(", ")
-  const locationList = config.locations.join(", ")
-
   return [
     {
-      title: `Why ${config.primaryKeyword} converts so strongly`,
+      title: "What's popular in this range",
       paragraphs: [
-        `Searches for ${config.primaryKeyword} are bottom-funnel because users are usually planning a shoot, comparing availability, or checking whether a rental house can deliver quickly enough for their project. This page is built around that intent. Instead of generic brand storytelling, it focuses on booking speed, rental flexibility, relevant categories, and the kinds of kits that photographers, filmmakers, and creators actually need. That makes the content more useful for visitors and more relevant for search engines evaluating commercial intent.`,
-        `The page also supports the head term with semantically related phrases like ${keywordList}. That helps Book My DSLR compete for adjacent queries without repeating the same keyword unnaturally. Strong rental SEO pages do more than say "rent a camera"; they explain which gear is suitable, who the service is built for, how pickup or delivery works, and why the equipment is trustworthy enough for paid work. That is the purpose of this landing page.`,
-      ],
-      bullets: [
-        `Primary search target: ${config.primaryKeyword}`,
-        `Supporting semantic phrases: ${keywordList}`,
-        "Core conversion signals: availability, local fulfillment, clear next steps",
+        `Renters here usually book ${listJoin(config.gear)}. Every item above shows its current per-day rate and whether it's free right now; tap one for details and related gear.`,
+        `It's a common choice for ${listJoin(config.audience)}. If you're not sure which model fits your shoot, message us the brief and we'll suggest options that are available on your dates.`,
       ],
     },
     {
-      title: "Recommended gear categories and booking patterns",
-      paragraphs: [
-        `People looking for this service are rarely searching for one universal product. A student filmmaker may only need a body, one lens, and a tripod. A wedding team may need dual cameras, a 24-70mm, a 70-200mm, flashes, batteries, memory cards, and a backup option. A creator may prioritize autofocus, portability, and one good audio setup. That is why these pages stay closely connected to bookable inventory such as ${gearList}.`,
-        `The strongest commercial pages help visitors self-segment quickly. Some renters are price-sensitive and need a practical one-day kit. Others need dependable premium gear because they are shooting for paying clients. By mapping the page content to ${audienceList}, Book My DSLR can rank for broader demand while still answering the more specific questions that make people convert.`,
-      ],
+      title: "How booking works",
+      paragraphs: ["Most bookings are confirmed on WhatsApp in a few messages."],
       bullets: [
-        "Creator kits: lightweight, simple, fast to deploy",
-        "Wedding kits: backup bodies, zooms, flashes, batteries",
-        "Production kits: camera, lenses, audio, stabilization, and support gear",
+        "Add the gear and your dates to the cart, or just tell us what you're shooting.",
+        `Send the booking on WhatsApp or call ${siteConfig.phoneDisplay}. We confirm availability before you pay.`,
+        "Collect it, shoot, and return it at the agreed time. Billing runs in 24-hour blocks from pickup.",
       ],
     },
     {
-      title: "How local service quality affects SEO and conversions",
+      title: "Pickup and delivery",
       paragraphs: [
-        `Camera rental is a local service even when the search term sounds product-focused. Renters want to know whether the pickup point is practical, whether delivery is possible, how late support is available, and whether a team will respond when a shoot changes last minute. That is why these pages mention Bangalore-specific service strength across ${locationList}. Local detail is not filler. It helps search engines connect the page to map and neighborhood intent, and it helps users trust that the business can genuinely fulfill the booking.`,
-        `This is also why the internal linking structure matters. Broad pages lead into city pages, location pages, brand pages, and category pages so users can narrow from discovery to intent with fewer clicks. The result is stronger crawl depth, better topical clustering, and a smoother path to inquiry. For a high-intent business like camera rentals, those structural improvements support rankings and revenue together.`,
-      ],
-      bullets: [
-        "Local relevance increases click-through rate on commercial searches",
-        "Internal links move users from broad intent to exact-match landing pages",
-        "Address, service hours, and neighborhood mentions strengthen trust",
-      ],
-    },
-    {
-      title: "What makes a rental page rank and still help real customers",
-      paragraphs: [
-        `High-performing SEO pages for rentals need to balance discoverability with usefulness. Thin pages that only repeat a phrase like camera rental Bangalore do not help a renter decide what to book, and product grids without context often fail to rank for broader searches. The best-performing structure is a hybrid page: product inventory near the top for ready-to-book users, followed by long-form content that answers the questions people ask before contacting the business.`,
-        `That is the model used here. The content explains who the page is for, what kinds of shoots it supports, how to think about gear selection, why local fulfillment matters, and which related pages answer more specific questions. This turns the landing page into a long-term acquisition asset instead of a thin SEO placeholder. For a growth target like ranking across high-intent rental keywords in Bangalore, this content model is essential.`,
-      ],
-      bullets: [
-        "Long-form copy improves semantic depth and topical authority",
-        "Product modules capture users who are already ready to book",
-        "FAQ blocks support rich results and reduce inquiry friction",
+        `All gear is handed over from our pickup point at ${PICKUP_ADDRESS_LINE}, open 8 am to 10 pm every day.`,
+        `We also deliver across Bangalore, including ${listJoin(config.locations)}. Delivery starts at ${formatINR(DELIVERY_FROM)} and depends on the distance; we confirm the charge before you book.`,
       ],
     },
   ]
@@ -73,29 +57,20 @@ function buildIntentFaqs(config: {
 }): MarketingLandingPageConfig["faqs"] {
   return [
     {
-      question: `How quickly can I book ${config.primaryKeyword}?`,
-      answer:
-        "Most renters can shortlist gear, confirm availability, and complete the booking process quickly once shoot dates are fixed. For urgent Bangalore shoots, the fastest path is to review the listed inventory, contact the team with dates, and confirm pickup or delivery from the Kalyan Nagar location.",
+      question: `How do I rent ${config.gearLabel}?`,
+      answer: `Add the items and dates to your cart and send the booking on WhatsApp, or call ${siteConfig.phoneDisplay}. We confirm availability before you pay, then you collect from Kalyan Nagar or we deliver (from ${formatINR(DELIVERY_FROM)}).`,
     },
     {
-      question: `What kind of ${config.gearLabel} is available for rent?`,
-      answer:
-        "Book My DSLR focuses on real production-ready gear such as DSLR bodies, mirrorless cameras, cinema cameras, professional lenses, drones, gimbals, tripods, lighting accessories, microphones, and support equipment. The exact product mix can change, which is why these landing pages are paired with live inventory modules.",
+      question: "Is the price per day?",
+      answer: "Yes. Every rate on the site is per day, billed in 24-hour blocks from pickup. Longer rentals can qualify for a duration discount.",
     },
     {
-      question: "Do you offer one-day and multi-day rental plans?",
-      answer:
-        "Yes. Daily rentals are important for price-led searches and urgent one-day shoots, while multi-day plans are commonly needed for weddings, ad films, documentaries, and corporate productions. Flexible rental duration is a major conversion factor for commercial-intent searchers.",
+      question: "Can I rent for just one day?",
+      answer: "Yes. The minimum rental is one day (24 hours from pickup), which suits single-day shoots, events and weddings.",
     },
     {
-      question: "Can students and first-time creators rent equipment?",
-      answer:
-        "Yes. Student filmmakers, photographers, YouTubers, and first-time renters are a key audience for these pages. The content is written to help newer renters choose the right setup without overbooking, while still offering enough depth for experienced professionals.",
-    },
-    {
-      question: "Why is this page optimized for commercial search intent?",
-      answer:
-        "Because it mirrors what real renters need before booking: category clarity, local service confidence, product relevance, pricing context, FAQs, and strong internal links to the next-best page. That alignment is what helps SEO and conversion performance work together.",
+      question: "Is a security deposit required?",
+      answer: "A refundable security deposit may apply for some equipment or for first-time renters. We tell you upfront when we confirm your booking.",
     },
   ]
 }
@@ -146,8 +121,9 @@ export const marketingLandingPages: MarketingLandingPageConfig[] = [
       "Fast booking support from Bangalore's northeast corridor",
     ],
     filter: {
-      categoryIncludes: ["camera"],
-      nameIncludes: ["sony", "alpha", "canon eos r", "m50", "z50", "mirrorless", "r10", "m200"],
+      // Sony/Nikon mirrorless categories don't contain "camera", so match on model names.
+      nameIncludes: ["alpha", "a7", "a6", "zv-e", "fx3", "fx30", "eos r", "eos m", "m50", "m200", "z50", "z 50", "z5", "z6", "z fc", "r10", "r50", "mirrorless"],
+      nameExcludes: ["mm", "adapter", "flash", "battery"],
     },
     sections: buildIntentSections({
       primaryKeyword: "mirrorless camera rental Bangalore",
@@ -178,7 +154,9 @@ export const marketingLandingPages: MarketingLandingPageConfig[] = [
     ],
     filter: {
       brandIncludes: ["sony"],
-      categoryIncludes: ["camera"],
+      // Sony body categories are "Sony Crop (APS-C) Mirrorless" / "Sony Full-Frame & E-Mount", not "camera".
+      nameIncludes: ["alpha", "a7", "a6", "zv", "fx3", "fx30", "rx100", "nx"],
+      nameExcludes: ["mm", "battery", "np-"],
     },
     sections: buildIntentSections({
       primaryKeyword: "Sony camera rental Bangalore",
@@ -282,7 +260,7 @@ export const marketingLandingPages: MarketingLandingPageConfig[] = [
     internalLinks: [
       { href: "/rental-equipment", label: "Complete Rental Inventory", description: "Browse all filmmaking categories in one place." },
       { href: "/accessories", label: "Accessories and Support Gear", description: "Gimbals, batteries, lights, mics, and other production essentials." },
-      { href: "/camera-rental-bangalore", label: "Camera Rental Bangalore", description: "Move from production intent to bookable camera gear." },
+      { href: "/camera-rental-bangalore", label: "Camera Rental Bangalore", description: "Pickup, delivery and rental areas across Bangalore." },
     ],
   },
   {
@@ -296,7 +274,7 @@ export const marketingLandingPages: MarketingLandingPageConfig[] = [
     heroBullets: [
       "Built for photographers, agencies, wedding teams, and production crews",
       "Premium cameras, lenses, and dependable support gear",
-      "Designed for commercial-intent searchers who need confidence fast",
+      "Availability confirmed on WhatsApp before you pay",
     ],
     filter: {
       categoryIncludes: ["camera"],
@@ -381,11 +359,11 @@ export const marketingLandingPages: MarketingLandingPageConfig[] = [
     title: "Camera Gear Rental India | Book My DSLR",
     description: "Explore camera gear rental for creators and production teams in India, anchored by a strong Bangalore rental base.",
     h1: "Camera Gear Rental in India",
-    intro: "This page expands Book My DSLR beyond city-level intent and supports national queries around camera, lens, and production gear rental.",
+    intro: "We rent from Bangalore. Shooting elsewhere in India? Collect the gear from our Kalyan Nagar pickup point before you travel, or call us to plan an outstation booking.",
     primaryKeyword: "camera gear rental India",
     keywordVariants: ["camera rental India", "camera on rent India", "video equipment rental India"],
     heroBullets: [
-      "National-intent page anchored by strong Bangalore fulfillment",
+      "All gear is handed over from our Bangalore pickup point",
       "Useful for creators planning shoots while traveling to Bangalore",
       "Supports broader discovery beyond city-only search terms",
     ],
@@ -401,7 +379,7 @@ export const marketingLandingPages: MarketingLandingPageConfig[] = [
     }),
     faqs: buildIntentFaqs({ primaryKeyword: "camera gear rental India", gearLabel: "camera gear" }),
     internalLinks: [
-      { href: "/camera-rental-bangalore", label: "Bangalore Camera Rental", description: "The main city landing page with the strongest local booking intent." },
+      { href: "/camera-rental-bangalore", label: "Bangalore Camera Rental", description: "Pickup, delivery and rental areas across Bangalore." },
       { href: "/rentals/filmmaking-equipment-rental-bangalore", label: "Filmmaking Equipment Rental", description: "Commercial production gear for teams landing in Bangalore." },
       { href: "/contact", label: "Contact for Outstation Shoots", description: "Reach out when you need a custom rental plan or delivery discussion." },
     ],

@@ -42,11 +42,9 @@ export function buildLocalBusinessSchema(_pagePath = "/") {
       ...PUBLISHED_LOCALITIES.map((l) => ({ "@type": "Place", name: `${l.name}, Bangalore`, url: absoluteUrl(localityPath(l)) })),
     ],
     sameAs: [...siteConfig.social],
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: siteConfig.aggregateRating.ratingValue,
-      reviewCount: siteConfig.aggregateRating.reviewCount,
-    },
+    // No aggregateRating: the 4.9/127 figure in siteConfig is hard-coded, not
+    // pulled from Google reviews, and self-served LocalBusiness ratings aren't
+    // eligible for review stars anyway.
   }
 }
 

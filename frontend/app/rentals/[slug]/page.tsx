@@ -3,13 +3,14 @@ import { fetchProducts } from "@/lib/api"
 import { LandingPageTemplate } from "@/components/seo/landing-page-template"
 import { JsonLd } from "@/components/seo/json-ld"
 import { marketingLandingPages } from "@/data/seo/landing-pages"
-import { buildMetadata } from "@/lib/seo/metadata"
+import { BRAND_SUFFIX, buildMetadata, fitTitle, withContact } from "@/lib/seo/metadata"
+import { formatINR, groupOf } from "@/lib/film"
 import {
   buildBreadcrumbSchema,
   buildCollectionPageSchema,
   buildFaqSchema,
 } from "@/lib/seo/schema"
-import { pickProducts } from "@/lib/seo/page-content"
+import { fromPrice, matchesProductFilter, pickProducts } from "@/lib/seo/page-content"
 
 export const revalidate = 300
 
@@ -28,15 +29,34 @@ export async function generateMetadata({
   if (!page) {
     return buildMetadata({
       title: "Rental Pages | Book My DSLR",
-      description: "Browse SEO landing pages for Book My DSLR rental categories.",
+      description: "Browse Book My DSLR rental categories.",
       path: "/rentals",
       noIndex: true,
     })
   }
 
+  // "From" price = cheapest main item among the products this page lists.
+  const products = await fetchProducts()
+  const matched = products.filter((p) => matchesProductFilter(p, page.filter))
+  // Quote the price of what the page is about: a DSLR page also lists a
+  // stray lens, so only the largest group (cameras, lenses, ...) counts.
+  const byGroup = new Map<string, typeof matched>()
+  for (const p of matched) {
+    const key = groupOf(p).key
+    byGroup.set(key, [...(byGroup.get(key) ?? []), p])
+  }
+  const dominant = [...byGroup.values()].sort((a, b) => b.length - a.length)[0] ?? []
+  const from = fromPrice(dominant)
+  const rate = from ? formatINR(from) : null
+  const heading = page.h1.replace(/ in Bangalore$/, "")
   return buildMetadata({
-    title: page.title,
-    description: page.description,
+    title: fitTitle(
+      rate && `${page.h1} from ${rate}/day${BRAND_SUFFIX}`,
+      rate && `${heading} Bangalore from ${rate}/day${BRAND_SUFFIX}`,
+      rate && `${heading} Bangalore from ${rate}/day`,
+      page.title,
+    ),
+    description: withContact(page.description),
     path: `/rentals/${page.slug}`,
     keywords: [page.primaryKeyword, ...page.keywordVariants],
   })

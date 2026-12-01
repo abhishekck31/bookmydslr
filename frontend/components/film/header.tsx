@@ -4,13 +4,15 @@ import * as React from "react"
 import Image from "next/image"
 import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
-import { Menu, Search, X } from "lucide-react"
+import { Menu, Phone, Search, X } from "lucide-react"
 import * as Dialog from "@radix-ui/react-dialog"
 import { useCart } from "@/components/cart-provider"
 import { useCartGlow } from "@/components/cart-glow-provider"
 import { cn } from "@/lib/utils"
-import { pad2 } from "@/lib/film"
-import { FilmEdge } from "./primitives"
+import { DEFAULT_WHATSAPP_MESSAGE, pad2, whatsappLink } from "@/lib/film"
+import { siteConfig } from "@/lib/seo/site"
+import { trackCallClick, trackWhatsAppClick } from "@/lib/track"
+import { FilmEdge, WhatsAppIcon } from "./primitives"
 
 const CATEGORY_NAV = [
   { name: "Cameras", href: "/cameras" },
@@ -82,6 +84,40 @@ function SearchForm({ className, autoFocus }: { className?: string; autoFocus?: 
   )
 }
 
+/** Phone + WhatsApp above the header on every page. Scrolls away; the mobile bottom bar keeps both in reach. */
+function ContactStrip() {
+  return (
+    <div className="border-b border-border bg-background">
+      <div className="film-container flex h-9 items-center justify-between gap-3 text-[13px]">
+        <p className="hidden truncate text-muted-foreground sm:block">
+          Camera rental · {siteConfig.address.addressLocality}, Bangalore · Open 8am–10pm daily
+        </p>
+        <a
+          href={`tel:${siteConfig.phone}`}
+          onClick={() => trackCallClick("header")}
+          className="inline-flex shrink-0 items-center gap-1.5 font-semibold text-foreground hover:text-primary sm:ml-auto"
+        >
+          <Phone aria-hidden className="h-3.5 w-3.5" />
+          <span>
+            <span className="sr-only">Call </span>
+            {siteConfig.phoneDisplay}
+          </span>
+        </a>
+        <a
+          href={whatsappLink(DEFAULT_WHATSAPP_MESSAGE)}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => trackWhatsAppClick({ event_type: "general_enquiry" })}
+          className="inline-flex shrink-0 items-center gap-1.5 font-semibold text-whatsapp hover:opacity-80"
+        >
+          <WhatsAppIcon className="h-4 w-4" />
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  )
+}
+
 export function FilmHeader() {
   const pathname = usePathname() ?? "/"
   const { itemCount } = useCart()
@@ -104,6 +140,8 @@ export function FilmHeader() {
   )
 
   return (
+    <>
+    <ContactStrip />
     <header className="sticky top-0 z-40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/85">
       <div className="film-container grid h-16 grid-cols-[1fr_auto] items-center gap-4 border-b border-border md:h-20 lg:grid-cols-[1fr_auto_1fr]">
         {/* Left: category nav (desktop) */}
@@ -209,5 +247,6 @@ export function FilmHeader() {
       </div>
       <FilmEdge />
     </header>
+    </>
   )
 }

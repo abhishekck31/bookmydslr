@@ -65,6 +65,22 @@ export function getPricing(product: Pick<Product, "price" | "discountPercentage"
   return { price: base }
 }
 
+/**
+ * Add-ons, spare parts and modifiers that should never set a "from ₹X"
+ * headline price (e.g. a ₹150 mic adapter is not "GoPro from ₹150").
+ */
+const NOT_A_MAIN_ITEM =
+  /adapter|\bmount\b|\bmod\b|batter|charger|softbox|diffuser|holder|clamp|cable|\bcage\b|filter|card\b|reflector|bag\b|strap|stand\b/i
+
+/** Lowest displayed per-day price among main items (falls back to all items). */
+export function fromPrice(products: Product[]): number | null {
+  const priced = products.filter((p) => getPricing(p).price > 0)
+  const main = priced.filter((p) => !NOT_A_MAIN_ITEM.test(p.name))
+  const pool = main.length ? main : priced
+  if (!pool.length) return null
+  return Math.min(...pool.map((p) => getPricing(p).price))
+}
+
 /* ---------------------------------------------------------------- */
 /* Duration discounts — configured in the Django admin               */
 /* ---------------------------------------------------------------- */
@@ -146,13 +162,33 @@ export const CATEGORY_GROUPS: CategoryGroup[] = [
   { key: "accessories", name: "Accessories", code: "8A", href: "/accessories", match: () => true },
 ]
 
-/** Assigns each product to exactly one group (first match wins; Accessories is the catch-all). */
-export function groupOf(product: Pick<Product, "category">): CategoryGroup {
-  const name = product.category?.name ?? ""
-  return CATEGORY_GROUPS.find((g) => g.match(name)) ?? CATEGORY_GROUPS[CATEGORY_GROUPS.length - 1]
+/**
+ * Brand categories in the admin mix bodies and lenses ("Sony Full-Frame &
+ * E-Mount", "Nikon Cameras & Lenses", "CINEMATIC"), so for those the
+ * product name decides. Checked in this order: lens-for-a-mount, body, lens.
+ */
+const MIXED_CATEGORY = /sony|nikon|cinematic/i
+const LENS_FOR_MOUNT = /\blens(e)? for\b|\bfor (sony|nikon|canon)\b/i
+const BODY_NAME = /camera|\bbody\b|alpha|\ba7|\ba6\d|zv-|\bfx\d|\bd\d{3,4}\b|\bz ?\d{2}\b|combo|\bwith\b|\bkit\b|camcorder/i
+const LENS_NAME = /\d\s*mm|\blens/i
+
+function groupByKey(key: string): CategoryGroup {
+  return CATEGORY_GROUPS.find((g) => g.key === key)!
 }
 
-export function groupCounts(products: Pick<Product, "category">[]): Record<string, number> {
+/** Assigns each product to exactly one group (first match wins; Accessories is the catch-all). */
+export function groupOf(product: Pick<Product, "category"> & { name?: string }): CategoryGroup {
+  const category = product.category?.name ?? ""
+  const name = product.name ?? ""
+  if (name && MIXED_CATEGORY.test(category)) {
+    if (LENS_FOR_MOUNT.test(name)) return groupByKey("lenses")
+    if (BODY_NAME.test(name)) return groupByKey("cameras")
+    if (LENS_NAME.test(name)) return groupByKey("lenses")
+  }
+  return CATEGORY_GROUPS.find((g) => g.match(category)) ?? CATEGORY_GROUPS[CATEGORY_GROUPS.length - 1]
+}
+
+export function groupCounts(products: Array<Pick<Product, "category"> & { name?: string }>): Record<string, number> {
   const counts: Record<string, number> = {}
   for (const p of products) {
     const g = groupOf(p)

@@ -41,7 +41,7 @@ export default function HowItWorksPage() {
             Renting a camera shouldn't be complicated. We've optimized our process to get gear in your hands in minutes.
           </p>
           <Button asChild size="lg" className="rounded-full bg-background text-foreground hover:bg-surface-2 min-w-[200px] h-14 text-lg font-bold">
-            <Link href="/products">Browse Gear</Link>
+            <Link href="/rental-equipment">Browse Gear</Link>
           </Button>
         </div>
       </section>
@@ -107,7 +107,7 @@ export default function HowItWorksPage() {
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-5">
             <Button asChild size="lg" className="bg-primary text-foreground hover:bg-primary rounded-full h-14 px-10 text-lg font-bold">
-              <Link href="/products">Browse Cameras</Link>
+              <Link href="/cameras">Browse Cameras</Link>
             </Button>
             <Button
               asChild

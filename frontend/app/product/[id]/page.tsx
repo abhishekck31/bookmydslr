@@ -3,7 +3,8 @@ import { notFound } from "next/navigation"
 import { ProductDetail } from "@/components/film/product-detail"
 import { JsonLd } from "@/components/seo/json-ld"
 import { SeoContent } from "@/components/seo/seo-content"
-import { buildMetadata } from "@/lib/seo/metadata"
+import { BRAND_SUFFIX, buildMetadata, fitDescription, fitTitle, shortProductName, withContact } from "@/lib/seo/metadata"
+import { formatINR, getPricing } from "@/lib/film"
 import {
   buildBreadcrumbSchema,
   buildFaqSchema,
@@ -30,9 +31,28 @@ export async function generateMetadata({
     })
   }
 
+  // Same number the page shows (getPricing), never a separate figure.
+  const { price } = getPricing(product)
+  const rate = price > 0 ? formatINR(price) : null
+  const name = product.name.trim()
+  const short = shortProductName(name) || name
+  const per = rate ? ` for ${rate}/day` : ""
   return buildMetadata({
-    title: `${product.name} Rental Bangalore | Book My DSLR`,
-    description: `${product.name} available for rent in Bangalore. View pricing, availability, related gear, and booking support from Book My DSLR.`,
+    title: fitTitle(
+      rate && `${name} on Rent in Bangalore – ${rate}/day${BRAND_SUFFIX}`,
+      rate && `${name} Rental Bangalore – ${rate}/day${BRAND_SUFFIX}`,
+      rate && `${short} on Rent in Bangalore – ${rate}/day${BRAND_SUFFIX}`,
+      rate && `${short} on Rent – ${rate}/day${BRAND_SUFFIX}`,
+      rate && `${short} Rent ${rate}/day`,
+      `${short} Rental Bangalore${BRAND_SUFFIX}`,
+      short,
+    ),
+    description: fitDescription(
+      withContact(`Rent the ${name} in Bangalore${per}, billed per 24 hours. Pickup in Kalyan Nagar or delivery across the city.`),
+      withContact(`Rent the ${name} in Bangalore${per}. Pickup in Kalyan Nagar or delivery.`),
+      withContact(`Rent the ${short} in Bangalore${per}. Pickup in Kalyan Nagar or delivery.`),
+      withContact(`${short} on rent in Bangalore${per}. Pickup or delivery.`),
+    ),
     path: `/product/${product.id}`,
     keywords: [
       `${product.name} rental Bangalore`,
@@ -81,7 +101,7 @@ export default async function ProductDetailPage({
         <SeoContent
           eyebrow="The long read"
           title={`${product.name} rental in Bangalore`}
-          intro={`${product.name} now has a richer product landing page so it can rank for model-specific rental searches while still helping users choose the right add-ons and next steps.`}
+          intro={`Rates, pickup and delivery, and what to pair with the ${product.name}.`}
           sections={buildProductSections(product)}
           faqs={faqs}
           links={buildCategoryLinks(product.category)}

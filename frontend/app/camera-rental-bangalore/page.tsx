@@ -2,7 +2,8 @@ import { fetchProducts } from "@/lib/api"
 import { LandingPageTemplate } from "@/components/seo/landing-page-template"
 import { LocalityDirectory } from "@/components/seo/locality-directory"
 import { JsonLd } from "@/components/seo/json-ld"
-import { buildMetadata } from "@/lib/seo/metadata"
+import { buildMetadata, withContact } from "@/lib/seo/metadata"
+import { PUBLISHED_LOCALITIES } from "@/data/seo/localities"
 import {
   buildBreadcrumbSchema,
   buildCollectionPageSchema,
@@ -13,9 +14,10 @@ import { buildMainCityFaqs, buildMainCitySections, pickProducts } from "@/lib/se
 
 export const revalidate = 300
 
-const pageTitle = "Camera Rental Bangalore | Book My DSLR"
-const pageDescription =
-  "Rent DSLR, mirrorless, cinema cameras, lenses, drones, and filmmaking gear in Bangalore with fast pickup from Kalyan Nagar."
+const pageTitle = "Camera on Rent in Bangalore – Pickup & Delivery by Area | Book My DSLR"
+const pageDescription = withContact(
+  `Camera on rent across Bangalore: collect in Kalyan Nagar or get delivery to ${PUBLISHED_LOCALITIES.length} areas, from HSR Layout to Whitefield.`,
+)
 
 const faqs = buildMainCityFaqs()
 
@@ -24,11 +26,10 @@ export const metadata = buildMetadata({
   description: pageDescription,
   path: "/camera-rental-bangalore",
   keywords: [
-    "camera rental Bangalore",
     "camera on rent Bangalore",
     "camera rental near me",
-    "photography equipment rental Bangalore",
-    "camera gear rental Bangalore",
+    "camera rent near me Bangalore",
+    "camera delivery Bangalore",
   ],
 })
 
@@ -66,15 +67,15 @@ export default async function CameraRentalBangalorePage() {
           "Built for photographers, filmmakers, creators, production teams, and students",
         ]}
         products={featuredProducts}
-        contentTitle="The commercial-intent hub for camera rental Bangalore"
-        contentIntro="This city page is designed to rank for broad Bangalore rental demand while sending visitors into more specific brand, category, and neighborhood pages that match their booking intent."
+        contentTitle="Renting a camera in Bangalore"
+        contentIntro="What you can rent, how booking works, and how pickup and delivery work in your area."
         sections={buildMainCitySections()}
         faqs={faqs}
         internalLinks={[
           { href: "/rentals/dslr-camera-rental-bangalore", label: "DSLR Rental Bangalore", description: "Budget and professional DSLR rental options." },
           { href: "/rentals/mirrorless-camera-rental-bangalore", label: "Mirrorless Camera Rentals", description: "Creator and hybrid camera options for modern shoots." },
           { href: "/rentals/lens-rental-bangalore", label: "Lens Rental Bangalore", description: "Match bodies with portrait, zoom, and wide-angle glass." },
-          { href: "/camera-rental-bangalore/kalyan-nagar", label: "Kalyan Nagar Rentals", description: "Local-intent page closest to the studio." },
+          { href: "/camera-rental-bangalore/kalyan-nagar", label: "Kalyan Nagar Rentals", description: "Our pickup point is here, on Hennur Main Road." },
         ]}
       />
       <LocalityDirectory />

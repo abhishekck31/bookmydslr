@@ -2,7 +2,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { HomeSeoAccordion } from "@/components/homepage/home-seo-accordion"
 import { fetchProducts } from "@/lib/api"
-import { buildMetadata } from "@/lib/seo/metadata"
+import { BRAND_SUFFIX, buildMetadata, fitTitle, withContact } from "@/lib/seo/metadata"
 import { JsonLd } from "@/components/seo/json-ld"
 import {
   buildBreadcrumbSchema,
@@ -10,7 +10,7 @@ import {
   buildFaqSchema,
   buildLocalBusinessSchema,
 } from "@/lib/seo/schema"
-import { buildMainCityFaqs, buildMainCitySections } from "@/lib/seo/page-content"
+import { buildMainCityFaqs, buildMainCitySections, fromPrice } from "@/lib/seo/page-content"
 import type { Product } from "@/types"
 import { CATEGORY_GROUPS, DEFAULT_WHATSAPP_MESSAGE, formatINR, getPricing, groupOf, whatsappLink } from "@/lib/film"
 import { Arrow, FilmButton, FrameLabel, FrameSection, WhatsAppIcon } from "@/components/film/primitives"
@@ -23,19 +23,30 @@ export const revalidate = 300
 
 const homeFaqs = buildMainCityFaqs()
 
-export const metadata = buildMetadata({
-  title: "Camera Rental Bangalore | Book My DSLR",
-  description:
-    "Rent DSLR, mirrorless, lenses, drones, and filmmaking gear in Bangalore. Fast pickup from Kalyan Nagar and city-wide support.",
-  path: "/",
-  keywords: [
-    "camera rental Bangalore",
-    "DSLR rental Bangalore",
-    "mirrorless camera rental Bangalore",
-    "lens rental Bangalore",
-    "filmmaking equipment rental Bangalore",
-  ],
-})
+export async function generateMetadata() {
+  const products = await fetchProducts()
+  // Same per-day prices the product cards show.
+  const from = fromPrice(products.filter((p) => groupOf(p).key === "cameras"))
+  const rate = from ? formatINR(from) : null
+  return buildMetadata({
+    title: fitTitle(
+      rate && `Camera Rental Bangalore – DSLR on Rent from ${rate}/day${BRAND_SUFFIX}`,
+      rate && `Camera Rental Bangalore from ${rate}/day${BRAND_SUFFIX}`,
+      `Camera Rental Bangalore – DSLR & Mirrorless on Rent${BRAND_SUFFIX}`,
+    ),
+    description: withContact(
+      "Rent DSLR & mirrorless cameras, lenses, GoPro, drones and gimbals in Bangalore. Pickup in Kalyan Nagar, 8am–10pm, or delivery.",
+    ),
+    path: "/",
+    keywords: [
+      "camera rental Bangalore",
+      "DSLR camera for rent",
+      "camera on rent Bangalore",
+      "DSLR rental Bangalore",
+      "lens rental Bangalore",
+    ],
+  })
+}
 
 /** A varied featured row: round-robin across category groups, available items with photos only. */
 function pickFeatured(products: Product[], limit = 8): Product[] {
@@ -233,19 +244,19 @@ export default async function HomePage() {
       <HomeSeoAccordion
         frame={8}
         title="Bangalore camera rental built for creators, photographers, and production teams"
-        intro="The homepage now works as an authority page for camera rental Bangalore by combining product discovery, trust signals, and long-form commercial content that supports the strongest keyword clusters."
+        intro="What you can rent, how booking works, and pickup or delivery across Bangalore."
         sections={buildMainCitySections()}
         faqs={[]}
         links={[
           {
             href: "/camera-rental-bangalore",
             label: "Camera Rental Bangalore",
-            description: "Explore the dedicated city landing page built for high-intent demand.",
+            description: "Pickup, delivery and rental areas across Bangalore.",
           },
           {
             href: "/rentals/sony-camera-rental-bangalore",
             label: "Sony Camera Rentals",
-            description: "Popular creator and filmmaker kits with strong commercial intent.",
+            description: "Sony Alpha, ZV-E10 and FX3 bodies for photo and video.",
           },
           {
             href: "/rental-equipment",
