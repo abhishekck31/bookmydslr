@@ -56,6 +56,25 @@ INSTALLED_APPS = [
     'products',
 ]
 
+import os
+
+# Shared, file-based cache for API responses (products/cache.py). Survives
+# web-app reloads and is shared by all workers. Vercel only allows /tmp.
+CACHES = {
+    'default': {
+        'BACKEND': 'django.core.cache.backends.locmem.LocMemCache',
+    },
+    'api': {
+        'BACKEND': 'django.core.cache.backends.filebased.FileBasedCache',
+        'LOCATION': os.environ.get(
+            'DJANGO_API_CACHE_DIR',
+            '/tmp/bookmydslr_api_cache' if os.environ.get('VERCEL') else str(BASE_DIR / '.api_cache'),
+        ),
+        'TIMEOUT': 60 * 60,
+        'OPTIONS': {'MAX_ENTRIES': 2000},
+    },
+}
+
 REST_FRAMEWORK = {
     'DEFAULT_PAGINATION_CLASS': 'rest_framework.pagination.PageNumberPagination',
     'PAGE_SIZE': 250,

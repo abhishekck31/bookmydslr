@@ -20,7 +20,18 @@ class GlobalDiscountSerializer(serializers.ModelSerializer):
 class ProductSerializer(serializers.ModelSerializer):
     category_detail = CategorySerializer(source='category', read_only=True)
     brand_detail = BrandSerializer(source='brand', read_only=True)
-    final_price = serializers.ReadOnlyField()
+    final_price = serializers.SerializerMethodField()
+
+    def get_final_price(self, obj):
+        # Same maths as Product.final_price, but the active discount is looked
+        # up once per request instead of once per product.
+        if '_active_discount' not in self.context:
+            self.context['_active_discount'] = GlobalDiscount.objects.filter(is_active=True).first()
+        price = float(obj.price_per_day)
+        discount = self.context['_active_discount']
+        if discount:
+            price -= price * (float(discount.discount_percentage) / 100)
+        return round(price, 2)
 
     class Meta:
         model = Product
