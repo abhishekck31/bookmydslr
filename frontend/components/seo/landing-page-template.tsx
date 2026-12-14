@@ -3,6 +3,9 @@ import { Product } from "@/types"
 import { SeoContent } from "@/components/seo/seo-content"
 import { FAQItem, InternalLink, SeoNarrativeSection } from "@/lib/seo/types"
 import { Arrow, FilmButton, FrameLabel, FrameSection, WhatsAppIcon } from "@/components/film/primitives"
+import { CallLink } from "@/components/film/call-link"
+import { Phone } from "lucide-react"
+import { siteConfig } from "@/lib/seo/site"
 import { ContactSheet, FilmProductCard } from "@/components/film/product-card"
 import { ReviewsBlock, StepsGrid } from "@/components/film/sections"
 import { Reveal } from "@/components/film/reveal"
@@ -76,6 +79,11 @@ export function LandingPageTemplate({
                 <a href={whatsappLink(DEFAULT_WHATSAPP_MESSAGE)} target="_blank" rel="noopener noreferrer">
                   <WhatsAppIcon className="text-whatsapp" /> WhatsApp
                 </a>
+              </FilmButton>
+              <FilmButton asChild size="lg" variant="secondary">
+                <CallLink placement="landing_page">
+                  <Phone aria-hidden className="h-[18px] w-[18px]" /> Call {siteConfig.phoneDisplay}
+                </CallLink>
               </FilmButton>
             </div>
             {bullets.length ? (

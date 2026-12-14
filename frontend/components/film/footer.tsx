@@ -7,6 +7,7 @@ const FOOTER_AREAS = ["kalyan-nagar", "hennur", "indiranagar", "koramangala", "w
 import { siteConfig } from "@/lib/seo/site"
 import { CATEGORY_GROUPS, whatsappLink, DEFAULT_WHATSAPP_MESSAGE } from "@/lib/film"
 import { FilmEdge } from "./primitives"
+import { CallLink } from "./call-link"
 
 const MAP_URL = "https://maps.google.com/?q=Book+My+DSLR+Kalyan+Nagar"
 
@@ -34,9 +35,7 @@ export function FilmFooter() {
               <br />
               {address.addressLocality}, Bangalore {address.postalCode}
             </p>
-            <a href={`tel:${siteConfig.phone}`} className={linkCls}>
-              {siteConfig.phoneDisplay}
-            </a>
+            <CallLink placement="footer" className={linkCls} />
             <br />
             <a href={whatsappLink(DEFAULT_WHATSAPP_MESSAGE)} target="_blank" rel="noopener noreferrer" className={linkCls}>
               WhatsApp us

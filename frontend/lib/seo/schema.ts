@@ -12,7 +12,13 @@ export function buildOrganizationSchema() {
     url: siteConfig.url,
     logo: absoluteUrl(siteConfig.defaultOgImage),
     email: siteConfig.email,
-    telephone: siteConfig.phoneDisplay,
+    telephone: siteConfig.phone,
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: siteConfig.phone,
+      contactType: "customer service",
+      areaServed: "IN",
+    },
     sameAs: [...siteConfig.social],
   }
 }
@@ -29,7 +35,7 @@ export function buildLocalBusinessSchema(_pagePath = "/") {
     name: siteConfig.name,
     image: absoluteUrl(siteConfig.defaultOgImage),
     url: siteConfig.url,
-    telephone: siteConfig.phoneDisplay,
+    telephone: siteConfig.phone,
     email: siteConfig.email,
     priceRange: "INR 300-10000",
     address: {
@@ -37,6 +43,13 @@ export function buildLocalBusinessSchema(_pagePath = "/") {
       ...siteConfig.address,
     },
     openingHours: siteConfig.businessHours,
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      opens: "08:00",
+      closes: "22:00",
+    },
+    hasMap: "https://maps.google.com/?q=Book+My+DSLR+Kalyan+Nagar",
     areaServed: [
       { "@type": "City", name: "Bangalore" },
       ...PUBLISHED_LOCALITIES.map((l) => ({ "@type": "Place", name: `${l.name}, Bangalore`, url: absoluteUrl(localityPath(l)) })),

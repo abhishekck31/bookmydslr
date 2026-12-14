@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
+import { trackCallClick } from "@/lib/track"
 import {
   Send,
   MapPin,
@@ -119,6 +120,7 @@ export default function ContactPage() {
                   href={method.href}
                   target={method.icon === MapPin ? "_blank" : undefined}
                   rel={method.icon === MapPin ? "noopener noreferrer" : undefined}
+                  onClick={method.icon === Phone ? () => trackCallClick("contact_page") : undefined}
                   initial={{ opacity: 0, y: 12 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.15 + i * 0.06 }}

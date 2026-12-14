@@ -17,15 +17,16 @@ import type { LocalityFaq } from "@/data/seo/localities"
 import { Arrow, FilmButton, FrameLabel, FrameSection, WhatsAppIcon } from "@/components/film/primitives"
 import { ContactSheet, FilmProductCard } from "@/components/film/product-card"
 import { StepsGrid } from "@/components/film/sections"
+import { CallLink } from "@/components/film/call-link"
 
 const PER_GROUP = 4
 
 export function CallButton({ size = "lg", className }: { size?: "md" | "lg"; className?: string }) {
   return (
     <FilmButton asChild size={size} className={className}>
-      <a href={`tel:${siteConfig.phone}`}>
+      <CallLink placement="locality_page">
         <Phone aria-hidden className="h-[18px] w-[18px]" /> Call {siteConfig.phoneDisplay}
-      </a>
+      </CallLink>
     </FilmButton>
   )
 }
@@ -172,9 +173,7 @@ export function LocalityPage({
             <p className="label-mono text-muted-foreground">Pickup point</p>
             <address className="mt-2 not-italic text-[15px] leading-relaxed text-foreground">{PICKUP_ADDRESS_LINE}</address>
             <p className="mt-4 label-mono text-muted-foreground">Phone</p>
-            <a href={`tel:${siteConfig.phone}`} className="mt-1 block text-[15px] text-foreground underline-offset-4 hover:underline">
-              {siteConfig.phoneDisplay}
-            </a>
+            <CallLink placement="locality_page" className="mt-1 block text-[15px] text-foreground underline-offset-4 hover:underline" />
             <p className="mt-4 label-mono text-muted-foreground">Hours</p>
             <p className="mt-1 text-[15px] text-foreground">8 am – 10 pm, every day</p>
           </div>

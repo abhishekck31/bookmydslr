@@ -28,6 +28,8 @@ import { ContactSheet, FilmProductCard } from "./product-card"
 import { MobileStickyBar } from "./mobile-sticky-bar"
 import { TierTable, useDurationTiers } from "./duration-tiers"
 import { trackWhatsAppClick } from "@/lib/track"
+import { CallLink } from "./call-link"
+import { siteConfig } from "@/lib/seo/site"
 
 export function ProductDetail({ product, related }: { product: Product; related: Product[] }) {
   const { addItem, dates, setDates } = useCart()
@@ -298,6 +300,13 @@ export function ProductDetail({ product, related }: { product: Product; related:
                 </a>
               </FilmButton>
             </div>
+            <p className="mt-3 text-[14px] text-muted-foreground">
+              Prefer to talk?{" "}
+              <CallLink placement="product_page" className="font-medium text-foreground underline underline-offset-4 hover:text-primary">
+                Call {siteConfig.phoneDisplay}
+              </CallLink>{" "}
+              — 8 am to 10 pm, every day.
+            </p>
           </div>
 
           <FilmAccordion items={accordion} type="multiple" className="mt-10" />

@@ -94,12 +94,29 @@ export function trackWhatsAppClick(event: ClickEvent): void {
 
 /**
  * Tap on a tel: link. GTM/GA4 only — calls are counted as `phone_call_click`
- * so they can be compared with `whatsapp_click` in GA4.
+ * so they can be compared with `whatsapp_click` in GA4. `page_path` says which
+ * page (locality, landing, product) the call came from, so organic pages can
+ * be judged by the calls they drive, not just their traffic.
  */
-export function trackCallClick(placement: "header" | "mobile_bar" | "other" = "other"): void {
+export type CallPlacement =
+  | "header"
+  | "mobile_bar"
+  | "footer"
+  | "contact_page"
+  | "locality_page"
+  | "landing_page"
+  | "product_page"
+  | "other"
+
+export function trackCallClick(placement: CallPlacement = "other"): void {
   try {
     if (typeof window === "undefined") return
-    const params = { event_category: "engagement", event_label: placement, call_placement: placement }
+    const params = {
+      event_category: "engagement",
+      event_label: placement,
+      call_placement: placement,
+      page_path: window.location.pathname,
+    }
     if (typeof window.gtag === "function") window.gtag("event", "phone_call_click", params)
     window.dataLayer = window.dataLayer || []
     window.dataLayer.push({ event: "phone_call_click", ...params })
