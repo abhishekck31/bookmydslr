@@ -53,6 +53,16 @@ export async function generateMetadata({
     })
   }
 
+  // The price guide covers every gear type, so a single "from" rate would mislead.
+  if (page.priceGuide) {
+    return buildMetadata({
+      title: page.title,
+      description: withContact(page.description),
+      path: `/rentals/${page.slug}`,
+      keywords: [page.primaryKeyword, ...page.keywordVariants],
+    })
+  }
+
   // "From" price = cheapest main item among the products this page lists.
   const products = await fetchProducts()
   const matched = products.filter((p) => matchesProductFilter(p, page.filter))
