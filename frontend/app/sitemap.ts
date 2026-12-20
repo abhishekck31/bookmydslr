@@ -20,6 +20,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/contact",
     "/how-it-works",
     "/terms",
+    "/rentals",
   ].map((route) => ({
     url: `${siteConfig.url}${route}`,
     lastModified: new Date(),
@@ -45,7 +46,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const marketingPages = marketingLandingPages.map((page) => ({
     url: `${siteConfig.url}/rentals/${page.slug}`,
-    lastModified: new Date(),
+    lastModified: page.addedOn ? new Date(`${page.addedOn}T00:00:00+05:30`) : new Date(),
     changeFrequency: "weekly" as const,
     priority: 0.85,
   }))

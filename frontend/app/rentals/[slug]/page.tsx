@@ -9,8 +9,26 @@ import {
   buildBreadcrumbSchema,
   buildCollectionPageSchema,
   buildFaqSchema,
+  buildProductListSchema,
 } from "@/lib/seo/schema"
 import { fromPrice, matchesProductFilter, pickProducts } from "@/lib/seo/page-content"
+import { buildPriceGuideSection } from "@/lib/seo/price-guide"
+import type { Product } from "@/types"
+
+const GRID_SIZE = 8
+
+/** Main products first, then related gear (lenses, mics, support) up to the grid size. */
+function featuredFor(products: Product[], page: (typeof marketingLandingPages)[number]): Product[] {
+  const main = pickProducts(products, page.filter, GRID_SIZE)
+  if (!page.alsoShow || main.length >= GRID_SIZE) return main
+  const taken = new Set(main.map((p) => p.id))
+  const extra = pickProducts(
+    products.filter((p) => !taken.has(p.id)),
+    page.alsoShow,
+    GRID_SIZE - main.length,
+  )
+  return [...main, ...extra]
+}
 
 export const revalidate = 300
 
@@ -75,7 +93,8 @@ export default async function MarketingRentalPage({
   }
 
   const products = await fetchProducts()
-  const featuredProducts = pickProducts(products, page.filter, 8)
+  const featuredProducts = page.priceGuide ? [] : featuredFor(products, page)
+  const sections = page.priceGuide ? [buildPriceGuideSection(products), ...page.sections] : page.sections
 
   return (
     <>
@@ -89,9 +108,10 @@ export default async function MarketingRentalPage({
           buildFaqSchema(page.faqs),
           buildBreadcrumbSchema([
             { name: "Home", path: "/" },
-            { name: "Rentals", path: "/rental-equipment" },
+            { name: "Rentals", path: "/rentals" },
             { name: page.h1, path: `/rentals/${page.slug}` },
           ]),
+          ...(featuredProducts.length ? [buildProductListSchema(featuredProducts)] : []),
         ]}
       />
 
@@ -103,7 +123,7 @@ export default async function MarketingRentalPage({
         products={featuredProducts}
         contentTitle={page.h1}
         contentIntro={page.intro}
-        sections={page.sections}
+        sections={sections}
         faqs={page.faqs}
         internalLinks={page.internalLinks}
       />

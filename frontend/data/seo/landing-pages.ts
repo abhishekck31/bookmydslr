@@ -1,5 +1,6 @@
 import { formatINR } from "@/lib/film"
 import { siteConfig } from "@/lib/seo/site"
+import { gearLandingPages } from "@/data/seo/gear-pages"
 import { DELIVERY_FROM, PICKUP_ADDRESS_LINE } from "@/lib/seo/locality-content"
 import {
   MarketingLandingPageConfig,
@@ -75,7 +76,7 @@ function buildIntentFaqs(config: {
   ]
 }
 
-export const marketingLandingPages: MarketingLandingPageConfig[] = [
+const coreLandingPages: MarketingLandingPageConfig[] = [
   {
     slug: "dslr-camera-rental-bangalore",
     title: "DSLR Camera Rental Bangalore | Book My DSLR",
@@ -170,6 +171,8 @@ export const marketingLandingPages: MarketingLandingPageConfig[] = [
       { href: "/cameras", label: "Sony and Other Cameras", description: "Compare Sony bodies with other available camera options." },
       { href: "/rentals/mirrorless-camera-rental-bangalore", label: "Mirrorless Camera Rentals", description: "Explore broader creator and hybrid camera choices." },
       { href: "/rentals/lens-rental-bangalore", label: "Sony Lens Rentals", description: "Add portrait, wide, or telephoto glass to your camera booking." },
+      { href: "/rentals/sony-fx3-rental-bangalore", label: "Sony FX3 Rental", description: "Full-frame cinema camera for ads and music videos." },
+      { href: "/rentals/sony-a7-iv-rental-bangalore", label: "Sony A7 IV Rental", description: "Hybrid full-frame body for photo and video." },
     ],
   },
   {
@@ -201,6 +204,8 @@ export const marketingLandingPages: MarketingLandingPageConfig[] = [
       { href: "/cameras", label: "All Camera Rentals", description: "Compare Canon bodies with Sony, Nikon, and other available gear." },
       { href: "/rentals/dslr-camera-rental-bangalore", label: "DSLR Camera Rental Bangalore", description: "Browse DSLR-focused camera rentals." },
       { href: "/rentals/lens-rental-bangalore", label: "Canon Lens Rental Bangalore", description: "Add portrait zooms, primes, and event lenses." },
+      { href: "/rentals/canon-eos-r6-mark-ii-rental-bangalore", label: "Canon EOS R6 Mark II", description: "Canon's full-frame wedding and event body." },
+      { href: "/rentals/canon-eos-r50-rental-bangalore", label: "Canon EOS R50", description: "A light, easy mirrorless camera for beginners." },
     ],
   },
   {
@@ -231,6 +236,8 @@ export const marketingLandingPages: MarketingLandingPageConfig[] = [
       { href: "/lenses", label: "Browse All Lenses", description: "See the current lens catalog and compare daily prices." },
       { href: "/cameras", label: "Camera Body Rentals", description: "Match your lens choice with a compatible camera body." },
       { href: "/rentals/professional-camera-rental-bangalore", label: "Professional Camera Rentals", description: "Ideal for commercial and wedding packages." },
+      { href: "/rentals/sony-g-master-lens-rental-bangalore", label: "Sony G Master Lenses", description: "Premium Sony zooms and primes." },
+      { href: "/rentals/telephoto-lens-rental-bangalore", label: "Telephoto Lenses", description: "Long lenses for wildlife, birds and sports." },
     ],
   },
   {
@@ -261,6 +268,8 @@ export const marketingLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rental-equipment", label: "Complete Rental Inventory", description: "Browse all filmmaking categories in one place." },
       { href: "/accessories", label: "Accessories and Support Gear", description: "Gimbals, batteries, lights, mics, and other production essentials." },
       { href: "/camera-rental-bangalore", label: "Camera Rental Bangalore", description: "Pickup, delivery and rental areas across Bangalore." },
+      { href: "/rentals/short-film-equipment-rental-bangalore", label: "Short Film Equipment", description: "A complete small-crew package." },
+      { href: "/rentals/sony-fx30-rental-bangalore", label: "Sony FX30 Rental", description: "Super 35 cinema camera with a power zoom." },
     ],
   },
   {
@@ -385,3 +394,18 @@ export const marketingLandingPages: MarketingLandingPageConfig[] = [
     ],
   },
 ]
+
+/** Every /rentals/* page: the original category pages plus model and shoot-type pages. */
+export const marketingLandingPages: MarketingLandingPageConfig[] = [
+  ...coreLandingPages.map((page) => ({ kind: "category" as const, ...page })),
+  ...gearLandingPages,
+]
+
+// Fail the build on a duplicated slug rather than silently shadowing a page.
+{
+  const seen = new Set<string>()
+  for (const page of marketingLandingPages) {
+    if (seen.has(page.slug)) throw new Error(`Duplicate /rentals slug: ${page.slug}`)
+    seen.add(page.slug)
+  }
+}

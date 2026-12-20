@@ -41,6 +41,14 @@ export interface MarketingLandingPageConfig {
   sections: SeoNarrativeSection[]
   faqs: FAQItem[]
   internalLinks: InternalLink[]
+  /** Groups the page on the /rentals hub. Pages without it are "category". */
+  kind?: "category" | "gear" | "brand" | "use-case" | "price"
+  /** YYYY-MM-DD the page went live; used as the sitemap lastModified. */
+  addedOn?: string
+  /** Related gear shown after the main products (e.g. lenses for a body). */
+  alsoShow?: ProductFilterRule
+  /** Adds a live per-day price table built from the inventory. */
+  priceGuide?: boolean
 }
 
 export interface BlogTopic {

@@ -76,6 +76,8 @@ export default async function CameraRentalBangalorePage() {
           { href: "/rentals/mirrorless-camera-rental-bangalore", label: "Mirrorless Camera Rentals", description: "Creator and hybrid camera options for modern shoots." },
           { href: "/rentals/lens-rental-bangalore", label: "Lens Rental Bangalore", description: "Match bodies with portrait, zoom, and wide-angle glass." },
           { href: "/camera-rental-bangalore/kalyan-nagar", label: "Kalyan Nagar Rentals", description: "Our pickup point is here, on Hennur Main Road." },
+          { href: "/rentals/camera-rental-price-bangalore", label: "Camera Rental Prices", description: "Live per-day price ranges by type of gear." },
+          { href: "/rentals", label: "All Rental Guides", description: "Pages for popular cameras and kits for every kind of shoot." },
         ]}
       />
       <LocalityDirectory />

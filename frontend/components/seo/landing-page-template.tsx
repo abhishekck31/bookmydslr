@@ -7,6 +7,7 @@ import { ContactSheet, FilmProductCard } from "@/components/film/product-card"
 import { ReviewsBlock, StepsGrid } from "@/components/film/sections"
 import { Reveal } from "@/components/film/reveal"
 import { DEFAULT_WHATSAPP_MESSAGE, whatsappLink } from "@/lib/film"
+import { CallButton } from "@/components/seo/call-button"
 
 interface LandingPageTemplateProps {
   title: string
@@ -77,6 +78,7 @@ export function LandingPageTemplate({
                   <WhatsAppIcon className="text-whatsapp" /> WhatsApp
                 </a>
               </FilmButton>
+              <CallButton />
             </div>
             {bullets.length ? (
               <ul className="mt-10 grid border-t border-border md:grid-cols-3">
