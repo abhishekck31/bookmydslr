@@ -40,3 +40,7 @@ next-env.d.ts
 /prisma/*.db
 /prisma/*.db-journal
 .vercel
+
+# cloudflare local state
+.wrangler/
+.dev.vars*

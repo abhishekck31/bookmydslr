@@ -19,6 +19,12 @@ import {
 
 export const revalidate = 300
 
+// Cloudflare build: one page per category. Elsewhere pages render on request.
+export async function generateStaticParams() {
+  if (process.env.STATIC_EXPORT !== "1") return []
+  return (await fetchCategories()).map((c) => ({ category: c.slug }))
+}
+
 export async function generateMetadata({
   params,
 }: {
