@@ -507,6 +507,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/canon-camera-rental-bangalore", label: "Canon Camera Rental", description: "All Canon DSLR and mirrorless bodies." },
       { href: "/rentals/youtube-vlogging-camera-rental-bangalore", label: "YouTube and Vlog Cameras", description: "Compact cameras for creators." },
       { href: "/rentals/cheap-dslr-rental-bangalore", label: "Budget DSLR Rental", description: "The lowest-cost cameras for students and first-timers." },
+      { href: "/rentals/canon-eos-m50-mark-ii-rental-bangalore", label: "Canon EOS M50 Mark II", description: "A compact Canon for vlogs and travel." },
     ],
   },
   {
@@ -616,6 +617,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rental-equipment/nikon-cameras-lenses", label: "Nikon Cameras and Lenses", description: "The full Nikon DSLR and lens category." },
       { href: "/rental-equipment/nikon-mirrorless", label: "Nikon Mirrorless", description: "Z-series bodies and lenses." },
       { href: "/rentals/dslr-camera-rental-bangalore", label: "DSLR Rental Bangalore", description: "Canon and Nikon DSLRs side by side." },
+      { href: "/rentals/nikon-d850-rental-bangalore", label: "Nikon D850 Rental", description: "45.7 MP full frame for weddings and detail." },
     ],
   },
   {
@@ -790,6 +792,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/insta360-rental-bangalore", label: "Insta360 Rental", description: "360-degree cameras for treks and rides." },
       { href: "/rental-equipment/gopro-insta360", label: "GoPro and Insta360", description: "The full action camera category." },
       { href: "/rentals/dji-osmo-pocket-rental-bangalore", label: "DJI Osmo Pocket Rental", description: "Pocket gimbal cameras for travel vlogs." },
+      { href: "/rentals/travel-camera-rental-bangalore", label: "Travel Camera Rental", description: "Which camera to take on your trip." },
     ],
   },
   {
@@ -1128,6 +1131,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/lens-rental-bangalore", label: "All Lens Rentals", description: "Every lens, from wide to telephoto." },
       { href: "/rentals/sony-a6700-rental-bangalore", label: "Sony A6700 Rental", description: "An APS-C body that adds reach to any lens." },
       { href: "/rental-equipment/tripods-sliders-supports", label: "Tripods and Monopods", description: "Support for heavy lenses." },
+      { href: "/rentals/canon-eos-r7-r10-rental-bangalore", label: "Canon EOS R7 and R10", description: "Crop-sensor bodies that add reach." },
     ],
   },
 
@@ -1191,6 +1195,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/sony-a7-iv-rental-bangalore", label: "Sony A7 IV Rental", description: "A hybrid body for photo and film." },
       { href: "/rentals/sony-g-master-lens-rental-bangalore", label: "Sony G Master Lenses", description: "Fast zooms and primes for wedding days." },
       { href: "/rental-equipment/photography-lights-flash", label: "Flashes and Lights", description: "On-camera and portable flash units." },
+      { href: "/rentals/pre-wedding-shoot-camera-rental-bangalore", label: "Pre-Wedding Shoot Kit", description: "Portrait lenses, a gimbal and a drone." },
     ],
   },
   {
@@ -1247,6 +1252,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/dji-osmo-pocket-rental-bangalore", label: "DJI Osmo Pocket Rental", description: "Pocket gimbal cameras for vlogs." },
       { href: "/rentals/wireless-mic-rental-bangalore", label: "Wireless Mics", description: "Clean audio for talking videos." },
       { href: "/rentals/podcast-equipment-rental-bangalore", label: "Podcast Equipment", description: "A full studio setup for video podcasts." },
+      { href: "/rentals/sony-zv-e10-rental-bangalore", label: "Sony ZV-E10 Rental", description: "Sony's creator camera with a flip screen." },
     ],
   },
   {
@@ -1362,6 +1368,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/filmmaking-equipment-rental-bangalore", label: "Filmmaking Equipment", description: "The wider filmmaking range." },
       { href: "/rentals/sony-fx30-rental-bangalore", label: "Sony FX30 Rental", description: "A cinema camera that suits first films." },
       { href: "/rentals/camera-gimbal-rental-bangalore", label: "Camera Gimbals", description: "DJI RS gimbals for moving shots." },
+      { href: "/rentals/music-video-equipment-rental-bangalore", label: "Music Video Kit", description: "Low-light cameras, RGB lights and movement." },
     ],
   },
   {
@@ -1478,6 +1485,1230 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/cheap-dslr-rental-bangalore", label: "Budget DSLR Rental", description: "The lowest-cost cameras to rent." },
       { href: "/rental-equipment", label: "All Rental Equipment", description: "Every item with its live day rate." },
       { href: "/how-it-works", label: "How Renting Works", description: "Booking, pickup, return and deposit." },
+    ],
+  },
+  /* ------------------------------------------------------------ */
+  /* Batch added 2026-12-23                                        */
+  /* ------------------------------------------------------------ */
+  {
+    slug: "sony-zv-e10-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Sony ZV-E10 Rental Bangalore | ZV-E10 II | Book My DSLR",
+    description:
+      "Rent the Sony ZV-E10 or ZV-E10 Mark II in Bangalore for YouTube, reels and vlogs. Add a wide lens, a wireless mic and a light.",
+    h1: "Sony ZV-E10 Rental in Bangalore",
+    intro:
+      "The Sony ZV-E10 and ZV-E10 Mark II are interchangeable-lens cameras built for creators: a flip-out screen, a good built-in mic and settings that make talking-to-camera videos easy. Rent one for a channel launch, a brand shoot or a trip.",
+    primaryKeyword: "Sony ZV-E10 rental Bangalore",
+    keywordVariants: ["zv-e10 rent", "zv-e10 ii rent", "vlogging camera on rent"],
+    heroBullets: [
+      "ZV-E10 and ZV-E10 Mark II creator cameras",
+      "Flip-out screen and creator modes",
+      "Takes any Sony E-mount lens",
+    ],
+    filter: { nameIncludes: ["zv-e10"] },
+    alsoShow: { nameIncludes: ["sigma 30mm f/1.4", "sony 50mm f/1.8 (aps-c)", "tamron 17-70mm", "dji mic mini", "simpex ring led", "gorillapod"] },
+    sections: [
+      {
+        title: "What makes it a creator camera",
+        paragraphs: [
+          "Both models have a side-flipping screen so you can frame yourself, a three-capsule mic with a windscreen, a product showcase setting that shifts focus to an item you hold up, and a one-button background blur. They use the Sony E mount, so you can swap lenses for wide vlogs or blurry-background interviews.",
+          "There's no viewfinder and no in-body stabilisation, so for walking shots use a lens with stabilisation, a small gimbal, or switch to a DJI Osmo Pocket.",
+        ],
+      },
+      {
+        title: "ZV-E10 or Mark II?",
+        paragraphs: [
+          "The Mark II is the newer version, with a higher-resolution sensor, 10-bit 4K video for better colour grading and a much larger battery, so it lasts longer on a shoot day. The original ZV-E10 costs less per day and is plenty for talking-head videos and reels.",
+        ],
+      },
+      bookingSection("ZV-E10"),
+    ],
+    faqs: [
+      priceFaq("Sony ZV-E10"),
+      {
+        question: "Which lens should I rent with a ZV-E10 for vlogging?",
+        answer: "A wide, fast lens works best at arm's length. The Sigma 30mm f/1.4 is popular for desk videos and low light; the Tamron 17-70mm f/2.8 covers wider walk-and-talk shots.",
+      },
+      {
+        question: "Do I still need an external mic?",
+        answer: "The built-in mic is good indoors at close range. Outdoors or more than an arm's length away, a clip-on wireless mic sounds far better.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/youtube-vlogging-camera-rental-bangalore", label: "YouTube and Vlog Cameras", description: "Compare creator cameras side by side." },
+      { href: "/rentals/sony-a6700-rental-bangalore", label: "Sony A6700 Rental", description: "Step up to stabilisation and a viewfinder." },
+      { href: "/rentals/wireless-mic-rental-bangalore", label: "Wireless Mics", description: "Clip-on mics for talking videos." },
+    ],
+  },
+  {
+    slug: "sony-a6000-a6100-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Sony A6000 and A6100 Rental Bangalore | Book My DSLR",
+    description:
+      "Rent a budget Sony mirrorless camera in Bangalore: the Sony A6000 with lens or the A6100 with dual lenses. Good for students and trips.",
+    h1: "Sony A6000 and A6100 Rental in Bangalore",
+    intro:
+      "The Sony A6000 and A6100 are small, affordable mirrorless cameras that still take sharp photos and use the same E-mount lenses as Sony's bigger bodies. They're a good pick for students, family functions and travel when you want more than a phone.",
+    primaryKeyword: "Sony A6000 rent Bangalore",
+    keywordVariants: ["sony a6100 rent", "budget mirrorless camera rental", "sony camera for rent"],
+    heroBullets: [
+      "A6000 with lens and A6100 with dual lenses",
+      "Light, simple and low cost per day",
+      "Upgrade lenses any time with Sony E mount",
+    ],
+    filter: { nameIncludes: ["a6000", "ilce-6100"] },
+    alsoShow: { nameIncludes: ["sony 50mm f/1.8 (aps-c)", "55–210mm", "sigma 30mm f/1.4", "vct-888rm"] },
+    sections: [
+      {
+        title: "Which one to choose",
+        paragraphs: [
+          "The A6000 is the lowest-cost Sony body we rent and shoots good 24 MP photos and Full HD video, with a built-in viewfinder for bright days. The A6100 adds 4K video, a screen that flips up for selfies and vlogs, and faster subject-tracking autofocus. Ours comes with two lenses, so you can switch from wide to zoom.",
+        ],
+      },
+      {
+        title: "Getting better results",
+        bullets: [
+          "Add the Sony 50mm f/1.8 for portraits with a soft background",
+          "Add the 55-210mm zoom for stage shows and sports days",
+          "Carry a spare battery; these small bodies use them up fast",
+        ],
+        paragraphs: [],
+      },
+      bookingSection("Sony A6000 or A6100"),
+    ],
+    faqs: [
+      priceFaq("Sony A6000 and A6100"),
+      {
+        question: "Do they come with lenses?",
+        answer: "Yes. The A6000 listing includes a lens and the A6100 listing includes two lenses, as the product names say.",
+      },
+      {
+        question: "Is the A6000 good for a beginner?",
+        answer: "Yes. Put it on auto mode for a first outing, then try aperture priority for portraits once you're comfortable.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/sony-zv-e10-rental-bangalore", label: "Sony ZV-E10 Rental", description: "A creator-focused Sony at a similar price." },
+      { href: "/rentals/cheap-dslr-rental-bangalore", label: "Budget DSLR Rental", description: "Low-cost Canon and Nikon options." },
+      { href: "/rentals/sony-camera-rental-bangalore", label: "Sony Camera Rental", description: "Every Sony body we rent." },
+    ],
+  },
+  {
+    slug: "sony-a7r-v-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Sony A7R V Rental Bangalore | High-Resolution | Book My DSLR",
+    description:
+      "Rent the Sony A7R V or A7R III in Bangalore for product, fashion, architecture and landscape photos that need maximum detail.",
+    h1: "Sony A7R V Rental in Bangalore",
+    intro:
+      "When the photos will be printed large, cropped hard or used for catalogues, rent a high-resolution body. We have the Sony A7R V, which also records 8K video, and the lower-cost A7R III.",
+    primaryKeyword: "Sony A7R V rental Bangalore",
+    keywordVariants: ["sony a7r5 rent", "a7r iii rent", "high resolution camera rental"],
+    heroBullets: [
+      "A7R V: 61 MP full frame with 8K video",
+      "A7R III: 42 MP at a lower day rate",
+      "Pairs with Sony G Master lenses",
+    ],
+    filter: { nameIncludes: ["a7rv", "a7r iii"] },
+    alsoShow: { nameIncludes: ["fe 90mm macro", "16-35mm f/2.8 gm", "fe 24-70mm f/2.8 gm", "85mm f/1.4 gm", "vct-888rm"] },
+    sections: [
+      {
+        title: "Who needs this much resolution",
+        paragraphs: [
+          "The A7R V's 61 MP sensor captures enough detail to crop a single product out of a group shot or print a landscape wall-size. That's why product, e-commerce, fashion, architecture and landscape photographers rent it. The A7R III's 42 MP is still far more than most cameras and costs less per day.",
+          "For everyday events and weddings, the extra resolution mostly means bigger files; an A7 IV or A7 III is usually the better fit there.",
+        ],
+      },
+      {
+        title: "Lenses that keep up",
+        paragraphs: [
+          "High-resolution sensors show every weakness in a lens, so pair them with sharp glass: the Sony FE 90mm Macro for products, the 16-35mm f/2.8 GM for interiors, and the 24-70mm or 85mm GM for fashion. Use a tripod for product and architecture work.",
+        ],
+      },
+      bookingSection("A7R"),
+    ],
+    faqs: [
+      priceFaq("Sony A7R V"),
+      {
+        question: "Will I need bigger memory cards?",
+        answer: "Yes. Files from a 61 MP camera are large, especially in RAW. Bring fast, high-capacity cards and plan time to copy them.",
+      },
+      {
+        question: "Are these body only?",
+        answer: "Yes, both listings are bodies. Add any Sony E-mount lens from the site.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/product-photography-equipment-rental-bangalore", label: "Product Photography Kit", description: "Lights, macro lens and support for products." },
+      { href: "/rentals/sony-g-master-lens-rental-bangalore", label: "Sony G Master Lenses", description: "Sharp Sony glass for high-resolution bodies." },
+      { href: "/rentals/sony-a7-iv-rental-bangalore", label: "Sony A7 IV Rental", description: "A hybrid body for events and weddings." },
+    ],
+  },
+  {
+    slug: "canon-eos-r7-r10-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Canon EOS R7 and R10 Rental Bangalore | Book My DSLR",
+    description:
+      "Rent the Canon EOS R7 or EOS R10 APS-C mirrorless cameras in Bangalore for sports, wildlife, events and travel. RF and adapted EF lenses.",
+    h1: "Canon EOS R7 and R10 Rental in Bangalore",
+    intro:
+      "The Canon EOS R7 and R10 are fast APS-C mirrorless cameras. Their crop sensor gives every lens extra reach, which suits sports days, birds and stage events. Both take Canon RF lenses, and Canon EF lenses with an adapter.",
+    primaryKeyword: "Canon R7 rental Bangalore",
+    keywordVariants: ["canon r10 rent", "canon eos r7 on rent", "canon mirrorless camera rental"],
+    heroBullets: [
+      "EOS R7: 32.5 MP with in-body stabilisation",
+      "EOS R10: 24.2 MP, light and lower cost",
+      "RF lenses, or EF lenses with an adapter",
+    ],
+    filter: { nameIncludes: ["eos r7", "eos r10"] },
+    alsoShow: { nameIncludes: ["rf 24–105mm f/4 l", "rf 600mm", "mount adapter (rf to ef)", "ef 100–400mm", "sigma 150-500mm f/5-6.3 dg", "lp-e6"] },
+    sections: [
+      {
+        title: "R7 or R10?",
+        paragraphs: [
+          "The R7 has a 32.5 MP sensor, in-body stabilisation and two card slots, so it handles long lenses and paid jobs well. The R10 is lighter, has a 24.2 MP sensor and one card slot, and costs less per day. Both have quick subject-tracking autofocus and shoot fast bursts for action.",
+        ],
+      },
+      {
+        title: "Lenses for reach",
+        paragraphs: [
+          "With the RF-to-EF adapter, our Canon EF 100-400mm and Sigma 150-500mm fit and become even longer on these crop sensors, good for birds and sports. The RF 600mm f/11 is a light option for wildlife. For general use, the RF 24-105mm covers most situations.",
+        ],
+      },
+      bookingSection("EOS R7 or R10"),
+    ],
+    faqs: [
+      priceFaq("Canon EOS R7 and R10"),
+      {
+        question: "Are the R7 and R10 body only?",
+        answer: "The listings are the camera bodies. Add an RF lens, or EF lenses with the RF-to-EF adapter.",
+      },
+      {
+        question: "Which battery do they use?",
+        answer: "The R7 uses Canon LP-E6 type batteries, which we rent. Ask us about spares for the R10 when you book.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/telephoto-lens-rental-bangalore", label: "Telephoto Lenses", description: "Long lenses for wildlife and sports." },
+      { href: "/rentals/canon-eos-r6-mark-ii-rental-bangalore", label: "Canon EOS R6 Mark II", description: "Canon full frame for weddings and low light." },
+      { href: "/rentals/canon-camera-rental-bangalore", label: "Canon Camera Rental", description: "Every Canon body we rent." },
+    ],
+  },
+  {
+    slug: "canon-eos-m50-mark-ii-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Canon EOS M50 Mark II Rental Bangalore | Book My DSLR",
+    description:
+      "Rent the Canon EOS M50 Mark II or EOS M200 in Bangalore for vlogs, reels and travel. Add EF-M lenses or adapt Canon EF lenses.",
+    h1: "Canon EOS M50 Mark II Rental in Bangalore",
+    intro:
+      "The Canon EOS M50 Mark II is a compact mirrorless camera with a fully articulating screen and Canon's dependable face-tracking autofocus. It's a favourite for vlogs, reels and travel. The smaller EOS M200 is a lower-cost option.",
+    primaryKeyword: "Canon M50 Mark II rent",
+    keywordVariants: ["canon m50 rent bangalore", "canon m200 rent", "canon vlogging camera rental"],
+    heroBullets: [
+      "EOS M50 Mark II and EOS M200",
+      "Flip screen and face-tracking autofocus",
+      "EF-M lenses, or Canon EF lenses with an adapter",
+    ],
+    filter: { nameIncludes: ["m50 mark ii", "eos m200"] },
+    alsoShow: { nameIncludes: ["sigma 16mm f/1.4", "ef-m 18–150mm", "viltrox ef-eos m", "ef 50mm f/1.8", "lp-e12", "rode wireless go ii"] },
+    sections: [
+      {
+        title: "Why vloggers like the M50 Mark II",
+        paragraphs: [
+          "The screen flips round to face you, the autofocus follows your eyes as you move, and the body is small enough for a day bag. It has a viewfinder for bright outdoor photos, a mic input for an external mic, and records 4K, though Full HD is where its autofocus works best.",
+          "The EOS M200 is even smaller and simpler, with a flip-up screen, and suits casual vlogs and family trips.",
+        ],
+      },
+      {
+        title: "Lenses for EF-M",
+        bullets: [
+          "Sigma 16mm f/1.4: wide and bright, the classic vlogging lens",
+          "Canon EF-M 18-150mm: one zoom for travel",
+          "Canon EF lenses like the 50mm f/1.8 via the EF-EOS M adapter",
+        ],
+        paragraphs: [],
+      },
+      bookingSection("EOS M50 Mark II"),
+    ],
+    faqs: [
+      priceFaq("Canon EOS M50 Mark II"),
+      {
+        question: "Will Canon RF lenses fit the M50 Mark II?",
+        answer: "No. It uses the EF-M mount. EF-M lenses fit directly, and Canon EF/EF-S lenses fit with an EF-EOS M adapter, which we rent.",
+      },
+      {
+        question: "Is the M50 Mark II good for photos too?",
+        answer: "Yes. Its 24 MP APS-C sensor takes good photos for events, portraits and travel.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/youtube-vlogging-camera-rental-bangalore", label: "YouTube and Vlog Cameras", description: "Other creator cameras to compare." },
+      { href: "/rental-equipment/canon-ef-m-lenses", label: "Canon EF-M Lenses", description: "Lenses that fit the M50 and M200." },
+      { href: "/rentals/canon-eos-r50-rental-bangalore", label: "Canon EOS R50 Rental", description: "Canon's newer beginner mirrorless camera." },
+    ],
+  },
+  {
+    slug: "canon-80d-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Canon 80D Rental Bangalore | Canon 70D, 77D | Book My DSLR",
+    description:
+      "Rent the Canon EOS 80D DSLR in Bangalore, or the 70D, 77D and 7D Mark II. Reliable for events, college shoots and photography practice.",
+    h1: "Canon 80D Rental in Bangalore",
+    intro:
+      "The Canon EOS 80D is a dependable mid-range DSLR with a vari-angle touchscreen and smooth Dual Pixel autofocus for video. We also rent the 70D, 77D and the sports-oriented 7D Mark II, all on the same Canon EF lens system.",
+    primaryKeyword: "Canon 80D rent",
+    keywordVariants: ["canon 80d on rent bangalore", "canon 70d rent", "canon dslr rental"],
+    heroBullets: [
+      "Canon 80D, 70D, 77D and 7D Mark II",
+      "Vari-angle screen and Dual Pixel autofocus",
+      "Works with every Canon EF and EF-S lens",
+    ],
+    filter: { nameIncludes: ["80d", "70d", "77d", "7d mark ii"] },
+    alsoShow: { nameIncludes: ["ef 50mm f/1.8", "ef-s 10–18mm", "tamron sp 24–70mm", "ef-s 55–250mm", "lp-e6"] },
+    sections: [
+      {
+        title: "Choosing a mid-range Canon DSLR",
+        bullets: [
+          "80D: 24 MP, the best all-rounder of the group, with a weather-sealed body",
+          "77D: similar image quality in a lighter body",
+          "70D: older and lower cost, still good for photos and Full HD video",
+          "7D Mark II: fast burst shooting for sports and birds",
+        ],
+        paragraphs: [
+          "These cameras record Full HD video rather than 4K. For 4K, look at the Canon EOS R50 or a Sony mirrorless body.",
+        ],
+      },
+      {
+        title: "Lenses to pair",
+        paragraphs: [
+          "The EF 50mm f/1.8 is the cheapest way to get soft-background portraits. The EF-S 10-18mm is great for interiors and landscapes, the Tamron 24-70mm f/2.8 for events in low light, and the EF-S 55-250mm for stage and sports.",
+        ],
+      },
+      bookingSection("Canon 80D"),
+    ],
+    faqs: [
+      priceFaq("Canon 80D"),
+      {
+        question: "Does the 80D come with a lens?",
+        answer: "Check the product name; body-only listings have no lens. Add any Canon EF or EF-S lens from the site.",
+      },
+      {
+        question: "Which battery does the 80D use?",
+        answer: "Canon LP-E6 type batteries, which we rent separately. One spare is enough for most event days.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/dslr-camera-rental-bangalore", label: "DSLR Rental Bangalore", description: "Every Canon and Nikon DSLR." },
+      { href: "/rentals/canon-1500d-rental-bangalore", label: "Canon 1500D Rental", description: "Entry-level Canon DSLRs at a lower rate." },
+      { href: "/rental-equipment/canon-ef-ef-s-lenses", label: "Canon EF and EF-S Lenses", description: "Lenses that fit these cameras." },
+    ],
+  },
+  {
+    slug: "canon-1500d-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Canon 1500D Rental Bangalore | Beginner DSLR | Book My DSLR",
+    description:
+      "Rent the Canon EOS 1500D, 1200D, 1300D, 200D or 750D in Bangalore. Low-cost beginner DSLRs for college projects, trips and functions.",
+    h1: "Canon 1500D Rental in Bangalore",
+    intro:
+      "Entry-level Canon DSLRs like the EOS 1500D are the cheapest way to shoot with a real camera and interchangeable lenses. They're popular with students, first-time photographers and families covering a function.",
+    primaryKeyword: "Canon 1500D on rent",
+    keywordVariants: ["canon 1500d rent bangalore", "canon 200d rent", "beginner dslr rental"],
+    heroBullets: [
+      "Canon 1500D, 1300D, 1200D, 1100D and 550D",
+      "Canon 200D, 200D Mark II and 750D with flip or touch screens",
+      "Add an EF 50mm f/1.8 for portraits",
+    ],
+    filter: { nameIncludes: ["1500d", "1300d", "1200d", "1100d", "550d", "200d", "750d"] },
+    alsoShow: { nameIncludes: ["ef 50mm f/1.8", "ef-s 55–250mm", "ef 75–300mm", "lp-e10"] },
+    sections: [
+      {
+        title: "Which beginner Canon to pick",
+        bullets: [
+          "1500D, 1300D, 1200D: simple controls and Wi-Fi on the newer models; the best value",
+          "200D and 200D Mark II: small and light with a flip-out touchscreen",
+          "750D: a touchscreen and slightly faster handling",
+          "550D and 1100D: the lowest-cost bodies for practice",
+        ],
+        paragraphs: [],
+      },
+      {
+        title: "First-shoot tips",
+        paragraphs: [
+          "Start in the green auto mode, then try portrait or aperture-priority (Av) mode for blurry backgrounds. Keep the sun behind you for group photos and use the flash indoors. Charge the battery the night before, and carry a spare if you'll shoot all day.",
+        ],
+      },
+      bookingSection("Canon DSLR"),
+    ],
+    faqs: [
+      priceFaq("Canon 1500D"),
+      {
+        question: "Do these cameras come with a kit lens?",
+        answer: "Check each product name. Where it isn't listed, tell us when you book and we'll suggest a lens that's free on your dates.",
+      },
+      {
+        question: "Can I shoot video on a 1500D?",
+        answer: "Yes, in Full HD. For 4K or vlogs with a flip screen, consider the Canon EOS R50 or Sony ZV-E10.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/cheap-dslr-rental-bangalore", label: "Budget DSLR Rental", description: "All the lowest-cost cameras." },
+      { href: "/rentals/canon-80d-rental-bangalore", label: "Canon 80D Rental", description: "A step up for events and video." },
+      { href: "/rentals/canon-eos-r50-rental-bangalore", label: "Canon EOS R50 Rental", description: "A beginner mirrorless with 4K." },
+    ],
+  },
+  {
+    slug: "canon-5d-mark-iii-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Canon 5D Mark III Rental Bangalore | Book My DSLR",
+    description:
+      "Rent the Canon EOS 5D Mark III full-frame DSLR in Bangalore. A wedding and portrait workhorse that works with every Canon EF lens.",
+    h1: "Canon 5D Mark III Rental in Bangalore",
+    intro:
+      "The Canon 5D Mark III is the full-frame DSLR many wedding and portrait photographers learned on. If you shoot Canon EF lenses and want full-frame quality with a familiar layout, rent it by the day.",
+    primaryKeyword: "Canon 5D Mark III rent",
+    keywordVariants: ["5d mark iii rental bangalore", "canon full frame dslr rent", "canon 5d on rent"],
+    heroBullets: [
+      "22 MP full-frame Canon DSLR, body only",
+      "CF and SD card slots for backup recording",
+      "Pairs with Canon EF L and third-party lenses",
+    ],
+    filter: { nameIncludes: ["5d mark iii"] },
+    alsoShow: { nameIncludes: ["ef 85mm f/1.8", "tamron sp 24–70mm", "ef 16–35mm f/4l", "ef 24–105mm", "tamron 70–200mm telephoto lens (canon", "lp-e6", "v1 flash for canon"] },
+    sections: [
+      {
+        title: "Why it's still worth renting",
+        paragraphs: [
+          "Its full-frame sensor gives clean, natural colour and shallow depth of field, and the optical viewfinder has no lag. Two card slots, CF and SD, let you record a backup copy of every frame, which matters at a wedding. Video is Full HD, so for 4K pick a mirrorless body instead.",
+        ],
+      },
+      {
+        title: "A classic Canon kit",
+        bullets: [
+          "Tamron 24-70mm f/2.8 or Canon 24-105mm for coverage",
+          "Canon 85mm f/1.8 for portraits",
+          "Tamron 70-200mm for ceremonies and stage",
+          "Godox V1 flash for Canon and two spare LP-E6 batteries",
+        ],
+        paragraphs: [],
+      },
+      bookingSection("5D Mark III"),
+    ],
+    faqs: [
+      priceFaq("Canon 5D Mark III"),
+      {
+        question: "Does it take SD cards?",
+        answer: "It has one CF slot and one SD slot. You can shoot with SD alone, but a CF card lets you use the backup slot.",
+      },
+      {
+        question: "5D Mark III or EOS R6 Mark II?",
+        answer: "The R6 Mark II has better autofocus, stabilisation and 4K video. The 5D Mark III costs less per day and is a solid choice for photos.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/canon-eos-r6-mark-ii-rental-bangalore", label: "Canon EOS R6 Mark II", description: "Canon's newer full-frame mirrorless body." },
+      { href: "/rentals/wedding-camera-rental-bangalore", label: "Wedding Camera Kits", description: "Full wedding kits with lenses and flash." },
+      { href: "/rentals/portrait-lens-rental-bangalore", label: "Portrait Lenses", description: "85mm and 50mm lenses for portraits." },
+    ],
+  },
+  {
+    slug: "nikon-d850-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Nikon D850 Rental Bangalore | Book My DSLR",
+    description:
+      "Rent the Nikon D850 45.7 MP full-frame DSLR in Bangalore for weddings, landscapes, products and fashion. Add Nikon-mount lenses.",
+    h1: "Nikon D850 Rental in Bangalore",
+    intro:
+      "The Nikon D850 is Nikon's high-resolution full-frame DSLR: 45.7 MP, fast handling and an excellent optical viewfinder. Nikon shooters rent it for weddings, landscapes, fashion and product work. We also rent the full-frame D610 at a lower rate.",
+    primaryKeyword: "Nikon D850 rent",
+    keywordVariants: ["nikon d850 rental bangalore", "nikon full frame camera rent", "nikon d610 rent"],
+    heroBullets: [
+      "45.7 MP full-frame Nikon DSLR, body only",
+      "Nikon D610 full frame as a lower-cost option",
+      "Nikon F-mount lenses from Nikon, Sigma and Tamron",
+    ],
+    filter: { nameIncludes: ["d850", "d610"] },
+    alsoShow: { nameIncludes: ["24-120mm f/4g", "sigma 24mm f/1.4 dg hsm art", "tamron 70-200mm f2.8 lense (nikon", "nikon 50mm f/1.8", "sigma 150–500mm (nikon"] },
+    sections: [
+      {
+        title: "What the D850 is good at",
+        paragraphs: [
+          "Its 45.7 MP sensor gives room to crop and print large, while still shooting fast enough for events. It records 4K video and has two card slots. For weddings it's a strong choice if you already own Nikon lenses or know Nikon controls.",
+          "The D610 is an older 24 MP full-frame body with Full HD video. It costs less and still gives full-frame low-light quality.",
+        ],
+      },
+      {
+        title: "Lenses for the D850",
+        bullets: [
+          "Nikon AF-S 24-120mm f/4: one lens for most of an event",
+          "Sigma 24mm f/1.4 Art: interiors, night and storytelling",
+          "Tamron 70-200mm f/2.8: ceremonies and portraits",
+          "Sigma 150-500mm: wildlife and sports",
+        ],
+        paragraphs: [],
+      },
+      bookingSection("Nikon D850"),
+    ],
+    faqs: [
+      priceFaq("Nikon D850"),
+      {
+        question: "Which memory cards does the D850 need?",
+        answer: "It has one XQD slot and one SD slot. You can shoot to SD alone; ask us when you book if you need an XQD card.",
+      },
+      {
+        question: "Is the D850 body only?",
+        answer: "Yes. Add a Nikon F-mount lens from the site.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/nikon-camera-rental-bangalore", label: "Nikon Camera Rental", description: "Every Nikon body we rent." },
+      { href: "/rentals/nikon-d5600-rental-bangalore", label: "Nikon D5600 Rental", description: "A lighter Nikon for travel and functions." },
+      { href: "/rentals/wedding-camera-rental-bangalore", label: "Wedding Camera Kits", description: "Two-body wedding kits." },
+    ],
+  },
+  {
+    slug: "nikon-d5600-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Nikon D5600 Rental Bangalore | Dual Lens | Book My DSLR",
+    description:
+      "Rent the Nikon D5600 dual-lens kit in Bangalore, or the D5300, D7500 and D7200. Easy Nikon DSLRs for trips, functions and events.",
+    h1: "Nikon D5600 Rental in Bangalore",
+    intro:
+      "The Nikon D5600 is a light DSLR with a vari-angle touchscreen, and ours comes as a dual-lens kit, so you can switch from wide shots to zoom. We also rent the D5300 with lens, and the faster D7200 and D7500.",
+    primaryKeyword: "Nikon D5600 rent",
+    keywordVariants: ["nikon d5600 on rent bangalore", "nikon d7500 rent", "nikon dslr rental"],
+    heroBullets: [
+      "D5600 dual-lens kit and D5300 with lens",
+      "D7500 with 18-140mm and D7200 for events",
+      "Vari-angle screen on the D5300 and D5600",
+    ],
+    filter: { nameIncludes: ["d5600", "d5300", "d7500", "d7200"] },
+    alsoShow: { nameIncludes: ["nikon 50mm f/1.8", "24-120mm f/4g", "en-el14a"] },
+    sections: [
+      {
+        title: "D5600, D5300 or D7500?",
+        bullets: [
+          "D5600 dual lens: the easiest all-in-one kit for trips and functions",
+          "D5300 with lens: similar handling at a lower rate",
+          "D7500 with 18-140mm: faster autofocus and handling for events, plus 4K video",
+          "D7200: a sturdy body for events and sports",
+        ],
+        paragraphs: [],
+      },
+      {
+        title: "Small additions that help",
+        paragraphs: [
+          "Add the Nikon 50mm f/1.8 for portraits with a blurred background, and a spare EN-EL14a battery for the D5300 or D5600 if you'll be shooting all day.",
+        ],
+      },
+      bookingSection("Nikon D5600"),
+    ],
+    faqs: [
+      priceFaq("Nikon D5600"),
+      {
+        question: "Which lenses come with the D5600?",
+        answer: "The listing is a dual-lens kit with two lenses. Ask when you book if you need the exact focal lengths.",
+      },
+      {
+        question: "Is the D5600 good for beginners?",
+        answer: "Yes. Its guide mode and touchscreen make it easy, and it still has manual controls when you're ready.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/nikon-camera-rental-bangalore", label: "Nikon Camera Rental", description: "All Nikon DSLRs and mirrorless bodies." },
+      { href: "/rentals/nikon-z50-rental-bangalore", label: "Nikon Z50 Rental", description: "Nikon's compact mirrorless option." },
+      { href: "/rentals/travel-camera-rental-bangalore", label: "Travel Camera Rental", description: "Cameras for trips out of Bangalore." },
+    ],
+  },
+  {
+    slug: "nikon-z50-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Nikon Z50 and Z30 Rental Bangalore | Book My DSLR",
+    description:
+      "Rent the Nikon Z50 or Z30 mirrorless camera in Bangalore for travel, vlogs and events. Light APS-C bodies with 4K video.",
+    h1: "Nikon Z50 and Z30 Rental in Bangalore",
+    intro:
+      "The Nikon Z50 and Z30 are small APS-C mirrorless cameras with 4K video. The Z50 has a viewfinder for photography; the Z30 drops it and adds a side-flipping screen for vlogging.",
+    primaryKeyword: "Nikon Z50 rent",
+    keywordVariants: ["nikon z30 rent", "nikon mirrorless camera rental bangalore", "nikon z50 on rent"],
+    heroBullets: [
+      "Nikon Z50 with a built-in viewfinder",
+      "Nikon Z30 kit with 16-50mm for vlogging",
+      "Add the Z DX 50-250mm for reach",
+    ],
+    filter: { nameIncludes: ["z50", "z 30"] },
+    alsoShow: { nameIncludes: ["50–250mm", "dji mic mini", "gorillapod"] },
+    sections: [
+      {
+        title: "Z50 or Z30?",
+        paragraphs: [
+          "Choose the Z50 if you'll take mostly photos, especially outdoors, where a viewfinder helps in bright sun. Choose the Z30 kit if you'll film yourself: its screen flips to the side so you can frame your shot, and it's lighter to hold at arm's length.",
+          "Both record 4K video and use Nikon's Z mount, so they share lenses.",
+        ],
+      },
+      {
+        title: "Lenses",
+        paragraphs: [
+          "The Z30 comes with the Z DX 16-50mm kit lens. Add the Z DX 50-250mm for wildlife, sports days or stage shows. Nikon F-mount DSLR lenses need Nikon's FTZ adapter; message us before booking if you plan to use them.",
+        ],
+      },
+      bookingSection("Nikon Z50 or Z30"),
+    ],
+    faqs: [
+      priceFaq("Nikon Z50 and Z30"),
+      {
+        question: "Does the Z50 come with a lens?",
+        answer: "Check the product name when you book. The Z30 listing is a kit with the 16-50mm lens.",
+      },
+      {
+        question: "Is the Z30 good for YouTube?",
+        answer: "Yes. Add a clip-on wireless mic for clean sound and it's a complete vlogging setup.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rental-equipment/nikon-mirrorless", label: "Nikon Mirrorless", description: "The Nikon Z category." },
+      { href: "/rentals/youtube-vlogging-camera-rental-bangalore", label: "YouTube and Vlog Cameras", description: "Other cameras for creators." },
+      { href: "/rentals/nikon-d5600-rental-bangalore", label: "Nikon D5600 Rental", description: "A Nikon DSLR dual-lens kit." },
+    ],
+  },
+  {
+    slug: "dji-mini-4-pro-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "DJI Mini 4 Pro Drone Rental Bangalore | Book My DSLR",
+    description:
+      "Rent the DJI Mini 4 Pro drone in Bangalore, or the DJI Mini SE and Phantom 4. Check airspace rules before you fly. Daily rates.",
+    h1: "DJI Mini 4 Pro Drone Rental in Bangalore",
+    intro:
+      "The DJI Mini 4 Pro is a small, light drone with obstacle sensing all round and a camera that rotates for true vertical video. Rent it for travel, weddings, property and event aerials. We also rent the DJI Mini SE and the Phantom 4.",
+    primaryKeyword: "drone rental Bangalore",
+    keywordVariants: ["dji mini 4 pro rent", "drone for rent in bangalore", "drone camera rental"],
+    heroBullets: [
+      "DJI Mini 4 Pro: under 250 g with all-round obstacle sensing",
+      "DJI Mini SE and Phantom 4 also available",
+      "Shoots vertical video for reels without cropping",
+    ],
+    filter: { nameIncludes: ["mini 4 pro"] },
+    alsoShow: { nameIncludes: ["dji mini se", "phantom 4", "mini 3 pro"] },
+    sections: [
+      {
+        title: "Why the Mini 4 Pro is the drone most people rent",
+        paragraphs: [
+          "It weighs under 250 g, so it's easy to carry on a trip, and its sensors watch for obstacles in every direction, which helps first-time pilots. The camera can rotate to shoot vertical video for reels, and it records smooth 4K for weddings and property tours.",
+          "The DJI Mini SE is a simpler, lower-cost option for practice. The Phantom 4 is a larger, heavier drone that holds steadier in wind.",
+        ],
+      },
+      {
+        title: "Before you fly",
+        bullets: [
+          "Check the DGCA Digital Sky airspace map for your location; parts of Bangalore, including the areas around the airports, are restricted",
+          "Get permission from the venue or property owner",
+          "Charge every battery, the controller and your phone the night before",
+          "Practise take-off, hover and landing in an open space first",
+        ],
+        paragraphs: [
+          "You are responsible for flying within the rules where you fly. If you're unsure, ask us before booking.",
+        ],
+      },
+      bookingSection("drone"),
+    ],
+    faqs: [
+      priceFaq("DJI Mini 4 Pro"),
+      {
+        question: "Can I fly a drone anywhere in Bangalore?",
+        answer: "No. Some zones need permission or are closed to drones. Check the DGCA Digital Sky airspace map for your exact location before you fly.",
+      },
+      {
+        question: "Is the Mini 4 Pro easy for a beginner?",
+        answer: "It's one of the easiest drones to fly, thanks to its obstacle sensing and return-to-home. Still, practise in an open area before a real shoot.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rental-equipment/drones", label: "All Drones", description: "Every drone we rent, with live rates." },
+      { href: "/rentals/real-estate-photography-equipment-rental-bangalore", label: "Real Estate Photography Kit", description: "Wide lenses, 360 cameras and aerials." },
+      { href: "/rentals/pre-wedding-shoot-camera-rental-bangalore", label: "Pre-Wedding Shoot Kit", description: "Cameras, lenses and a drone for couples." },
+    ],
+  },
+  {
+    slug: "wide-angle-lens-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Wide Angle Lens Rental Bangalore | Book My DSLR",
+    description:
+      "Rent wide-angle lenses in Bangalore for interiors, real estate, landscapes and vlogs: Sony 16-35mm GM, Canon 16-35mm, 10-18mm, Tokina 11-16mm.",
+    h1: "Wide Angle Lens Rental in Bangalore",
+    intro:
+      "A wide-angle lens fits a whole room, a building or a big group into one frame. Rent one for real estate, interiors, landscapes, cars or vlogging in tight spaces.",
+    primaryKeyword: "wide angle lens rental Bangalore",
+    keywordVariants: ["wide angle lens on rent", "16-35mm lens rent", "lens for real estate photography rent"],
+    heroBullets: [
+      "Sony E: 16-35mm f/2.8 GM, Tamron 17-28mm, Samyang 14mm",
+      "Canon EF: 16-35mm f/4L, EF-S 10-18mm and 10-22mm, Tokina 11-16mm",
+      "Canon EF-M: Sigma 16mm f/1.4",
+    ],
+    filter: { nameIncludes: ["16-35mm", "16–35mm", "17-28mm", "14mm f 2.8", "10–18mm", "10–22mm", "11–16mm", "sigma 16mm f/1.4"] },
+    sections: [
+      {
+        title: "Match the lens to your camera",
+        bullets: [
+          "Sony full frame: 16-35mm f/2.8 GM, Tamron 17-28mm f/2.8, Samyang 14mm f/2.8",
+          "Canon full frame (EF, or RF with adapter): Canon 16-35mm f/4L",
+          "Canon APS-C: EF-S 10-18mm, EF-S 10-22mm, Tokina 11-16mm",
+          "Canon EOS M: Sigma 16mm f/1.4",
+        ],
+        paragraphs: ["Check the mount in each product name, or tell us your camera and we'll match it."],
+      },
+      {
+        title: "Getting straight lines",
+        paragraphs: [
+          "Wide lenses exaggerate tilt, so keep the camera level, ideally on a tripod at chest height, to stop walls leaning. For interiors, shoot from a corner and turn on every light in the room. Keep people away from the edges of the frame, where they look stretched.",
+        ],
+      },
+      bookingSection("lens"),
+    ],
+    faqs: [
+      priceFaq("wide-angle lens"),
+      {
+        question: "Which wide lens is best for real estate?",
+        answer: "On Sony, the 16-35mm f/2.8 GM. On Canon full frame, the 16-35mm f/4L; on Canon APS-C, the EF-S 10-18mm.",
+      },
+      {
+        question: "Can I use a wide lens for vlogging?",
+        answer: "Yes. A wide lens keeps you and the background in frame at arm's length. The Sigma 16mm f/1.4 on a Canon EOS M is a popular choice.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/real-estate-photography-equipment-rental-bangalore", label: "Real Estate Photography Kit", description: "A full kit for property shoots." },
+      { href: "/rentals/lens-rental-bangalore", label: "All Lens Rentals", description: "Every lens we rent." },
+      { href: "/rentals/portrait-lens-rental-bangalore", label: "Portrait Lenses", description: "The opposite end: 50mm and 85mm." },
+    ],
+  },
+  {
+    slug: "portrait-lens-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Portrait Lens Rental Bangalore | 85mm and 50mm Lenses",
+    description:
+      "Rent 85mm and 50mm portrait lenses in Bangalore for Sony, Canon and Nikon: Sony 85mm GM, Sigma and Samyang 85mm f/1.4, Canon 85mm f/1.8.",
+    h1: "Portrait Lens Rental in Bangalore",
+    intro:
+      "A fast 85mm or 50mm lens is the simplest way to get flattering portraits with a soft, blurred background. Rent one for headshots, pre-wedding shoots, couple portraits or fashion.",
+    primaryKeyword: "portrait lens rental Bangalore",
+    keywordVariants: ["85mm lens rent", "50mm lens on rent", "best lens for portrait photography rent"],
+    heroBullets: [
+      "85mm: Sony GM, Sigma f/1.4, Samyang f/1.4, Canon f/1.8",
+      "50mm: Sony, Samyang, Canon and Nikon options",
+      "For Sony E, Canon EF and Nikon F",
+    ],
+    filter: { nameIncludes: ["85mm f/1.4", "85mm f/1.8", "50mm f/1.4", "50mm f/1.8"], nameExcludes: ["with sigma"] },
+    sections: [
+      {
+        title: "85mm or 50mm?",
+        paragraphs: [
+          "An 85mm lets you stand a few steps back, which flatters faces and blurs the background more. It's the classic choice for headshots and couple portraits. A 50mm shows more of the scene, works in smaller rooms and usually costs less per day. On an APS-C camera, a 50mm behaves much like an 85mm on full frame.",
+        ],
+      },
+      {
+        title: "Options by mount",
+        bullets: [
+          "Sony E: FE 85mm f/1.4 GM, Sigma 85mm f/1.4, Samyang 85mm f/1.4, FE 50mm f/1.8, Samyang 50mm f/1.4, Sony 50mm f/1.8 (APS-C)",
+          "Canon EF: 85mm f/1.8 USM, 50mm f/1.4 USM, 50mm f/1.8 STM",
+          "Nikon F: Nikon 50mm f/1.8",
+        ],
+        paragraphs: [],
+      },
+      bookingSection("portrait lens"),
+    ],
+    faqs: [
+      priceFaq("portrait lens"),
+      {
+        question: "What aperture should I use for portraits?",
+        answer: "Wide open (f/1.4 to f/2) gives the softest background, but focus carefully on the nearer eye. For two people side by side, stop down to about f/2.8 so both are sharp.",
+      },
+      {
+        question: "Will a Canon EF lens fit my Canon mirrorless camera?",
+        answer: "Yes, with an adapter: RF-to-EF for R-series bodies, EF-EOS M for M-series. We rent both.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/pre-wedding-shoot-camera-rental-bangalore", label: "Pre-Wedding Shoot Kit", description: "Bodies, portrait lenses and a reflector." },
+      { href: "/rentals/sony-g-master-lens-rental-bangalore", label: "Sony G Master Lenses", description: "Including the 85mm f/1.4 GM." },
+      { href: "/rentals/wide-angle-lens-rental-bangalore", label: "Wide Angle Lenses", description: "For interiors, landscapes and groups." },
+    ],
+  },
+  {
+    slug: "portable-flash-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Flash Rental Bangalore | Godox AD200, AD600, V1",
+    description:
+      "Rent camera flashes in Bangalore: Godox V1 and V860III speedlights, AD200, AD300, AD400 and AD600 portable strobes, triggers and softboxes.",
+    h1: "Camera Flash Rental in Bangalore",
+    intro:
+      "From an on-camera speedlight for a reception to a battery-powered strobe for an outdoor portrait, rent the flash your shoot needs. We stock Godox speedlights for Canon and Sony, Godox AD-series portable flashes, triggers and softboxes.",
+    primaryKeyword: "flash rental Bangalore",
+    keywordVariants: ["godox ad200 rent", "speedlight on rent", "godox ad600 rent"],
+    heroBullets: [
+      "Speedlights: Godox V1 (Canon, Sony), V860III (Sony)",
+      "Portable strobes: AD200, AD200 Pro, AD300 Pro, AD400 Pro, AD600 Pro",
+      "Triggers, softboxes and diffusers",
+    ],
+    filter: { nameIncludes: ["v1 flash", "v1 pro flash", "v860iii", "ad200", "ad300", "ad400", "ad600"] },
+    alsoShow: { nameIncludes: ["xt2s", "wireless flash trigger", "camera flash trigger", "octa softbox", "diffuser for lights"] },
+    sections: [
+      {
+        title: "Which flash for which job",
+        bullets: [
+          "Speedlight on the camera: weddings, receptions and indoor events",
+          "AD200 or AD300: off-camera portraits, small and easy to carry",
+          "AD400 or AD600: outdoor portraits in sunlight and larger groups",
+        ],
+        paragraphs: [
+          "Speedlights are made for one camera brand, so pick the version that matches yours: the V1 for Canon or Sony, the V860III for Sony.",
+        ],
+      },
+      {
+        title: "Triggers and modifiers",
+        paragraphs: [
+          "To fire a flash off the camera you need a trigger that matches your camera brand. Tell us your camera when you book and we'll pair the right trigger. A softbox or octabox softens the light for portraits; a diffuser on a speedlight helps indoors.",
+        ],
+      },
+      bookingSection("flash"),
+    ],
+    faqs: [
+      priceFaq("flash"),
+      {
+        question: "Will the flash work with my camera?",
+        answer: "Speedlights and triggers are brand-specific. Tell us your camera model and we'll make sure what you book works with it.",
+      },
+      {
+        question: "Do the AD flashes need a power socket?",
+        answer: "No. The AD series runs on rechargeable batteries, so you can use them outdoors. Charge them the night before.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/studio-light-kit-rental-bangalore", label: "Studio Light Kits", description: "Mains-powered studio strobes and softboxes." },
+      { href: "/rental-equipment/photography-lights-flash", label: "Photography Lights and Flash", description: "The full flash category." },
+      { href: "/rentals/wedding-camera-rental-bangalore", label: "Wedding Camera Kits", description: "Bodies, lenses and flash for a wedding." },
+    ],
+  },
+  {
+    slug: "studio-light-kit-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "Studio Light Kit Rental Bangalore | Godox, Elinchrom",
+    description:
+      "Rent studio flash kits in Bangalore: two-light Godox DS400II and Elinchrom FRX-400 kits, Simpex kits, 120 cm softboxes and octaboxes.",
+    h1: "Studio Light Kit Rental in Bangalore",
+    intro:
+      "For headshots, product shoots, catalogues and portraits at home or in an office, rent a two-light studio flash kit with softboxes. It gives consistent, soft light that a speedlight can't match.",
+    primaryKeyword: "studio light rental Bangalore",
+    keywordVariants: ["studio flash kit on rent", "softbox rent bangalore", "photography light rental"],
+    heroBullets: [
+      "Two-light Godox DS400II and Elinchrom FRX-400 kits",
+      "Simpex studio kit and Godox AD600 Pro",
+      "120 cm softbox, octaboxes and reflectors",
+    ],
+    filter: { nameIncludes: ["ds400ii", "frx-400", "simpex-pro 23rt", "softbox 120", "octa softbox"], nameExcludes: ["with stand"] },
+    alsoShow: { nameIncludes: ["xt2s", "wireless flash trigger", "5-in-1 reflector", "42-inch"] },
+    sections: [
+      {
+        title: "A simple two-light setup",
+        paragraphs: [
+          "Put the main light in a large softbox at 45 degrees to your subject and slightly above eye level. Use the second light at lower power on the other side to fill shadows, or behind the subject to separate them from the background. A reflector can replace the second light for a softer look.",
+          "Studio flashes fire through a wireless trigger on your camera. Tell us your camera brand so we pack a matching trigger.",
+        ],
+      },
+      {
+        title: "Studio flash or video lights?",
+        paragraphs: [
+          "Studio flashes are for photos: they freeze motion and give lots of power. For video or reels you need continuous LED lights instead, such as the Godox ML100Bi or LP600R.",
+        ],
+      },
+      bookingSection("studio kit"),
+    ],
+    faqs: [
+      priceFaq("studio light kit"),
+      {
+        question: "Do the kits include stands?",
+        answer: "Kit contents vary. Ask when you book and we'll confirm what's in the bag, including stands and modifiers.",
+      },
+      {
+        question: "Do studio lights need power?",
+        answer: "The DS400II and FRX-400 kits run on mains power. For outdoor shoots, use battery flashes like the Godox AD600 Pro.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/product-photography-equipment-rental-bangalore", label: "Product Photography Kit", description: "Lights, macro lens and support." },
+      { href: "/rentals/portable-flash-rental-bangalore", label: "Portable Flash", description: "Battery strobes for on-location shoots." },
+      { href: "/rentals/rgb-video-light-rental-bangalore", label: "RGB Video Lights", description: "Continuous colour light for video." },
+    ],
+  },
+  {
+    slug: "rgb-video-light-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-23",
+    title: "RGB Video Light Rental Bangalore | Godox TL60, Simpex",
+    description:
+      "Rent RGB video lights in Bangalore: Godox TL60 tube kit, Litemons LP600R, LP1200R and LA150R, Simpex CX-400R and LC500R, Digitek RGB.",
+    h1: "RGB Video Light Rental in Bangalore",
+    intro:
+      "RGB lights let you dial in any colour, from neon backgrounds for music videos to warm accents for interviews and reels. Rent tube lights, panels or a powerful COB light for your next shoot.",
+    primaryKeyword: "RGB light rental Bangalore",
+    keywordVariants: ["light rental bangalore", "godox tl60 rent", "simpex cine pro cx 400r"],
+    heroBullets: [
+      "Godox TL60 four-tube RGB kit",
+      "Godox Litemons LP600R, LP1200R and LA150R",
+      "Simpex CX-400R and LC500R, Digitek RGB lights",
+    ],
+    filter: { nameIncludes: ["rgb"] },
+    alsoShow: { nameIncludes: ["octa softbox with stand", "diffuser for lights"] },
+    sections: [
+      {
+        title: "Which RGB light to rent",
+        bullets: [
+          "Godox TL60 tubes: hand-held or on stands, great for music videos and background accents",
+          "Godox LP600R and LP1200R panels: soft key light with colour effects",
+          "Godox LA150R and Simpex CX-400R: high-output COB lights with Bowens mount for softboxes",
+          "Simpex LC500R and Digitek 30W RGB: small, low-cost colour accents",
+        ],
+        paragraphs: [],
+      },
+      {
+        title: "Using colour well",
+        paragraphs: [
+          "Keep the light on faces close to natural white and use colour on the background or as a rim light behind the subject. Two contrasting colours, such as teal and orange, look cinematic. Many of these lights have app control and effects like police flash or TV flicker, useful for music videos.",
+        ],
+      },
+      bookingSection("RGB light"),
+    ],
+    faqs: [
+      priceFaq("RGB light"),
+      {
+        question: "Do these lights need a power socket?",
+        answer: "Some run on built-in batteries and some need mains power or external batteries. Tell us where you're shooting and we'll suggest lights that suit the location.",
+      },
+      {
+        question: "Can I use RGB lights for interviews?",
+        answer: "Yes. Set one to white as the key light and use a coloured one in the background for a polished look.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/music-video-equipment-rental-bangalore", label: "Music Video Kit", description: "Cameras, lights and movement gear." },
+      { href: "/rental-equipment/videography-lights", label: "Video Lights", description: "Every continuous light we rent." },
+      { href: "/rentals/podcast-equipment-rental-bangalore", label: "Podcast Equipment", description: "Lights and mics for a studio look." },
+    ],
+  },
+  {
+    slug: "pre-wedding-shoot-camera-rental-bangalore",
+    kind: "use-case",
+    addedOn: "2026-12-23",
+    title: "Pre-Wedding Shoot Camera Rental Bangalore | Book My DSLR",
+    description:
+      "Rent cameras for a pre-wedding shoot in Bangalore: full-frame bodies, 85mm lenses, a gimbal, a drone and a reflector. Daily rates.",
+    h1: "Pre-Wedding Shoot Camera Rental in Bangalore",
+    intro:
+      "Pre-wedding shoots are about light, location and flattering portraits. Rent a full-frame body, a fast portrait lens, a reflector and, if the location allows it, a drone for the wide establishing shots.",
+    primaryKeyword: "camera for pre wedding shoot rent",
+    keywordVariants: ["pre wedding shoot equipment rental", "best camera for pre wedding shoot", "couple shoot camera rent"],
+    heroBullets: [
+      "Full-frame bodies from Sony, Canon and Nikon",
+      "85mm and 70-200mm lenses for soft backgrounds",
+      "Gimbal, drone and reflector for the film",
+    ],
+    filter: { nameIncludes: ["a7m4", "a7 iii", "a7m3", "r6 mark ii"], nameExcludes: ["a7r", "a7s"] },
+    alsoShow: { nameIncludes: ["fe 85mm f/1.4 gm", "sigma 85mm", "70-200mm f2.8 gm2", "rs 4 gimbal", "mini 4 pro", "5-in-1 reflector"] },
+    sections: [
+      {
+        title: "A pre-wedding kit that covers photos and film",
+        bullets: [
+          "Photos: a full-frame body with an 85mm f/1.4 for close portraits and a 70-200mm for candid moments from a distance",
+          "Film: a second body on a DJI RS gimbal for walking shots",
+          "Light: a 5-in-1 reflector to bounce sunlight onto faces",
+          "Aerials: the DJI Mini 4 Pro, where flying is allowed",
+        ],
+        paragraphs: [],
+      },
+      {
+        title: "Planning around the light",
+        paragraphs: [
+          "Book the shoot for the first two hours after sunrise or the last two before sunset for warm, soft light. Many popular spots around Bangalore get crowded and some charge for photography or ban drones, so check the location's rules before the day. Pick up the gear the evening before so you can charge and test everything.",
+        ],
+      },
+      bookingSection("pre-wedding kit"),
+    ],
+    faqs: [
+      priceFaq("pre-wedding kit"),
+      {
+        question: "Can I rent gear for a pre-wedding shoot outside Bangalore?",
+        answer: "Yes. Book the full trip dates; billing runs in 24-hour blocks from pickup, and longer rentals can qualify for a duration discount.",
+      },
+      {
+        question: "Do I need a drone permit?",
+        answer: "Rules depend on the location. Check the DGCA Digital Sky airspace map and the location's own rules before you fly.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/wedding-camera-rental-bangalore", label: "Wedding Camera Kits", description: "Kits for the wedding day itself." },
+      { href: "/rentals/portrait-lens-rental-bangalore", label: "Portrait Lenses", description: "85mm and 50mm lenses." },
+      { href: "/rentals/dji-mini-4-pro-rental-bangalore", label: "DJI Mini 4 Pro Rental", description: "A light drone for aerials." },
+    ],
+  },
+  {
+    slug: "travel-camera-rental-bangalore",
+    kind: "use-case",
+    addedOn: "2026-12-23",
+    title: "Travel Camera Rental Bangalore | Trips and Treks",
+    description:
+      "Rent a camera for your trip from Bangalore: GoPro, DJI Osmo Pocket, Insta360, Sony A6700 and ZV-E10, with a GorillaPod. Multi-day rates.",
+    h1: "Travel Camera Rental in Bangalore",
+    intro:
+      "Going to Coorg, Goa, the Himalayas or abroad? Rent a camera for the trip instead of buying one. Pick a pocket camera for vlogs, an action camera for water and treks, or a mirrorless body for proper photos.",
+    primaryKeyword: "rent a camera for travel vlog",
+    keywordVariants: ["camera on rent for trip", "camera rental for travel", "rent camera for vacation"],
+    heroBullets: [
+      "Action and 360: GoPro, DJI Osmo Action, Insta360",
+      "Pocket vlogging: DJI Osmo Pocket",
+      "Mirrorless: Sony A6700, ZV-E10, Canon R50",
+    ],
+    filter: { nameIncludes: ["gopro 13", "hero12", "osmo pocket 3", "insta360 x4", "a6700", "zv-e10", "eos r50"] },
+    alsoShow: { nameIncludes: ["gorillapod", "dji mic mini", "osmo mobile 6"] },
+    sections: [
+      {
+        title: "Which camera for which trip",
+        bullets: [
+          "Beach, rafting, snorkelling, bike rides: a GoPro or Osmo Action",
+          "Treks and road trips you want to relive from every angle: an Insta360",
+          "City walks and daily vlogs: a DJI Osmo Pocket",
+          "Landscapes, portraits and nights out: a Sony A6700, ZV-E10 or Canon R50",
+        ],
+        paragraphs: [],
+      },
+      {
+        title: "Packing list",
+        paragraphs: [
+          "Carry every charger, a power bank and at least two memory cards so you can keep a backup. A GorillaPod doubles as a selfie stick and a mini tripod. Keep gear in your cabin bag when flying, and in a dry bag near water. Book the full trip so the rental covers the day you get back.",
+        ],
+      },
+      bookingSection("travel camera"),
+    ],
+    faqs: [
+      priceFaq("travel camera"),
+      {
+        question: "Can I take rented gear outside Karnataka?",
+        answer: "Tell us where you're going when you book and we'll confirm. Multi-day rentals are billed in 24-hour blocks and can qualify for a duration discount.",
+      },
+      {
+        question: "Which is better for travel, GoPro or Osmo Pocket?",
+        answer: "GoPro for water, adventure and mounting on a helmet or bike. Osmo Pocket for smooth handheld vlogs and better low-light video.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/gopro-rental-bangalore", label: "GoPro Rental", description: "Waterproof action cameras." },
+      { href: "/rentals/dji-osmo-pocket-rental-bangalore", label: "DJI Osmo Pocket Rental", description: "Pocket gimbal cameras." },
+      { href: "/rentals/insta360-rental-bangalore", label: "Insta360 Rental", description: "360-degree cameras for treks." },
+    ],
+  },
+  {
+    slug: "real-estate-photography-equipment-rental-bangalore",
+    kind: "use-case",
+    addedOn: "2026-12-23",
+    title: "Real Estate Photography Equipment Rental Bangalore",
+    description:
+      "Rent real estate photography gear in Bangalore: wide-angle lenses, high-resolution cameras, tripods, Insta360 for walkthroughs and drones.",
+    h1: "Real Estate Photography Equipment Rental in Bangalore",
+    intro:
+      "Property listings sell on bright, straight, wide photos and smooth walkthrough videos. Rent a full real estate kit for a flat, a villa or a commercial space: wide lens, steady tripod, 360 camera and an aerial drone.",
+    primaryKeyword: "real estate photography equipment rental Bangalore",
+    keywordVariants: ["camera for real estate photography rent", "property shoot camera rental", "interior photography equipment rental"],
+    heroBullets: [
+      "Wide-angle lenses for Sony and Canon",
+      "Tripods and high-resolution bodies",
+      "Insta360 for walkthroughs, DJI drones for aerials",
+    ],
+    filter: { nameIncludes: ["16-35mm f/2.8 gm", "17-28mm", "16–35mm f/4l", "10–18mm", "a7r iii", "insta360 x5"] },
+    alsoShow: { nameIncludes: ["vct-888rm", "e-image tripod", "mini 4 pro", "rs3 gimbal"] },
+    sections: [
+      {
+        title: "The core kit",
+        bullets: [
+          "Camera: a full-frame body; the A7R III adds detail for large prints",
+          "Lens: a 16-35mm on full frame, or a 10-18mm on Canon APS-C",
+          "Support: a sturdy tripod, set level at chest height",
+          "Walkthrough: an Insta360 X5 for 360 tours, or a gimbal for smooth video",
+          "Exterior: a DJI drone for the building and surroundings, where flying is allowed",
+        ],
+        paragraphs: [],
+      },
+      {
+        title: "Shooting tips",
+        paragraphs: [
+          "Turn on every light, open curtains, and shoot each room from a corner. Keep vertical lines straight by levelling the tripod rather than tilting the camera. Take three exposures of each view (dark, normal, bright) so you can blend the window and the room later.",
+        ],
+      },
+      bookingSection("real estate kit"),
+    ],
+    faqs: [
+      priceFaq("real estate photography kit"),
+      {
+        question: "Can I make a virtual tour with the Insta360?",
+        answer: "Yes. Shoot 360 photos or video from the centre of each room on a stand or monopod and stitch them in the Insta360 app or a tour platform.",
+      },
+      {
+        question: "Can I fly a drone over an apartment complex?",
+        answer: "You need the society's permission and must follow DGCA airspace rules. Check the Digital Sky map for the location first.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/wide-angle-lens-rental-bangalore", label: "Wide Angle Lenses", description: "All wide lenses by mount." },
+      { href: "/rentals/insta360-rental-bangalore", label: "Insta360 Rental", description: "360 cameras for walkthroughs." },
+      { href: "/rentals/dji-mini-4-pro-rental-bangalore", label: "DJI Mini 4 Pro Rental", description: "Aerials of the property." },
+    ],
+  },
+  {
+    slug: "product-photography-equipment-rental-bangalore",
+    kind: "use-case",
+    addedOn: "2026-12-23",
+    title: "Product Photography Equipment Rental Bangalore",
+    description:
+      "Rent product photography gear in Bangalore: high-resolution Sony bodies, the Sony 90mm macro, studio flash kits, softboxes and tripods.",
+    h1: "Product Photography Equipment Rental in Bangalore",
+    intro:
+      "Shooting your own catalogue, Amazon listing or brand launch? Rent a high-resolution camera, a sharp macro lens and soft, even studio lighting, and shoot products that look as good as an agency's.",
+    primaryKeyword: "best camera for product photography rent",
+    keywordVariants: ["product photography equipment rental", "e-commerce photography kit rent", "macro lens rent bangalore"],
+    heroBullets: [
+      "Sony A7R V or A7R III for detail",
+      "Sony FE 90mm Macro for close-ups",
+      "Studio flash kits, softboxes and tripods",
+    ],
+    filter: { nameIncludes: ["a7rv", "a7r iii", "fe 90mm macro"] },
+    alsoShow: { nameIncludes: ["ds400ii", "softbox 120", "octa softbox", "vct-888rm", "42-inch"] },
+    sections: [
+      {
+        title: "A simple product setup",
+        bullets: [
+          "Camera on a tripod, with a timer or remote so it doesn't shake",
+          "Sony 90mm Macro for jewellery, cosmetics and small items; a 24-70mm for larger products",
+          "One large softbox to the side as the main light, and a reflector opposite to fill shadows",
+          "A plain white or coloured background with a gentle curve behind the product",
+        ],
+        paragraphs: [],
+      },
+      {
+        title: "Getting clean results",
+        paragraphs: [
+          "Use a small aperture like f/8 to f/11 so the whole product is sharp, and keep the light soft to avoid hard reflections. Shoot every product from the same position and with the same settings so your catalogue looks consistent. For shiny items, move the softbox until its reflection forms a clean highlight.",
+        ],
+      },
+      bookingSection("product kit"),
+    ],
+    faqs: [
+      priceFaq("product photography kit"),
+      {
+        question: "Do I need a high-resolution camera for e-commerce?",
+        answer: "Not always. Marketplaces need only modest sizes, but a high-resolution body lets you crop and zoom into details. For simple listings, any of our full-frame bodies with good light works.",
+      },
+      {
+        question: "Flash or LED lights for products?",
+        answer: "Flash gives more power and freezes motion for photos. LED lights let you see the result as you set up and also work for product videos.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/studio-light-kit-rental-bangalore", label: "Studio Light Kits", description: "Two-light flash kits and softboxes." },
+      { href: "/rentals/sony-a7r-v-rental-bangalore", label: "Sony A7R V Rental", description: "A 61 MP body for detail." },
+      { href: "/rental-equipment/tripods-sliders-supports", label: "Tripods", description: "Steady support for every shot." },
+    ],
+  },
+  {
+    slug: "music-video-equipment-rental-bangalore",
+    kind: "use-case",
+    addedOn: "2026-12-23",
+    title: "Music Video Equipment Rental Bangalore | Book My DSLR",
+    description:
+      "Rent music video gear in Bangalore: Sony FX3 and A7S III, RGB tube lights, DJI RS gimbals, sliders, monitors and wireless video.",
+    h1: "Music Video Equipment Rental in Bangalore",
+    intro:
+      "Music videos live on low-light performance shots, colour and movement. Rent a cinema camera that handles dark sets, RGB lights to paint the scene, and a gimbal and slider to keep the camera moving.",
+    primaryKeyword: "camera rental for music video",
+    keywordVariants: ["music video shoot equipment rental", "music video camera rent bangalore", "cinema camera for music video"],
+    heroBullets: [
+      "Sony FX3, A7S III and FX30 for low light and slow motion",
+      "Godox TL60 tubes and RGB panels",
+      "Gimbals, sliders, monitor and wireless video",
+    ],
+    filter: { nameIncludes: ["alpha fx3", "a7s iii", "fx30", "tl60", "lp600r", "cx-400r"] },
+    alsoShow: { nameIncludes: ["rs 4 gimbal", "slider with fluid head", "lilliput", "pyro s", "35mm f/1.4 gm"] },
+    sections: [
+      {
+        title: "A music video package",
+        bullets: [
+          "Camera: Sony FX3 or A7S III for dark sets; FX30 for a lower budget",
+          "Slow motion: shoot at 100 or 120 fps for dreamy performance shots",
+          "Light: Godox TL60 tubes in frame, an RGB panel as key light",
+          "Movement: a DJI RS gimbal for walking shots, a slider for slow reveals",
+          "Monitoring: a Lilliput monitor and the Hollyland Pyro S so the director can watch live",
+        ],
+        paragraphs: [],
+      },
+      {
+        title: "Shooting to playback",
+        paragraphs: [
+          "Play the track on a speaker for every take so the artist's lip movements match the song, and record a scratch audio track on the camera to sync in the edit. When shooting slow motion, play the song faster so the lips still match after slowing down. Plan extra batteries: cinema cameras and RGB lights drain quickly.",
+        ],
+      },
+      bookingSection("music video kit"),
+    ],
+    faqs: [
+      priceFaq("music video kit"),
+      {
+        question: "Which camera is best for a music video at night?",
+        answer: "The Sony FX3 or A7S III, both with full-frame sensors that stay clean in low light. Pair them with a fast lens like the 35mm f/1.4 GM.",
+      },
+      {
+        question: "Can you suggest a kit for our budget?",
+        answer: `Yes. Send the number of shoot days, locations and your budget on WhatsApp or call ${PHONE}, and we'll suggest options free on your dates.`,
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/rgb-video-light-rental-bangalore", label: "RGB Video Lights", description: "Colour lights for the set." },
+      { href: "/rentals/sony-fx3-rental-bangalore", label: "Sony FX3 Rental", description: "The full-frame cinema camera." },
+      { href: "/rentals/short-film-equipment-rental-bangalore", label: "Short Film Equipment", description: "A complete small-crew package." },
     ],
   },
 ]
