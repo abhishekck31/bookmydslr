@@ -1,0 +1,47 @@
+{
+  // Cloudflare Workers config for the Next.js site (built with @opennextjs/cloudflare).
+  // Vercel ignores this file. "name" must match the Worker's name in the Cloudflare
+  // dashboard; if you change it, also change the WORKER_SELF_REFERENCE service below.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bookmydslr",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  // Lets the site call itself to refresh a page after its revalidate time.
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "bookmydslr"
+    }
+  ],
+  // Stores the pre-built pages. The bucket is created by the first deploy,
+  // but R2 has to be enabled on the Cloudflare account first.
+  "r2_buckets": [
+    {
+      "binding": "NEXT_INC_CACHE_R2_BUCKET",
+      "bucket_name": "bookmydslr-opennext-cache"
+    }
+  ],
+  // Queue that refreshes pages in the background, once per page at a time.
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "NEXT_CACHE_DO_QUEUE",
+        "class_name": "DOQueueHandler"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["DOQueueHandler"]
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

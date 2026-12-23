@@ -204,6 +204,13 @@ export const fetchCategories = cache(async (): Promise<Category[]> => {
 // pages at build time — fetches all product pages in parallel and
 // PythonAnywhere throttles the burst. Only a non-empty result is shared.
 const PRODUCTS_TTL_MS = 30_000;
+
+// On Cloudflare Workers a pending load belongs to the visitor whose request
+// started it and stops if they leave, so other requests must never wait on it.
+// There, only finished results are shared; elsewhere the pending load is too.
+const SHARE_PENDING_LOADS =
+    typeof navigator === "undefined" || navigator.userAgent !== "Cloudflare-Workers";
+
 let productsMemo: { at: number; promise: Promise<Product[]> } | null = null;
 
 export const fetchProducts = cache(async (): Promise<Product[]> => {
@@ -211,9 +218,10 @@ export const fetchProducts = cache(async (): Promise<Product[]> => {
         return productsMemo.promise;
     }
     const memo = { at: Date.now(), promise: loadAllProducts() };
-    productsMemo = memo;
+    if (SHARE_PENDING_LOADS) productsMemo = memo;
     try {
         const products = await memo.promise;
+        if (!SHARE_PENDING_LOADS) productsMemo = memo;
         if (products.length === 0 && productsMemo === memo) productsMemo = null;
         return products;
     } catch (error) {
@@ -283,10 +291,16 @@ const TIERS_TTL_MS = 60_000;
 let tiersMemo: { at: number; promise: Promise<DurationTier[]> } | null = null;
 
 export const fetchDurationTiers = cache(async (): Promise<DurationTier[]> => {
-    if (!tiersMemo || Date.now() - tiersMemo.at > TIERS_TTL_MS) {
-        tiersMemo = { at: Date.now(), promise: loadDurationTiers() };
+    if (tiersMemo && Date.now() - tiersMemo.at <= TIERS_TTL_MS) return tiersMemo.promise;
+    const memo = { at: Date.now(), promise: loadDurationTiers() };
+    if (SHARE_PENDING_LOADS) {
+        tiersMemo = memo;
+        return memo.promise;
     }
-    return tiersMemo.promise;
+    const tiers = await memo.promise;
+    // The fallback is not kept, so the next request tries the API again.
+    if (tiers !== DEFAULT_DURATION_TIERS) tiersMemo = memo;
+    return tiers;
 });
 
 async function loadDurationTiers(): Promise<DurationTier[]> {
