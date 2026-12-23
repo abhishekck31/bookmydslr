@@ -11,8 +11,6 @@ const run = (command) =>
 
 if (!existsSync(path.join(frontend, "node_modules/next"))) run("npm ci")
 
-// Never reuse product data saved by an earlier build, nor its output.
-rmSync(path.join(frontend, ".next/cache/fetch-cache"), { recursive: true, force: true })
 rmSync(path.join(frontend, "out"), { recursive: true, force: true })
 
 run("npx next build")

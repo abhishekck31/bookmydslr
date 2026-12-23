@@ -1,0 +1,33 @@
+name: Update product data
+
+# Every hour: copy products and prices from the API into the repo. A change is
+# committed to the branch, and Cloudflare then rebuilds the site by itself.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [catalogue-copy]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-catalogue
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: node frontend/scripts/update-catalogue.mjs
+      - name: Commit if something changed
+        run: |
+          git add frontend/data/catalogue.json
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: update products and prices"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
