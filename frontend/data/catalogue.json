@@ -1,0 +1,5398 @@
+{
+ "products": [
+  {
+   "id": 247,
+   "name": "Blackmagic Design Pocket Cinema Camera 4K With OM SYSTEM M.Zuiko Digital ED 40- 150mm f/4-5.6",
+   "description": "",
+   "price_per_day": 1800,
+   "final_price": 1530,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2024/08/Blackmagic-Design-Pocket-Cinema-Camera-4K-4-485x485.webp",
+   "is_available": true,
+   "category": 27,
+   "category_detail": {
+    "id": 27,
+    "name": "CINEMATIC",
+    "description": "",
+    "image": null
+   },
+   "brand": 22,
+   "brand_detail": {
+    "id": 22,
+    "name": "Blackmagic"
+   },
+   "created_at": "2026-11-30T15:01:14.651007Z"
+  },
+  {
+   "id": 246,
+   "name": "Nikon D7500 DSLR Camera with 18-140mm Lens Combo Kit",
+   "description": "",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/3/4/2/4/53424-485x485.jpg",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-11-28T17:32:08.421778Z"
+  },
+  {
+   "id": 245,
+   "name": "Sony FE 35mm f/1.4 GM Lens",
+   "description": "",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/05/SEL35F14GM-1-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-11-26T14:06:20.482759Z"
+  },
+  {
+   "id": 244,
+   "name": "Canon XA40 4k Camcorder",
+   "description": "",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://cdn.microless.com/products/8691f3da249f4f2dd619ebb537a7f684-hi.jpg",
+   "is_available": true,
+   "category": 24,
+   "category_detail": {
+    "id": 24,
+    "name": "Camcorders",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-11-13T18:02:42.662251Z"
+  },
+  {
+   "id": 243,
+   "name": "DJI Osmo Action 5 Pro Adventure Combo",
+   "description": "",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2024/09/DJI-Osmo-Action-5-Pro-Adventure-Combo-8-485x485.webp",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-11-02T15:11:59.744008Z"
+  },
+  {
+   "id": 242,
+   "name": "DJI RS 4 Gimbal Stabilizer, 3kg Payload, RS4",
+   "description": "",
+   "price_per_day": 1500,
+   "final_price": 1275,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2024/04/DJI-RS-4-Gimbal-Stabilizer-1-485x485.webp",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-10-20T09:41:50.536766Z"
+  },
+  {
+   "id": 241,
+   "name": "Sony FE 200-600mm f/5.6-6.3 G OSS Lens",
+   "description": "",
+   "price_per_day": 1800,
+   "final_price": 1530,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/05/SEL200600G-1-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-10-20T09:30:26.011442Z"
+  },
+  {
+   "id": 240,
+   "name": "DJI Osmo Pocket 4 Creator Combol",
+   "description": "",
+   "price_per_day": 1600,
+   "final_price": 1360,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2026/04/Dji-Osmo-Pocket-4-Creator-Combo-4-485x485.jpg",
+   "is_available": true,
+   "category": 22,
+   "category_detail": {
+    "id": 22,
+    "name": "Vlogging Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-10-14T12:04:48.496109Z"
+  },
+  {
+   "id": 239,
+   "name": "H&Y VND + CPL 67-82mm FILTERS",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2022/09/HY-Filters-RevoRing-Variable-ND-Circular-Polarizer-Filter-82-95mm-1.5-to-10-Stop-1-485x485.webp",
+   "is_available": true,
+   "category": 26,
+   "category_detail": {
+    "id": 26,
+    "name": "ND  AND CPL FILTERS",
+    "description": "",
+    "image": null
+   },
+   "brand": 21,
+   "brand_detail": {
+    "id": 21,
+    "name": "FILTERS"
+   },
+   "created_at": "2026-10-12T15:34:30.010511Z"
+  },
+  {
+   "id": 238,
+   "name": "Digitek Lite DCL-150 W Bi-Color",
+   "description": "",
+   "price_per_day": 400,
+   "final_price": 340,
+   "image_url": "https://www.digitek.net.in/cdn/shop/files/1_50570107-c1c8-4a22-98c7-b216b832b365.png?v=1790418774&width=1000",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 10,
+   "brand_detail": {
+    "id": 10,
+    "name": "Digitek"
+   },
+   "created_at": "2026-10-10T19:41:44.250210Z"
+  },
+  {
+   "id": 237,
+   "name": "Simpex USB/XLR Dynamic 2 Microphone for Podcasting with Audio mixer and stand",
+   "description": "",
+   "price_per_day": 1500,
+   "final_price": 1275,
+   "image_url": "https://www.simpex.industries/wp-content/uploads/2025/09/WhatsApp-Image-2025-09-01-at-4.39.19-PM-2.jpeg",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-10-10T19:36:25.492764Z"
+  },
+  {
+   "id": 236,
+   "name": "Simpex CINE PRO Series CX-400 Bi",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://www.simpex.industries/wp-content/uploads/2026/01/CX-400-Bi-creative-Front-image.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-10-10T19:26:01.493501Z"
+  },
+  {
+   "id": 235,
+   "name": "DJI Mic Mini 2S Wireless Microphone",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2026/07/mic-mini-2s-camera-combo-485x485.webp",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-10-10T19:18:28.241021Z"
+  },
+  {
+   "id": 234,
+   "name": "Digitek (DFFL 6090) 200W Bi-Color Flexible Fabric LED Video Light with Remote & App Control",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.digitek.net.in/cdn/shop/files/6090FabricLight-1.png?v=1753177442&width=1000",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 10,
+   "brand_detail": {
+    "id": 10,
+    "name": "Digitek"
+   },
+   "created_at": "2026-10-10T19:12:43.490975Z"
+  },
+  {
+   "id": 233,
+   "name": "Simpex CINE PRO Series CX-400R, A high-performance 400W RGB",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.simpex.industries/wp-content/uploads/2026/01/CX-400-R-front-image.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-10-10T19:06:14.181815Z"
+  },
+  {
+   "id": 232,
+   "name": "Digitek (DCL 100WBC RGB) 100W LED Video Light with Mini Bowens, Reflector",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.digitek.net.in/cdn/shop/files/DCL_100_RGB.png?v=1752825663&width=1000",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 10,
+   "brand_detail": {
+    "id": 10,
+    "name": "Digitek"
+   },
+   "created_at": "2026-10-10T19:01:11.744330Z"
+  },
+  {
+   "id": 231,
+   "name": "Hollyland Solidcom SE-8S 8-Person Wireless Headset Intercom System",
+   "description": "",
+   "price_per_day": 3000,
+   "final_price": 2550,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2022/09/Hollyland-Solidcom-SE-8S-8-Person-Wireless-Headset-Intercom-System-1-485x485.webp",
+   "is_available": true,
+   "category": 25,
+   "category_detail": {
+    "id": 25,
+    "name": "Walkie Talkie",
+    "description": "",
+    "image": null
+   },
+   "brand": 11,
+   "brand_detail": {
+    "id": 11,
+    "name": "Hollyland"
+   },
+   "created_at": "2026-10-10T18:55:39.388377Z"
+  },
+  {
+   "id": 230,
+   "name": "Godox SkyTalk Air 5S 5-Person Full-Duplex Wireless Intercom Headset System (2.4 GHz)",
+   "description": "",
+   "price_per_day": 1600,
+   "final_price": 1360,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2022/09/Godox-SkyTalk-Air-5S-5-Person-Full-Duplex-Wireless-Intercom-Headset-System-2.4-GHz-1-485x485.webp",
+   "is_available": true,
+   "category": 25,
+   "category_detail": {
+    "id": 25,
+    "name": "Walkie Talkie",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-10-10T18:53:02.884040Z"
+  },
+  {
+   "id": 229,
+   "name": "DJI RS5 Gimbal Combo Kit with AI Tracking Module",
+   "description": "",
+   "price_per_day": 1800,
+   "final_price": 1530,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2022/09/DJI-RS-5-Gimbal-Combo-Kit-with-AI-Tracking-Module-Briefcase-Handle-485x485.webp",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-10-07T14:48:10.643465Z"
+  },
+  {
+   "id": 228,
+   "name": "DJI Osmo Pocket 4P Vlog Combo",
+   "description": "",
+   "price_per_day": 2000,
+   "final_price": 1700,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2026/06/dji-pocket-4p-vlog-combo-kit-1-485x485.webp",
+   "is_available": true,
+   "category": 22,
+   "category_detail": {
+    "id": 22,
+    "name": "Vlogging Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-09-12T08:29:14.086601Z"
+  },
+  {
+   "id": 227,
+   "name": "[COMBO] Sony A7m3 with Sigma 24-70mm 2.8",
+   "description": "",
+   "price_per_day": 2300,
+   "final_price": 1955,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/5/2/1/1/55211-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-08-18T15:44:12.513677Z"
+  },
+  {
+   "id": 226,
+   "name": "(COMBO) Sony a7m4 with sigma 24-70mm 2.8",
+   "description": "",
+   "price_per_day": 2800,
+   "final_price": 2380,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/5/2/5/0/55250-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-08-18T15:40:44.627480Z"
+  },
+  {
+   "id": 225,
+   "name": "Tamron 35mm f/2.8 Di III OSD M 1:2 Lens for Sony E",
+   "description": "",
+   "price_per_day": 400,
+   "final_price": 340,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/4/4/1/3/54413-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-08-18T13:58:16.821827Z"
+  },
+  {
+   "id": 224,
+   "name": "GoPro 13 Black",
+   "description": "",
+   "price_per_day": 900,
+   "final_price": 765,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2024/09/gopro-hero-13-1-485x485.webp",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 2,
+   "brand_detail": {
+    "id": 2,
+    "name": "GoPro"
+   },
+   "created_at": "2026-08-18T13:36:59.845031Z"
+  },
+  {
+   "id": 221,
+   "name": "Sony FX30 Cinema Camera With E PZ 18-105mm F4 G OSS Lens",
+   "description": "SONY FX30 - 2000 (BODY)\r\nSONY 18-105MM OSS -700 ( ONLY LENSE)\r\n\r\nFX30+18-105MM -2600 (COMBO)",
+   "price_per_day": 2600,
+   "final_price": 2210,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/04/sony-FX30_product-11-485x485.jpg",
+   "is_available": true,
+   "category": 16,
+   "category_detail": {
+    "id": 16,
+    "name": "Sony Crop (APS-C) Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-06-15T16:13:49.632219Z"
+  },
+  {
+   "id": 220,
+   "name": "Sigma 30mm f/1.4 DC DN Contemporary Lens for Sony",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/6/9/7/1/56971-485x485.jpg",
+   "is_available": true,
+   "category": 16,
+   "category_detail": {
+    "id": 16,
+    "name": "Sony Crop (APS-C) Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-06-13T04:05:32.525102Z"
+  },
+  {
+   "id": 219,
+   "name": "Tamron 17-70mm f/2.8 Di III-A VC RXD Lens for Sony E",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2022/08/Tamron-17-70mm-f2.8-Di-III-A-VC-RXD-Lens-for-Sony-E-485x485.webp",
+   "is_available": true,
+   "category": 16,
+   "category_detail": {
+    "id": 16,
+    "name": "Sony Crop (APS-C) Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-06-13T04:04:21.532169Z"
+  },
+  {
+   "id": 218,
+   "name": "Tamron 70-300mm F/4.5-6.3 Di III RXD for Sony Full-Frame mirrorless Camera Lens",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/4/4/4/5/54445-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-06-13T04:01:05.863348Z"
+  },
+  {
+   "id": 217,
+   "name": "Sigma 16mm f/1.4 DC DN Contemporary Lens for Canon EF-M Mount",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2024/10/Sigma-16mm-f1.4-DC-DN-Contemporary-Lens-Canon-RF-2-485x485.webp",
+   "is_available": true,
+   "category": 11,
+   "category_detail": {
+    "id": 11,
+    "name": "Canon Mirrorless Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-05-11T12:15:46.627555Z"
+  },
+  {
+   "id": 216,
+   "name": "Samyang AF 24mm F 2.8 FE Lens for Sony E",
+   "description": "* E-Mount Lens/Full-Frame Format\r\n* Aperture Range: f/2.8 to f/22\r\n* Two HR and Three Aspherical Elements\r\n* Ultra Multi-Coating\r\n* Autofocus with Manual Focus Override\r\n* Seven-Blade Diaphragm",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/4/5/4/8/6/45486-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-05-11T12:11:11.898206Z"
+  },
+  {
+   "id": 215,
+   "name": "Godox TL60 4-Light Kit RGB Tube Light, CRI 96 TLCI 98 Accurate Color",
+   "description": "",
+   "price_per_day": 2000,
+   "final_price": 1700,
+   "image_url": "https://m.media-amazon.com/images/I/71KaiuNAdZS.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-05-06T21:11:43.438142Z"
+  },
+  {
+   "id": 214,
+   "name": "Godox Litemons LP1200R RGB LED Light Panel",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2025/03/Godox-Litemons-LP1200R-RGB-LED-Light-Panel-1-485x485.webp",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-03-24T08:05:56.252569Z"
+  },
+  {
+   "id": 213,
+   "name": "Godox Litemons LA150R Studio RGB Video Light | 165W LED Photography Light Lamp 1800K-10000K CRI95+ Bowens Mount APP Control with Reflector for Home Studio Vlog Live Streaming Portrait Photography",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2024/08/1720388729_1829602-485x485.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-03-24T07:58:09.546460Z"
+  },
+  {
+   "id": 212,
+   "name": "Godox Litemons LP600R 60W RGB LED Light Panel with Barndoor, 1800K-10000K 9270Lux LED Panel with 14 FX Effects APP Control CRI/TLCI 96+ Dimmable 0-100% Studio Soft Light for Photography",
+   "description": "For Content Creators & Vloggers\r\nOutput: 2430 Lux at 3.3′ (5600K)\r\n1800-10,000K CCT; RGB Color Control\r\n10 x 8″ Panel; AC/DC Operation\r\nOptional NP-F Battery Power\r\nCRI 96 | TLCI 96\r\nOnboard & App Control\r\n0-100% Dimming, 14 Lighting Effects\r\nIncludes Power Adapter & Cord\r\nIncludes Barndoors & Case",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2025/01/Godox-Litemons-LP600R-RGB-LED-Light-Panel-4-485x485.webp",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-02-28T16:15:18.524365Z"
+  },
+  {
+   "id": 211,
+   "name": "Godox ML100Bi Bi-Color Portable LED Light",
+   "description": "For Content Creators & Vloggers\r\nOutput: 3670 Lux at 3.3′ (5600K)\r\n2800-6500K CCT\r\nAC or Battery Power\r\nOnboard & App Control\r\nCRI 97 | TLCI 98\r\nCompact & Portable Design\r\nGodox Mount, Optional Bowens Adapter\r\nIncludes 15° Lens Reflector & AC Cable\r\nOptional Power Bank Holder\r\nRemoved from ML100bi Kit and supplied without box",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2024/09/Godox-ML100Bi-Bi-Color-Portable-LED-Light-1-485x485.webp",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-02-28T16:09:28.734266Z"
+  },
+  {
+   "id": 210,
+   "name": "(CANON EF MOUNT) Sigma 150-500mm f/5-6.3 DG OS HSM lens",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://www.sigma-global.com/lenses/150_500_5_63_os_product_img01.png",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-02-23T14:36:12.350180Z"
+  },
+  {
+   "id": 209,
+   "name": "(NIKON F MOUNT) Sigma 24mm f/1.4 DG HSM Art Full Frame Lens for Nikon DSLR Cameras (Black)",
+   "description": "F Mount Lens/FX Format\r\nAperture Range: f/1.4 to f/16\r\nFLD and Special Low Dispersion Elements\r\nTwo Aspherical Glass Elements\r\nSuper Multi-Layer Coating\r\nHyper Sonic AF Motor\r\nFull-Time Manual Focus Override\r\nRounded 9-Blade Diaphragm\r\nThermally Stable Composite Material\r\nCompatible with Sigma USB Dock",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/6/3/1/5/56315-485x485.jpg",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-02-23T14:26:16.654172Z"
+  },
+  {
+   "id": 208,
+   "name": "Sony a7S II ILCE7SM2",
+   "description": "Full-frame camera with 5-axis image stabilization\r\nBIONZ X Image Processor, Up to 5 fps Shooting and ISO 409600\r\n5-Axis SteadyShot INSIDE Stabilization, Fast Intelligent AF, 169 AF Points\r\n0.5″ 2.36m-Dot XGA OLED Tru-Finder EVF\r\n3.0″ 1,228,800-Dot Tilting LCD Monitor, Built-In Wi-Fi with NFC",
+   "price_per_day": 1500,
+   "final_price": 1275,
+   "image_url": "https://m.media-amazon.com/images/I/81PJ-DUfU6L.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T04:28:56.034103Z"
+  },
+  {
+   "id": 207,
+   "name": "Sony E Mount 28mm F2 Full Frame Lens",
+   "description": "Wide-angle (28 mm) for landscape or more\r\nFast F2.0 maximum aperture\r\nCircular 9-blade aperture for beautiful defocus effects\r\nLinear motor for silent movie recording",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/51ZbprUQCxL.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T04:27:17.136724Z"
+  },
+  {
+   "id": 206,
+   "name": "Sony 70-200mm F2.8 GM2 (Sony E)",
+   "description": "Full Frame | f/4 to f/22\r\nG Series Telephoto Zoom\r\n5x Magnification Across Full Zoom Range\r\nInternal Focus, Floating Elements Design\r\n10.2″ Minimum Focusing Distance at 70mm\r\nOptical SteadyShot Image Stabilization\r\n15% Shorter and Lighter than Predecessor\r\nAdvanced Aspherical, Super ED Elements\r\nNano AR Coating II\r\nDust and Moisture-Resistant Construction",
+   "price_per_day": 1800,
+   "final_price": 1530,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/05/Sony-FE-70-200mm-f4-Macro-G-OSS-II-Lens-Sony-E-1-1-485x485.webp",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T04:16:32.562869Z"
+  },
+  {
+   "id": 205,
+   "name": "(E-MOUNT) Samyang AF 14mm F 2.8 FE Lens for Sony E",
+   "description": "E-Mount Lens/Full-Frame Format\r\nAperture Range: f/2.8 to f/22\r\nThree Aspherical and Two ED Elements\r\nUltra Multi-Coating\r\nAutofocus with Manual Focus Override\r\nRounded 7-Blade Diaphragm\r\nIntegrated Lens Hood",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/4/5/4/5/0/45450-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T04:06:14.310082Z"
+  },
+  {
+   "id": 204,
+   "name": "(E-Mount) Tamron 17-28mm f/2.8 Di II Lens for Sony E",
+   "description": "E-Mount Lens/Full-Frame Format\r\nAperture Range: f/2.8 to f/22\r\nThree Low Dispersion Elements\r\nOne Aspherical Element\r\nBBAR Coating\r\nOSD Stepping Motor\r\n1:2 Magnification, 4.3″ Min. Focus\r\nWater-Resistant Design, Fluorine Coating\r\nRounded 7-Blade Diaphragm",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/4/3/8/4/54384-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T04:04:38.878173Z"
+  },
+  {
+   "id": 203,
+   "name": "(E-Mount) Tamron 17-28mm f/2.8 Di II Lens for Sony E",
+   "description": "E-Mount Lens/Full-Frame Format\r\nAperture Range: f/2.8 to f/22\r\nXLD and LD Elements\r\nBBAR and Fluorine Coatings\r\nRXD Stepping AF Motor\r\nMoisture-Resistant Construction\r\nRounded 9-Blade Diaphragm",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/4/3/7/9/54379-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T04:01:01.470211Z"
+  },
+  {
+   "id": 202,
+   "name": "(E-MOUNT)Samyang AF 50mm f/1.4 FE II Lens for Sony E",
+   "description": "E-Mount Lens/Full-Frame Format\r\nCustomizable Control/Focus Ring\r\nAutofocus with Manual Override\r\n3 HR, 1 ED, 2 ASP Elements\r\nLinear STM Motor\r\nUMC, ED, HR Coated\r\n9-Blade Diaphragm\r\n11 Elements in 8 Groups",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/06/SYIO5014-E-1-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T03:38:11.742227Z"
+  },
+  {
+   "id": 201,
+   "name": "(E-MOUNT) Samyang 35mm f/1.4 AF II Lens for Sony E-Mount Cameras",
+   "description": "E-Mount Lens/Full Frame Format\r\nAutofocus with Full-Time Manual Override\r\nBuilt-In Customizable Function Switch\r\nAperture Range: f/1.4 to f/16\r\nLinear Stepping Motor Autofocus System\r\nWeather-Sealed Construction\r\n2 Aspherical Elements\r\n9-Bladed Diaphragm\r\n11 Elements in 9 Groups\r\nUMC and High-Refractive Coatings",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2022/09/SA3514SE-1-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T03:37:08.145894Z"
+  },
+  {
+   "id": 200,
+   "name": "(E-MOUNT)Samyang AF 85mm f/1.4 FE II Lens for Sony E",
+   "description": "E-Mount Lens/Full-Frame Format\r\nAutofocus With Manual Override\r\n2nd Generation\r\nLinear STM Motor\r\n9-Blade Diaphragm\r\n4 HR and 1 ED Element\r\nInternal Focus Design\r\nCustomizable Focus Hold Button\r\nWeather Sealed",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2022/09/SA8514S2SE-1-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T03:36:09.199385Z"
+  },
+  {
+   "id": 199,
+   "name": "(E-MOUNT) Samyang 24-70mm f/2.8 AF Zoom Lens (Sony E)",
+   "description": "13.8″ Minimum Focusing Distance\r\n17 Elements in 14 Groups\r\nQuiet, Smooth Linear Stepless Motor",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/12/samyang-af-18mm-f28-fe-lens-for-sony-e-1-485x485.webp",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T03:35:04.672013Z"
+  },
+  {
+   "id": 198,
+   "name": "Sony FE 85mm f/1.4 GM Lens (SEL85F14GM), G-Master",
+   "description": "E-Mount Lens/Full-Frame Format\r\nAperture Range: f/1.4 to f/16\r\nOne XA Element and Three ED Elements\r\nNano AR Coating\r\nLinear Super Sonic Wave AF Motor\r\nAF/MF Switch; Internal Focus\r\nFocus Hold Button\r\nPhysical Aperture Ring; De-Click Switch\r\nDust and Moisture-Resistant Construction\r\nRounded 11-Blade Diaphragm",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/05/SEL85F14GM-1-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T03:32:57.212120Z"
+  },
+  {
+   "id": 197,
+   "name": "Sony FE 16-35mm f/2.8 GM Lens, SEL1635GM, G Master Zoom Lens",
+   "description": "E-Mount Lens/Full-Frame Format\r\nAperture Range: f/2.8 to f/22\r\nTwo Extra-Low Dispersion Elements\r\nThree Aspherical and Two XA Elements\r\nNano AR Coating and Fluorine Coating\r\nDirect Drive Super Sonic Wave AF Motors\r\nFocus Hold Button; AF/MF Switch\r\nDust and Moisture-Resistant Construction\r\nRounded 11-Blade Diaphragm",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/05/SEL1635GM-1-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T03:31:25.083925Z"
+  },
+  {
+   "id": 196,
+   "name": "Sony FE 24-70mm f/2.8 GM Lens",
+   "description": "Full-Frame | f/1.4 to f/16\r\nFast Portrait-Length Lens\r\nDual Hyper VCM Motors\r\nCustomizable Fn Button & Switches\r\n9 HR, 3 ED, 1 UA Lens Elements\r\n2.6′ Minimum Focusing Distance\r\nHD Multilayer Nano Coating\r\nWeather-Sealed Metal Body\r\nDust- and Splash-Resistant Construction",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2025/06/Sony-FE-24-70mm-f2.8-GM-Lens-2-485x485.webp",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T03:29:11.314651Z"
+  },
+  {
+   "id": 195,
+   "name": "Sony a7R III Mirrorless Camera Body Only",
+   "description": "42MP Full-Frame Exmor R BSI CMOS Sensor\r\nBIONZ X Image Processor & Front-End LSI\r\n399-Point AF System & 10 fps Shooting\r\nUHD 4K30p Video with HLG & S-Log3 Gammas\r\n3.69m-Dot Tru-Finder OLED EVF\r\n3.0″ 1.44m-Dot Tilting Touchscreen LCD\r\n5-Axis SteadyShot INSIDE Stabilization\r\nISO 102400 & Pixel Shift Multi Shooting\r\nBuilt-In Wi-Fi/Bluetooth, Dual SD Slots\r\nUSB 3.1 Gen 1 Type-C Port & PC Sync Port",
+   "price_per_day": 1500,
+   "final_price": 1275,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/5/2/0/0/55200-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T03:25:09.347608Z"
+  },
+  {
+   "id": 193,
+   "name": "Sony a7RV Mirrorless Camera (Body, A7R5) 8K Video Support",
+   "description": "61MP Full-Frame Exmor R BSI CMOS Sensor\r\nBIONZ XR & AI Processing Unit\r\nAI-Based Real-Time Tracking AF System\r\n8K 24p, 4K 60p, FHD 120p 10-Bit Video\r\n4K 16-Bit Raw Output; S-Log3/S-Cinetone\r\n9.44m-Dot EVF with 120 fps Refresh Rate\r\n3.2″ 4-Axis Multi-Angle Touchscreen LCD\r\n10 fps Shooting with AF/AE Tracking\r\n8-Stop 5-Axis Image Stabilization\r\nDual CFexpress Type A/SD Card Slots",
+   "price_per_day": 3000,
+   "final_price": 2550,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/06/ILCE7RM5B-1-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T03:19:51.600731Z"
+  },
+  {
+   "id": 192,
+   "name": "Sony a7 V Mirrorless Camera Body (A75 / A7V)",
+   "description": "33MP Partially-Stacked Exmor RS Sensor\r\nBIONZ XR2 Processor, Built-In AI Unit\r\n759-Point PDAF with Real-time Tracking\r\nAI Subject Recognition & Auto Framing\r\n4K 60p 10-Bit Video, S-Log3 & S-Cinetone\r\n7.5-Stop, 5-Axis Image Stabilization\r\n3.68m-Dot EVF with 120 fps Refresh Rate\r\n3.2″ 4-Axis Multi-Angle Touchscreen LCD\r\nPre-Capture, Speed Boost, 30fps Shooting\r\nCFexpress A & SD Slots, Dual USB-C Ports",
+   "price_per_day": 2800,
+   "final_price": 2380,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2020/12/sony_a7_v_mirrorless_camera-9-485x485.webp",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T03:17:03.783439Z"
+  },
+  {
+   "id": 191,
+   "name": "Sony A7M4 Full-Frame Hybrid Camera 33MP Interchangeable-Lens Mirrorless Camera Body",
+   "description": "33MP Full-Frame Exmor R CMOS Sensor\r\n4K 60p Video Recording in 10-Bit\r\nEnhanced 5.5-stop effective 5-axis SteadyShot INSIDE image stabilization system\r\n2+1 Year Extended warranty on registration on Alpha Community\r\nReal-time Tracking and Real-time Eye AF\r\nS-Cinetone, S-Log3, and Other Color and Gamma Controls",
+   "price_per_day": 2000,
+   "final_price": 1700,
+   "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRYaQfUxXzjjcxE5DTP8-OQYgnxkhCAVbyTA_LdtNyutQLfGm9-JElaCWzZjCbP9W2K9utZ7opapabFUac4JCB8gkffbw1wLA",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T03:12:45.640973Z"
+  },
+  {
+   "id": 190,
+   "name": "Nikon AF-S NIKKOR 24-120mm f/4G ED VR",
+   "description": "Possibly the single most versatile lens, the AF-S NIKKOR 24-120mm f/4G ED VR from Nikon spans a useful wide-angle to short-telephoto range and features a constant f/4 maximum aperture for consistent performance throughout the zoom range. Three aspherical elements and two extra-low dispersion elements are used to greatly reduce spherical and chromatic aberrations in order to produce a high degree of sharpness and clarity. Also benefitting image quality, both a Nano Crystal Coat and a Super Integrated Coating have been applied to control flare and ghosting for improved contrast and color accuracy. Supporting the optics is VR II image stabilization, which compensates for camera shake to help realize sharp imagery when shooting handheld. A Silent Wave Motor is also used to provide fast and precise autofocus performance, along with full-time manual focus override.",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT7elxOFD-wQoJF3eb4lT0PffxHopgCa_mTPZEyWeeOOHPVkKBGq6TSPI9wt7DPClkX-NlhyW_NLDY_FxHMSSiQBrxS-2KUZwDx0hK9mO62kk16jxQtymMsEQ",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-02-20T03:04:04.465496Z"
+  },
+  {
+   "id": 189,
+   "name": "Nikon Store D850 45.7 MP Camera with 1 X Optical Zoom - (BODY)",
+   "description": "When Nikon introduced the D800 and D800E, it set a new benchmark for DSLR image quality and super high resolution photography that approached medium format. Now, five years later, Nikon proudly introduces the next evolution in high resolution DSLRs, a camera that allows photographers to capture fast action in 45.7 megapixels of brilliant resolution. With remarkable advancements across the board—sensor design, autofocus, dynamic range, sensitivity, Speedlight control, battery life, shutter and mirror drive mechanisms, Silent Photography in Live-View mode, focus shift capability and more—this is quite possibly the most impressive, well-rounded DSLR yet",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/original/nikon/491362271/0/F1fVQmFRtk-nHMj7zyJj-Nikon-D850-DSLR-Cameras-491362271-i-1-1200Wx1200H.jpeg",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-02-20T02:59:21.223258Z"
+  },
+  {
+   "id": 188,
+   "name": "Sony E Mount Sony FE 24–70mm F2.8 GM II OSS II Full-Frame Lens (SEL2470GM2) | Standard Zoom | Premium G Master",
+   "description": "The full force of Sony’s latest lens technology brings stunning G Master resolution and exquisite bokeh together in the world’s lightest2 Full Frame F2.8 constant aperture Standard Zoom lens. With significantly evolved AF performance, the FE 24-70mm F2.8 GM OSS II can deliver the full potential of today’s advanced still and movie cameras..Zoom system : Manual. Angle of View (35mm) : 84°-34°. Angle of View (APS-C) : 61°-23°.\r\nExcellent contrast at high spatial frequencies means superb resolution even at F2.8. Two high-precision XA (extreme aspherical) elements, two ED (Extra-low dispersion) glass elements, two Super ED glass elements, and a floating focus mechanism control aberration, realize sharp, clear images at all zoom and aperture settings.\r\nThis lens is the smallest and lightest F2.8 24-70mm zoom in its class2. It weighs just 24.6 oz (695 g), over 20% less than the previous model. It is 16 mm shorter, and overall volume has been reduced by approximately 18%. Excellent mobility makes it a great choice for professional or enthusiast still or movie use in a wide range of situations.\r\nFour of Sony’s original XD (extreme dynamic) Linear Motors, a floating focus mechanism, and advanced lens control achieve fast, precise and quiet AF with excellent tracking. Shoot at up to 30 frames per second3 or up to 4K 120p with a compatible camera body. A new aperture unit also contributes to high speed, enabling full AF tracking performance with the aperture stopped down4.\r\nAdvanced lens design reduces focus breathing, focus shift and axial shift when zooming. Image and angle of view shifts are minimized for smooth movie imagery. XD Linear Motors and a new aperture unit contribute to quiet, low-vibration operation. The breathing compensation function provided in compatible α series bodies is also supported5",
+   "price_per_day": 1600,
+   "final_price": 1360,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/06/Sony-FE-24-70mm-f2.8-GM-II-15-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-20T02:51:20.386471Z"
+  },
+  {
+   "id": 187,
+   "name": "Sony NX 200 Camcorder",
+   "description": "1.0-type Exmor R™ CMOS Sensor 4K, NXCAM camcorder with all-new default look, 24x zoom (FHD Clear Image Zoom), 3 independent manual lens rings plus XAVC S, AVCHD and DV. (PAL-only)",
+   "price_per_day": 2500,
+   "final_price": 2125,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLngiwHRNlZNh6A8mRruBzLyQmN0xutmDyL5Qz4lfxWQ&s=10",
+   "is_available": true,
+   "category": 24,
+   "category_detail": {
+    "id": 24,
+    "name": "Camcorders",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-02-10T10:25:07.025970Z"
+  },
+  {
+   "id": 186,
+   "name": "Nikon Digital Camera Z 30 Kit with NIKKOR Z DX 16-50Mm F/3.5-6.3 VR 30 Pixels",
+   "description": "UHD 4K recording up to 30p is supported for crisp, high-resolution video needs. Full HD 120p recording is available, too, for slow-motion playback.\r\nVersatile 20.9MP resolution suits stills needs, too, and means the Z30 is a perfect tool for capturing stills during productions or for photographing higher-resolution thumbnails and promotional images.\r\nPurpose-built for vlogging and content creation, the Z30 incorporates a series of physical touches and operational functions perfect for creators.; Hybrid autofocus system uses both phase-detection and contrast-detection methods to quickly and accurately acquire focus for both stills and video applications.\r\nWi-Fi and Bluetooth compatibility work with the Snapbridge app for mobile devices, enabling remote camera control as well as wireless transferring of photos and videos to your smartphone or tablet.; Photo Sensor Technology: Cmos\r\nCompatible Mountings: Nikon Z",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlfA7B7qDwZScgs45GaFyYqK-tl5bD4fVk-oT45EjYK72DHs0MNn158R0&s=10",
+   "is_available": true,
+   "category": 15,
+   "category_detail": {
+    "id": 15,
+    "name": "Nikon Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-02-04T16:17:22.608048Z"
+  },
+  {
+   "id": 184,
+   "name": "Panasonic MDH3 Camcorder",
+   "description": "",
+   "price_per_day": 1500,
+   "final_price": 1275,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJd4qvS7n9IaYB2yznkvSyZDUpLS4pnX2TrA&s",
+   "is_available": true,
+   "category": 24,
+   "category_detail": {
+    "id": 24,
+    "name": "Camcorders",
+    "description": "",
+    "image": null
+   },
+   "brand": 19,
+   "brand_detail": {
+    "id": 19,
+    "name": "Panasonic"
+   },
+   "created_at": "2026-01-26T12:17:20.764070Z"
+  },
+  {
+   "id": 183,
+   "name": "Panasonic Professional Camcorder",
+   "description": "",
+   "price_per_day": 2600,
+   "final_price": 2210,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdLJ-TY6SU0eupjk6S4JalISefZnaeIM7acA&s",
+   "is_available": true,
+   "category": 24,
+   "category_detail": {
+    "id": 24,
+    "name": "Camcorders",
+    "description": "",
+    "image": null
+   },
+   "brand": 19,
+   "brand_detail": {
+    "id": 19,
+    "name": "Panasonic"
+   },
+   "created_at": "2026-01-26T12:16:45.728251Z"
+  },
+  {
+   "id": 182,
+   "name": "Canon EF-M 18–150mm Lens",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/81LEQIYQgtL.jpg",
+   "is_available": true,
+   "category": 23,
+   "category_detail": {
+    "id": 23,
+    "name": "Canon EF-M Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T12:15:52.886381Z"
+  },
+  {
+   "id": 181,
+   "name": "Sony RX100 Mark III",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://www.sony-asia.com/image/154029ec758014dbfbe5c675f9422180?fmt=pjpeg&wid=330&bgcolor=FFFFFF&bgc=FFFFFF",
+   "is_available": false,
+   "category": 22,
+   "category_detail": {
+    "id": 22,
+    "name": "Vlogging Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T12:14:31.417141Z"
+  },
+  {
+   "id": 180,
+   "name": "DJI Osmo Pocket 3",
+   "description": "",
+   "price_per_day": 1400,
+   "final_price": 1190,
+   "image_url": "https://m.media-amazon.com/images/I/51d4Esi79-L._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 22,
+   "category_detail": {
+    "id": 22,
+    "name": "Vlogging Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T12:13:56.792253Z"
+  },
+  {
+   "id": 179,
+   "name": "Canon PowerShot V10",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/61x5Fp4-1TL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 22,
+   "category_detail": {
+    "id": 22,
+    "name": "Vlogging Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T12:13:22.678579Z"
+  },
+  {
+   "id": 178,
+   "name": "Canon EOS M200",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://m.media-amazon.com/images/I/71f7AC1-lwL._AC_UF350,350_QL80_.jpg",
+   "is_available": true,
+   "category": 22,
+   "category_detail": {
+    "id": 22,
+    "name": "Vlogging Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T12:12:40.484396Z"
+  },
+  {
+   "id": 177,
+   "name": "Godox V1 Flash for Canon",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNKqAcRcB0UQGItO6Nj1l4j9ckb21zetnt4Q&s",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:11:19.093958Z"
+  },
+  {
+   "id": 175,
+   "name": "Simpex-Pro 23RT Kit",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqinp556rj2Q_gvBL9zTJzWoZp8oL3I_4sDw&s",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T12:09:45.853226Z"
+  },
+  {
+   "id": 174,
+   "name": "Godox 80 cm Octa Softbox",
+   "description": "",
+   "price_per_day": 200,
+   "final_price": 170,
+   "image_url": "https://m.media-amazon.com/images/I/71GtA7ifUIL.jpg",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:09:21.027418Z"
+  },
+  {
+   "id": 173,
+   "name": "Godox Wireless Flash Trigger",
+   "description": "",
+   "price_per_day": 150,
+   "final_price": 127.5,
+   "image_url": "https://m.media-amazon.com/images/I/61rPj9PcRzL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:08:57.805979Z"
+  },
+  {
+   "id": 172,
+   "name": "Godox Softbox 120 cm",
+   "description": "",
+   "price_per_day": 400,
+   "final_price": 340,
+   "image_url": "https://m.media-amazon.com/images/I/71VTkYKKGDL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:08:26.478534Z"
+  },
+  {
+   "id": 170,
+   "name": "Godox Octa Softbox",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW-Cil8QxaSTMrLYNWkxnz_-rixnzpZN0EPQ&s",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:07:27.065788Z"
+  },
+  {
+   "id": 169,
+   "name": "2 Elinchrom FRX-400 Pro Kit",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://m.media-amazon.com/images/I/41eSDlK0OpL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:06:57.176706Z"
+  },
+  {
+   "id": 168,
+   "name": "Godox AD200 Pocket Flash",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://m.media-amazon.com/images/I/71Jn1ROnavL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:06:09.454142Z"
+  },
+  {
+   "id": 167,
+   "name": "Godox AD600 Pro",
+   "description": "",
+   "price_per_day": 1500,
+   "final_price": 1275,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb5wVLzq5TzCYgcjC1HrbUpTyYUEzGTmuouw&s",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:05:36.728182Z"
+  },
+  {
+   "id": 166,
+   "name": "Godox V860III Flash (Sony)",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbeiansi6OFJSFj0TqdS652H_Oc0PAnreskw&s",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:05:10.891600Z"
+  },
+  {
+   "id": 165,
+   "name": "2 Godox DS400II Studio Light Kit",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://m.media-amazon.com/images/I/71ppCPBYUDL.jpg",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:04:41.162121Z"
+  },
+  {
+   "id": 164,
+   "name": "Godox V1 Pro Flash (Sony)",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2024/02/Godox-V1Pro-C-29.webp",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:04:06.355491Z"
+  },
+  {
+   "id": 163,
+   "name": "Godox Camera Flash Trigger",
+   "description": "",
+   "price_per_day": 250,
+   "final_price": 212.5,
+   "image_url": "https://m.media-amazon.com/images/I/61rPj9PcRzL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:03:36.165765Z"
+  },
+  {
+   "id": 162,
+   "name": "Godox Diffuser for Lights",
+   "description": "",
+   "price_per_day": 150,
+   "final_price": 127.5,
+   "image_url": "https://m.media-amazon.com/images/I/61IgXSdZj8L._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:03:06.769083Z"
+  },
+  {
+   "id": 161,
+   "name": "Godox AD200 Pro TTL",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2024/09/Godox-AD200Pro-II-TTL-Pocket-Flash-1.webp",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:02:35.943606Z"
+  },
+  {
+   "id": 160,
+   "name": "Godox XT2s Trigger",
+   "description": "",
+   "price_per_day": 250,
+   "final_price": 212.5,
+   "image_url": "https://m.media-amazon.com/images/I/613BJUW6LaL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:02:11.968903Z"
+  },
+  {
+   "id": 159,
+   "name": "Godox AD400 Pro",
+   "description": "",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/2/0/6/5/8/20658.jpg",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T12:01:51.377114Z"
+  },
+  {
+   "id": 158,
+   "name": "Godox AD300 Pro",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTNPJkfXZoERgSt6qZvrf8kF-ZJ_JADFS-dA&s",
+   "is_available": true,
+   "category": 21,
+   "category_detail": {
+    "id": 21,
+    "name": "Photography Lights & Flash",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T11:44:34.180194Z"
+  },
+  {
+   "id": 157,
+   "name": "Simpex SL-100 100W LED",
+   "description": "",
+   "price_per_day": 400,
+   "final_price": 340,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsnbqg5GrKE_o7EWzQnTwxXTLMq_PnAzpv7w&s",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T09:32:57.838992Z"
+  },
+  {
+   "id": 156,
+   "name": "Digitek Lite DCL-150 LED",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/71jMx5UL6ZL.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 10,
+   "brand_detail": {
+    "id": 10,
+    "name": "Digitek"
+   },
+   "created_at": "2026-01-26T09:32:34.117154Z"
+  },
+  {
+   "id": 155,
+   "name": "Digitek 30W RGB Ligh",
+   "description": "",
+   "price_per_day": 350,
+   "final_price": 297.5,
+   "image_url": "https://m.media-amazon.com/images/I/61MuCSc80PL.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 10,
+   "brand_detail": {
+    "id": 10,
+    "name": "Digitek"
+   },
+   "created_at": "2026-01-26T09:32:11.940730Z"
+  },
+  {
+   "id": 154,
+   "name": "Digitek LED Video Light",
+   "description": "",
+   "price_per_day": 350,
+   "final_price": 297.5,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnm5euE00QKzQsEhIPTzY0AuBStpzESct73Q&s",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 10,
+   "brand_detail": {
+    "id": 10,
+    "name": "Digitek"
+   },
+   "created_at": "2026-01-26T09:31:47.030820Z"
+  },
+  {
+   "id": 153,
+   "name": "Digitek DCL-150W LED Light",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9gJUDvIYYiPvpA-2uBr4w6jVYMVygK5nd6w&s",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 10,
+   "brand_detail": {
+    "id": 10,
+    "name": "Digitek"
+   },
+   "created_at": "2026-01-26T09:31:06.320382Z"
+  },
+  {
+   "id": 152,
+   "name": "Simpex SLB 150 / 150W Bi-Color",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://m.media-amazon.com/images/I/51O3MMZG+yL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T09:30:35.738962Z"
+  },
+  {
+   "id": 151,
+   "name": "Digitek LED-D135 LED Panel",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOjsUQAusf2TzrSaA5G6Isy3_MG85MFkNjgA&s",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 10,
+   "brand_detail": {
+    "id": 10,
+    "name": "Digitek"
+   },
+   "created_at": "2026-01-26T09:30:11.253113Z"
+  },
+  {
+   "id": 150,
+   "name": "Simpex Video Light (Compact)",
+   "description": "",
+   "price_per_day": 250,
+   "final_price": 212.5,
+   "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQx6pDj2rD_eZFh7ClbVNMk_IGZM-odZ1zV1qselnLpZNhNPjcAlacIm9tiPIGpE462ET7-v7mmWiTZA1pHR6D04o2sD-RvjgRnmA4HQ6IY7wTJf9dbdG2-Jwjm",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T09:29:42.532697Z"
+  },
+  {
+   "id": 149,
+   "name": "Simpex Ring LED RL-60",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://m.media-amazon.com/images/I/617+-LaJaUL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T09:29:12.248846Z"
+  },
+  {
+   "id": 148,
+   "name": "Godox 80 cm Octa Softbox",
+   "description": "",
+   "price_per_day": 200,
+   "final_price": 170,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Dt1Fv7i01Vas4Onf5i1jTC_YbQVFne6iCg&s",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T09:28:38.805675Z"
+  },
+  {
+   "id": 147,
+   "name": "Simpex LC500R RGB Light",
+   "description": "",
+   "price_per_day": 400,
+   "final_price": 340,
+   "image_url": "https://m.media-amazon.com/images/I/41-RHp0--WL.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T09:28:10.589501Z"
+  },
+  {
+   "id": 146,
+   "name": "Harison Argos L10 DC LED Panel for 2 panel lights",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://i0.wp.com/www.harisonphoto.com/wp-content/uploads/2021/09/1-20.jpg?w=840&ssl=1",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 16,
+   "brand_detail": {
+    "id": 16,
+    "name": "Harison"
+   },
+   "created_at": "2026-01-26T09:25:03.259071Z"
+  },
+  {
+   "id": 145,
+   "name": "Godox Octa Softbox with Stand",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/2/4/1/9/8/24198.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T09:23:21.170291Z"
+  },
+  {
+   "id": 144,
+   "name": "Simpex LED 800 for Soft Lighting",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfPDaqPpjfoKpavCSZArGbA5M6jhSY8XR_Iw&s",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T09:22:52.591014Z"
+  },
+  {
+   "id": 143,
+   "name": "2 Video Lights with Stand (Kit)",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/61FtU+ZrpNL.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T09:22:28.384445Z"
+  },
+  {
+   "id": 142,
+   "name": "Godox SL60II-D LED Video Light",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/51TbuRFhByL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T09:21:58.369658Z"
+  },
+  {
+   "id": 141,
+   "name": "Digitek Lite DCL-25 LED Light",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://m.media-amazon.com/images/I/51jwhbNaFtL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 10,
+   "brand_detail": {
+    "id": 10,
+    "name": "Digitek"
+   },
+   "created_at": "2026-01-26T09:21:34.461532Z"
+  },
+  {
+   "id": 140,
+   "name": "Simpex halogen Video Light Kit (Per Day)",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://www.digitek.net.in/cdn/shop/products/digitek-dpl-003-porta-light-with-1000-watt-halogen-tube-or-for-video-and-still-photography-digitek-1.jpg?v=1698093036&width=1000",
+   "is_available": true,
+   "category": 20,
+   "category_detail": {
+    "id": 20,
+    "name": "Videography Lights",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T09:21:06.678555Z"
+  },
+  {
+   "id": 139,
+   "name": "Lilliput External Camera Monitor",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/61xlt8XJv9L.jpg",
+   "is_available": true,
+   "category": 19,
+   "category_detail": {
+    "id": 19,
+    "name": "Monitor",
+    "description": "",
+    "image": null
+   },
+   "brand": 15,
+   "brand_detail": {
+    "id": 15,
+    "name": "Lilliput"
+   },
+   "created_at": "2026-01-26T09:18:39.633416Z"
+  },
+  {
+   "id": 138,
+   "name": "DJI Mini SE",
+   "description": "",
+   "price_per_day": 2500,
+   "final_price": 2125,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkI2FnKe1chOYuWXWFtzTn2Xz2YGIyyzN8zA&s",
+   "is_available": true,
+   "category": 18,
+   "category_detail": {
+    "id": 18,
+    "name": "Drones",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T09:18:09.483986Z"
+  },
+  {
+   "id": 137,
+   "name": "DJI Mini 4 Pro",
+   "description": "",
+   "price_per_day": 4000,
+   "final_price": 3400,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA4I3FejcSFlFpWu9QXfrpyGfxEjQ7cirQvA&s",
+   "is_available": true,
+   "category": 18,
+   "category_detail": {
+    "id": 18,
+    "name": "Drones",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T09:17:48.383315Z"
+  },
+  {
+   "id": 136,
+   "name": "DJI Mini 3 Pro",
+   "description": "",
+   "price_per_day": 4000,
+   "final_price": 3400,
+   "image_url": "https://m.media-amazon.com/images/I/61Y1P6uIRFL._AC_UF894,1000_QL80_FMwebp_.jpg",
+   "is_available": false,
+   "category": 18,
+   "category_detail": {
+    "id": 18,
+    "name": "Drones",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T09:17:25.040842Z"
+  },
+  {
+   "id": 135,
+   "name": "DJI Phantom 4",
+   "description": "",
+   "price_per_day": 5000,
+   "final_price": 4250,
+   "image_url": "https://m.media-amazon.com/images/I/71JG5T2D9BL.jpg",
+   "is_available": true,
+   "category": 18,
+   "category_detail": {
+    "id": 18,
+    "name": "Drones",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T09:16:56.049968Z"
+  },
+  {
+   "id": 134,
+   "name": "Hollyland Pyro S Wireless Video Transmitter",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://m.media-amazon.com/images/I/71ZdLVCsB7L.jpg",
+   "is_available": true,
+   "category": 17,
+   "category_detail": {
+    "id": 17,
+    "name": "Video Transmitter",
+    "description": "",
+    "image": null
+   },
+   "brand": 11,
+   "brand_detail": {
+    "id": 11,
+    "name": "Hollyland"
+   },
+   "created_at": "2026-01-26T09:16:10.849695Z"
+  },
+  {
+   "id": 133,
+   "name": "Sony Alpha ZV-E10 Mark II",
+   "description": "",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-2U0u5sql1rREZtqrjPBY95LBQPhZe1wBgA&s",
+   "is_available": true,
+   "category": 16,
+   "category_detail": {
+    "id": 16,
+    "name": "Sony Crop (APS-C) Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:15:25.160399Z"
+  },
+  {
+   "id": 132,
+   "name": "Sony Alpha a6700",
+   "description": "",
+   "price_per_day": 1500,
+   "final_price": 1275,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfN_25soy4QJYqWEiEgT2hDdr6Zb-7lFNKVA&s",
+   "is_available": true,
+   "category": 16,
+   "category_detail": {
+    "id": 16,
+    "name": "Sony Crop (APS-C) Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:14:53.861641Z"
+  },
+  {
+   "id": 131,
+   "name": "Sony Alpha ZV-E10",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/5/5/6/3/55563-485x485.jpg",
+   "is_available": true,
+   "category": 16,
+   "category_detail": {
+    "id": 16,
+    "name": "Sony Crop (APS-C) Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:14:29.281397Z"
+  },
+  {
+   "id": 130,
+   "name": "Sony Alpha A6000 (With Lens)",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-uVq3vPpz0SbXFvJOUpV9YqgNw-FrVMkTvw&s",
+   "is_available": true,
+   "category": 16,
+   "category_detail": {
+    "id": 16,
+    "name": "Sony Crop (APS-C) Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:14:02.048148Z"
+  },
+  {
+   "id": 129,
+   "name": "Sony Alpha ILCE-6100 with dual lense",
+   "description": "Sony Alpha ILCE 6100Y 24.2 MP Mirrorless Digital SLR Camera with 16-50mm and 55-210mm Power Zoom Lens Kit",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2024/08/Sony-Alpha-ILCE-6100Y-24.2-MP-Mirrorless-Digital-SLR-Camera-with-16-50-mm-and-55-210mm-Power-Zoom-Lens-Kit-1-485x485.webp",
+   "is_available": true,
+   "category": 16,
+   "category_detail": {
+    "id": 16,
+    "name": "Sony Crop (APS-C) Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:13:34.369862Z"
+  },
+  {
+   "id": 128,
+   "name": "Sony 50mm f/1.8 (APS-C)",
+   "description": "",
+   "price_per_day": 400,
+   "final_price": 340,
+   "image_url": "https://m.media-amazon.com/images/I/71VpwtgRiSL.jpg",
+   "is_available": true,
+   "category": 16,
+   "category_detail": {
+    "id": 16,
+    "name": "Sony Crop (APS-C) Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:13:03.916438Z"
+  },
+  {
+   "id": 127,
+   "name": "Sony E-Mount 55–210mm Lens",
+   "description": "",
+   "price_per_day": 400,
+   "final_price": 340,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT13ZYN43IQUCxjzmkMMuTIHpZ9W6xB5fV0ig&s",
+   "is_available": true,
+   "category": 16,
+   "category_detail": {
+    "id": 16,
+    "name": "Sony Crop (APS-C) Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:12:36.381395Z"
+  },
+  {
+   "id": 126,
+   "name": "NIKKON Z DX 50–250mm Lens",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/51eAjD2GF2L.jpg",
+   "is_available": true,
+   "category": 15,
+   "category_detail": {
+    "id": 15,
+    "name": "Nikon Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-01-26T09:12:00.216188Z"
+  },
+  {
+   "id": 125,
+   "name": "Nikon Z50 Mirrorless Camera",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://m.media-amazon.com/images/I/61rBVhRqMPL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 15,
+   "category_detail": {
+    "id": 15,
+    "name": "Nikon Mirrorless",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-01-26T09:11:26.447497Z"
+  },
+  {
+   "id": 124,
+   "name": "Canon RF 24–105mm f4-7.1 STM",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/4/9/0/1/54901-485x485.jpg",
+   "is_available": true,
+   "category": 14,
+   "category_detail": {
+    "id": 14,
+    "name": "Canon RF Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T09:10:36.964368Z"
+  },
+  {
+   "id": 123,
+   "name": "Canon RF 600mm f/11",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/5/0/8/7/55087-485x485.jpg",
+   "is_available": true,
+   "category": 14,
+   "category_detail": {
+    "id": 14,
+    "name": "Canon RF Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T09:10:10.222699Z"
+  },
+  {
+   "id": 121,
+   "name": "Canon RF 24–105mm f/4 L IS USM",
+   "description": "",
+   "price_per_day": 900,
+   "final_price": 765,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/5/0/1/6/55016-485x485.jpg",
+   "is_available": true,
+   "category": 14,
+   "category_detail": {
+    "id": 14,
+    "name": "Canon RF Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T09:09:14.858594Z"
+  },
+  {
+   "id": 120,
+   "name": "5-in-1 Reflector (150×200 cm)",
+   "description": "",
+   "price_per_day": 250,
+   "final_price": 212.5,
+   "image_url": "https://m.media-amazon.com/images/I/71GOoML8gtL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 13,
+   "category_detail": {
+    "id": 13,
+    "name": "Reflectors",
+    "description": "",
+    "image": null
+   },
+   "brand": 14,
+   "brand_detail": {
+    "id": 14,
+    "name": "Reflector"
+   },
+   "created_at": "2026-01-26T09:08:27.639649Z"
+  },
+  {
+   "id": 119,
+   "name": "42-inch 5-in-1 Collapsible Reflector",
+   "description": "",
+   "price_per_day": 100,
+   "final_price": 85,
+   "image_url": "https://m.media-amazon.com/images/I/61yYTcfM26L._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 13,
+   "category_detail": {
+    "id": 13,
+    "name": "Reflectors",
+    "description": "",
+    "image": null
+   },
+   "brand": 14,
+   "brand_detail": {
+    "id": 14,
+    "name": "Reflector"
+   },
+   "created_at": "2026-01-26T09:07:50.747223Z"
+  },
+  {
+   "id": 118,
+   "name": "Sony A7S III",
+   "description": "",
+   "price_per_day": 2500,
+   "final_price": 2125,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/05/ILCE7SM3B-1-485x485.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:06:31.119569Z"
+  },
+  {
+   "id": 117,
+   "name": "Sony FE 90mm Macro",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://m.media-amazon.com/images/I/71xWJ1n851L._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:05:53.832858Z"
+  },
+  {
+   "id": 116,
+   "name": "Sony FE 24–105mm",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://m.media-amazon.com/images/I/71xWJ1n851L._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:05:00.566514Z"
+  },
+  {
+   "id": 115,
+   "name": "Tamron 28–75mm f/2.8",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://m.media-amazon.com/images/I/51mM2dDMkqL.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:04:33.389908Z"
+  },
+  {
+   "id": 114,
+   "name": "Sigma 70–200mm f/2.8",
+   "description": "",
+   "price_per_day": 1300,
+   "final_price": 1105,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTahgLp_uuawcbt9ygKsmkDnmsZO72G2dizSg&s",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:03:57.834876Z"
+  },
+  {
+   "id": 113,
+   "name": "Sony FE 70–200mm",
+   "description": "",
+   "price_per_day": 1300,
+   "final_price": 1105,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqsIPWHVJSIX6ThKGl8Gg9uyMivsDmrM_GSA&s",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:03:30.044400Z"
+  },
+  {
+   "id": 112,
+   "name": "Sony Alpha FX3",
+   "description": "",
+   "price_per_day": 3000,
+   "final_price": 2550,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA6qwYl99uMaRSYrJcBbHZg-ZqBzT6guNUMw&s",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:03:01.059263Z"
+  },
+  {
+   "id": 111,
+   "name": "Sigma 85mm f/1.4",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA84CuTZPv4HqVvUCe6-1fIEiUJfK9YaETyA&s",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:02:20.892554Z"
+  },
+  {
+   "id": 110,
+   "name": "Sigma 24–70mm f/2.8 (Sony Mount)",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjVWpUemt5OaxnxjnkRMmW5poPzKTV8YgWow&s",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:01:57.485275Z"
+  },
+  {
+   "id": 109,
+   "name": "Sony 28–70mm E Mount",
+   "description": "",
+   "price_per_day": 400,
+   "final_price": 340,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCk4dXvaRHkf1FFTc15AeHLshH26cyZ96bPA&s",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:01:39.303287Z"
+  },
+  {
+   "id": 108,
+   "name": "Sigma 35mm f/1.4 (Sony Mount)",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://m.media-amazon.com/images/I/71b8JRMekLL.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:01:15.460377Z"
+  },
+  {
+   "id": 107,
+   "name": "Sony A7 III (Full-Frame Body)",
+   "description": "",
+   "price_per_day": 1500,
+   "final_price": 1275,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPIy1vyXtF4IGtvtkcX-7D6lGejwYYRnM2Sw&s",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:00:43.475369Z"
+  },
+  {
+   "id": 106,
+   "name": "Sony FE 50mm f/1.8 Lens",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://m.media-amazon.com/images/I/61stH431xPL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 12,
+   "category_detail": {
+    "id": 12,
+    "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T09:00:19.321973Z"
+  },
+  {
+   "id": 105,
+   "name": "Canon EOS R50 with rf 18-45mm lense",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/08/Canon-EOS-R50-Mirrorless-Camera-with-18-45-1-485x485.webp",
+   "is_available": true,
+   "category": 11,
+   "category_detail": {
+    "id": 11,
+    "name": "Canon Mirrorless Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:59:30.819878Z"
+  },
+  {
+   "id": 103,
+   "name": "Canon EOS R7 (32.5 MP)",
+   "description": "",
+   "price_per_day": 1800,
+   "final_price": 1530,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpFn6wIebdWSfvlCznXqY4m8R2-xeT1b25Cw&s",
+   "is_available": true,
+   "category": 11,
+   "category_detail": {
+    "id": 11,
+    "name": "Canon Mirrorless Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:58:43.258269Z"
+  },
+  {
+   "id": 102,
+   "name": "Canon EOS R10 (24.2 MP)",
+   "description": "",
+   "price_per_day": 1500,
+   "final_price": 1275,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3IELdGAQilPoYFOG2crXaTIVEfUK1KsVjOg&s",
+   "is_available": true,
+   "category": 11,
+   "category_detail": {
+    "id": 11,
+    "name": "Canon Mirrorless Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:58:20.004119Z"
+  },
+  {
+   "id": 101,
+   "name": "Canon EOS R6 Mark II (Body)",
+   "description": "",
+   "price_per_day": 2200,
+   "final_price": 1870,
+   "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQfFRKIqxRLNs5j5BNnumcyMZRgpCY10BmK446JtF2cmUQFse0LAcNrFiBkz1SWEvfgP2lxKRC7jxtZbBaizjY-FJ41nku5gLz8aWx1lhHPD7CvKpHiqbq9",
+   "is_available": true,
+   "category": 11,
+   "category_detail": {
+    "id": 11,
+    "name": "Canon Mirrorless Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:57:57.596440Z"
+  },
+  {
+   "id": 99,
+   "name": "Canon EOS M50 Mark II",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://m.media-amazon.com/images/I/71mTLn1iYML.jpg",
+   "is_available": true,
+   "category": 11,
+   "category_detail": {
+    "id": 11,
+    "name": "Canon Mirrorless Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:57:02.790540Z"
+  },
+  {
+   "id": 98,
+   "name": "Canon EOS M200 (4K, 24.2 MP)",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://m.media-amazon.com/images/I/71f7AC1-lwL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 11,
+   "category_detail": {
+    "id": 11,
+    "name": "Canon Mirrorless Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:56:42.693822Z"
+  },
+  {
+   "id": 97,
+   "name": "Canon Mount Adapter (RF to EF)",
+   "description": "",
+   "price_per_day": 250,
+   "final_price": 212.5,
+   "image_url": "https://m.media-amazon.com/images/I/61VTru2GS0L.jpg",
+   "is_available": true,
+   "category": 10,
+   "category_detail": {
+    "id": 10,
+    "name": "Lens Adapters (Canon / EF / RF / EOS-M)",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:55:14.711122Z"
+  },
+  {
+   "id": 96,
+   "name": "Viltrox EF-EOS M Electronic Adapter",
+   "description": "",
+   "price_per_day": 250,
+   "final_price": 212.5,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi_G4tSdqg3anPZ0jaJwZbi9I7i6jDWWN1Vw&s",
+   "is_available": true,
+   "category": 10,
+   "category_detail": {
+    "id": 10,
+    "name": "Lens Adapters (Canon / EF / RF / EOS-M)",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:54:51.449164Z"
+  },
+  {
+   "id": 95,
+   "name": "Canon EF-EOS M Mount Adapter",
+   "description": "",
+   "price_per_day": 200,
+   "final_price": 170,
+   "image_url": "https://m.media-amazon.com/images/I/71AOSd4vn6L.jpg",
+   "is_available": true,
+   "category": 10,
+   "category_detail": {
+    "id": 10,
+    "name": "Lens Adapters (Canon / EF / RF / EOS-M)",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:54:24.011204Z"
+  },
+  {
+   "id": 94,
+   "name": "Electronic Auto Focus Lens Adapter (Canon)",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://m.media-amazon.com/images/I/71VaTdWHDgL.jpg",
+   "is_available": true,
+   "category": 10,
+   "category_detail": {
+    "id": 10,
+    "name": "Lens Adapters (Canon / EF / RF / EOS-M)",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:53:46.906431Z"
+  },
+  {
+   "id": 93,
+   "name": "Tamron 70-200mm F2.8 Lense (Nikon Mount)",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZhBTSvsTn3clmpOQctBuMeIiF6l9cyv8D0g&s",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-01-26T08:52:53.641952Z"
+  },
+  {
+   "id": 92,
+   "name": "Sigma 150–500mm (Nikon Mount)",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkow8su86_OgRHlJZI-F_FWPJZE9o3JzliGQ&s",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-01-26T08:52:31.643028Z"
+  },
+  {
+   "id": 91,
+   "name": "Nikon 50mm f/1.8 Prime Lens",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/10/Nikon-AF-S-NIKKOR-50mm-f1.8G-Lens-8-485x485.webp",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-01-26T08:52:04.682003Z"
+  },
+  {
+   "id": 90,
+   "name": "Nikon D3200",
+   "description": "",
+   "price_per_day": 400,
+   "final_price": 340,
+   "image_url": "https://m.media-amazon.com/images/I/71-E8n1gZcL.jpg",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-01-26T08:51:34.116111Z"
+  },
+  {
+   "id": 89,
+   "name": "Nikon D3400",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/71UF7joAgOL.jpg",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-01-26T08:51:09.132624Z"
+  },
+  {
+   "id": 88,
+   "name": "Nikon D7200",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://m.media-amazon.com/images/I/51YRcNXK2IL._AC_US1000_.jpg",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-01-26T08:50:45.755103Z"
+  },
+  {
+   "id": 87,
+   "name": "Nikon D5300 (With Lens)",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://m.media-amazon.com/images/I/6149+TU1SnL.jpg",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T08:50:19.930304Z"
+  },
+  {
+   "id": 86,
+   "name": "Nikon D5600 (Dual Lens)",
+   "description": "",
+   "price_per_day": 900,
+   "final_price": 765,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqvOYilyawTdqwy2JMnGj24u8WdKTTyn849w&s",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-01-26T08:49:56.152943Z"
+  },
+  {
+   "id": 85,
+   "name": "Nikon D3300 (With Lens)",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEvTy8cxPX1SFVK3a5vZhgKOnvc1y5snQsug&s",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-01-26T08:49:32.208930Z"
+  },
+  {
+   "id": 84,
+   "name": "Nikon D5200",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://m.media-amazon.com/images/I/7130igLL2kL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-01-26T08:49:09.881422Z"
+  },
+  {
+   "id": 83,
+   "name": "Nikon D610 (Full Frame)",
+   "description": "",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDQU-TQx25ozL96jE0JvM-Qc8bHzqvESR82g&s",
+   "is_available": true,
+   "category": 9,
+   "category_detail": {
+    "id": 9,
+    "name": "Nikon Cameras & Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T08:48:43.797583Z"
+  },
+  {
+   "id": 82,
+   "name": "Canon EOS 80D",
+   "description": "",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://m.media-amazon.com/images/S/aplus-media/sota/285227cd-c10e-40e7-945d-c3af7a670f4e._SR300,300_.jpg",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:47:50.609328Z"
+  },
+  {
+   "id": 81,
+   "name": "Canon EOS 60D",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://m.media-amazon.com/images/I/61aNKPg7GCL.jpg",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:47:27.693207Z"
+  },
+  {
+   "id": 80,
+   "name": "Canon EOS 1100D",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/81gOcQbIPmL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:47:04.653481Z"
+  },
+  {
+   "id": 79,
+   "name": "Canon 7D Mark II",
+   "description": "",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://2.img-dpreview.com/files/p/articles/9790157941/samples/shooting_experience/7dii_beauty_shot-100.jpeg",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:46:43.213927Z"
+  },
+  {
+   "id": 78,
+   "name": "Canon 5D Mark III (Body Only)",
+   "description": "",
+   "price_per_day": 1300,
+   "final_price": 1105,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1KaMJcur7n8TSTfI8ZwmAVj2dgwvEOFet9g&s",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:46:19.250960Z"
+  },
+  {
+   "id": 77,
+   "name": "Canon EOS 1200D",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/91SnJYBDsxL.jpg",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:45:56.811713Z"
+  },
+  {
+   "id": 76,
+   "name": "Canon EOS 70D",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://m.media-amazon.com/images/I/81r7B8X0EdL.jpg",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:45:37.023728Z"
+  },
+  {
+   "id": 75,
+   "name": "Canon EOS 550D",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://www.bragpacker.com/wp-content/uploads/2016/05/Canon-EOS-550D-18MP-DSLR.jpg",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:45:14.791679Z"
+  },
+  {
+   "id": 74,
+   "name": "Canon EOS 750D",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://m.media-amazon.com/images/I/71IRNHHoRXL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:44:56.221084Z"
+  },
+  {
+   "id": 73,
+   "name": "Canon EOS 200D",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://pixelsperfect.in/wp-content/uploads/2024/04/canon-eos-200d-ii-dslr-camera-with-18-55-mm-and-55-250-mm-dual-lens-kit-digital-o491431413-p590036484-0-202009260330.webp",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:44:29.338584Z"
+  },
+  {
+   "id": 72,
+   "name": "Canon EOS 1300D",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://s3bg.cashify.in/gpro/uploads/2023/01/11081749/canon-eos-1300d-double-zoom-ef-s-18-55mm-f-35-f-56-is-ii-and-ef-s-55-250mm-f-4-f-56-is-ii-dual-kit-lens-digital-slr-front.jpg?w=300",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:44:05.185937Z"
+  },
+  {
+   "id": 71,
+   "name": "Canon EOS 77D",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7kZE3TcS7umfCUMalOC-mAtieRatP6x9T3A&s",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:43:41.616899Z"
+  },
+  {
+   "id": 70,
+   "name": "Canon EOS 1500D",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://m.media-amazon.com/images/I/51yFk+hRprL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:43:15.666722Z"
+  },
+  {
+   "id": 69,
+   "name": "Canon EOS 200D Mark II",
+   "description": "",
+   "price_per_day": 900,
+   "final_price": 765,
+   "image_url": "https://pixelsperfect.in/wp-content/uploads/2024/04/canon-eos-200d-ii-dslr-camera-with-18-55-mm-and-55-250-mm-dual-lens-kit-digital-o491431413-p590036484-0-202009260330.webp",
+   "is_available": true,
+   "category": 8,
+   "category_detail": {
+    "id": 8,
+    "name": "Canon Cameras",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:42:36.289494Z"
+  },
+  {
+   "id": 68,
+   "name": "Nikon EN-EL14a Battery",
+   "description": "",
+   "price_per_day": 100,
+   "final_price": 85,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiO9-s6_CVP2_t3Ui4J87w2CVoBUpd3m1Yyw&s",
+   "is_available": true,
+   "category": 7,
+   "category_detail": {
+    "id": 7,
+    "name": "Batteries & Power Accessories",
+    "description": "",
+    "image": null
+   },
+   "brand": 13,
+   "brand_detail": {
+    "id": 13,
+    "name": "Nikon"
+   },
+   "created_at": "2026-01-26T08:41:12.007276Z"
+  },
+  {
+   "id": 67,
+   "name": "Canon Battery Grip",
+   "description": "",
+   "price_per_day": 200,
+   "final_price": 170,
+   "image_url": "https://m.media-amazon.com/images/I/81-TKMPeddL.jpg",
+   "is_available": true,
+   "category": 7,
+   "category_detail": {
+    "id": 7,
+    "name": "Batteries & Power Accessories",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:40:40.035675Z"
+  },
+  {
+   "id": 66,
+   "name": "Sony NP-Z100 Battery",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://m.media-amazon.com/images/I/41J56bDfUKL.jpg",
+   "is_available": true,
+   "category": 7,
+   "category_detail": {
+    "id": 7,
+    "name": "Batteries & Power Accessories",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T08:40:14.046652Z"
+  },
+  {
+   "id": 65,
+   "name": "Canon LP-E17 Battery",
+   "description": "",
+   "price_per_day": 150,
+   "final_price": 127.5,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/10/Canon-LP-E17-Lithium-Ion-Battery-Pack-485x485.webp",
+   "is_available": true,
+   "category": 7,
+   "category_detail": {
+    "id": 7,
+    "name": "Batteries & Power Accessories",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:39:38.994176Z"
+  },
+  {
+   "id": 64,
+   "name": "Canon LP-E6 Battery",
+   "description": "",
+   "price_per_day": 200,
+   "final_price": 170,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2024/08/Canon-LP-E6NH-Lithium-Ion-Battery-7.2V-2130mAh-2-485x485.webp",
+   "is_available": true,
+   "category": 7,
+   "category_detail": {
+    "id": 7,
+    "name": "Batteries & Power Accessories",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:39:16.997335Z"
+  },
+  {
+   "id": 63,
+   "name": "Canon LP-E8 Battery",
+   "description": "",
+   "price_per_day": 150,
+   "final_price": 127.5,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkLY5gOxe419erOUAY5VcfBY3ihMZ3iV8Hiw&s",
+   "is_available": true,
+   "category": 7,
+   "category_detail": {
+    "id": 7,
+    "name": "Batteries & Power Accessories",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:38:48.178397Z"
+  },
+  {
+   "id": 62,
+   "name": "Canon LP-E10 Battery",
+   "description": "",
+   "price_per_day": 150,
+   "final_price": 127.5,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlKayGyEiZhzQ0oHt2A3qe0SQ2pJ1uAb1ZyQ&s",
+   "is_available": true,
+   "category": 7,
+   "category_detail": {
+    "id": 7,
+    "name": "Batteries & Power Accessories",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T08:38:21.467861Z"
+  },
+  {
+   "id": 61,
+   "name": "Godox MoveLink II M2",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2023/07/godox-movelink-ii-m22-Black-2-485x485.webp",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 12,
+   "brand_detail": {
+    "id": 12,
+    "name": "Godox"
+   },
+   "created_at": "2026-01-26T08:37:29.860899Z"
+  },
+  {
+   "id": 60,
+   "name": "Hollyland Lark M2 Wireless Mic",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2020/12/Hollyland-Lark-M2-Wireless-Lavalier-Microphone-for-Camera-1.webp",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 11,
+   "brand_detail": {
+    "id": 11,
+    "name": "Hollyland"
+   },
+   "created_at": "2026-01-26T08:36:59.585521Z"
+  },
+  {
+   "id": 59,
+   "name": "RodeLink Wireless Filmmaker Kit",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://m.media-amazon.com/images/I/41qwuGAKPgL.jpg",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 7,
+   "brand_detail": {
+    "id": 7,
+    "name": "Rode"
+   },
+   "created_at": "2026-01-26T08:36:30.175185Z"
+  },
+  {
+   "id": 58,
+   "name": "Digitek Wireless Microphone",
+   "description": "",
+   "price_per_day": 350,
+   "final_price": 297.5,
+   "image_url": "https://m.media-amazon.com/images/I/71ymgY4cOJL.jpg",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 10,
+   "brand_detail": {
+    "id": 10,
+    "name": "Digitek"
+   },
+   "created_at": "2026-01-26T08:36:05.150310Z"
+  },
+  {
+   "id": 57,
+   "name": "Zoom H6 6-Track Portable Recorder",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://m.media-amazon.com/images/I/61-uQ3yqyUL._AC_UF350,350_QL80_.jpg",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 9,
+   "brand_detail": {
+    "id": 9,
+    "name": "Zoom"
+   },
+   "created_at": "2026-01-26T08:35:35.397697Z"
+  },
+  {
+   "id": 56,
+   "name": "Rode VideoMic Directional Mic",
+   "description": "",
+   "price_per_day": 400,
+   "final_price": 340,
+   "image_url": "https://m.media-amazon.com/images/I/615yNs0QDXL.jpg",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 7,
+   "brand_detail": {
+    "id": 7,
+    "name": "Rode"
+   },
+   "created_at": "2026-01-26T08:35:09.112400Z"
+  },
+  {
+   "id": 55,
+   "name": "BOYA Wireless Lapel Microphone",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://m.media-amazon.com/images/I/612yGLLLX4L.jpg",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 8,
+   "brand_detail": {
+    "id": 8,
+    "name": "Boya"
+   },
+   "created_at": "2026-01-26T08:34:39.713493Z"
+  },
+  {
+   "id": 54,
+   "name": "Shotgun Microphone (Unidirectional)",
+   "description": "",
+   "price_per_day": 250,
+   "final_price": 212.5,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIHcOcWeMVfvSlxa_8tTIgqIvru723Z_SEjg&s",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 10,
+   "brand_detail": {
+    "id": 10,
+    "name": "Digitek"
+   },
+   "created_at": "2026-01-26T08:34:13.087027Z"
+  },
+  {
+   "id": 53,
+   "name": "Rode Wireless GO II (Dual)",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkrnT6cfdb0VA0iYfkkBmVpDhQywIznd5sfg&s",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 7,
+   "brand_detail": {
+    "id": 7,
+    "name": "Rode"
+   },
+   "created_at": "2026-01-26T08:33:36.685856Z"
+  },
+  {
+   "id": 52,
+   "name": "Wireless Microphone Set",
+   "description": "",
+   "price_per_day": 350,
+   "final_price": 297.5,
+   "image_url": "https://m.media-amazon.com/images/I/71nVlx1PpoL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 10,
+   "brand_detail": {
+    "id": 10,
+    "name": "Digitek"
+   },
+   "created_at": "2026-01-26T08:32:51.539575Z"
+  },
+  {
+   "id": 51,
+   "name": "DSLR Collar Microphone",
+   "description": "",
+   "price_per_day": 150,
+   "final_price": 127.5,
+   "image_url": "https://m.media-amazon.com/images/I/61agk2qHCEL.jpg",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 1,
+   "brand_detail": {
+    "id": 1,
+    "name": "SONY"
+   },
+   "created_at": "2026-01-26T08:32:19.350524Z"
+  },
+  {
+   "id": 50,
+   "name": "Rode Wireless GO",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRECyAjlB9fXgGyC4uQBmukx5z__Smdh6EQfg&s",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 7,
+   "brand_detail": {
+    "id": 7,
+    "name": "Rode"
+   },
+   "created_at": "2026-01-26T08:31:47.459486Z"
+  },
+  {
+   "id": 49,
+   "name": "GoPro Mic Adapter 3.5mm",
+   "description": "",
+   "price_per_day": 150,
+   "final_price": 127.5,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/3/8/4/8/1/38481-485x485.jpg",
+   "is_available": true,
+   "category": 6,
+   "category_detail": {
+    "id": 6,
+    "name": "Microphones & Audio Gear",
+    "description": "",
+    "image": null
+   },
+   "brand": 2,
+   "brand_detail": {
+    "id": 2,
+    "name": "GoPro"
+   },
+   "created_at": "2026-01-26T08:31:18.848411Z"
+  },
+  {
+   "id": 48,
+   "name": "Joby GorillaPod Flexible Tripod",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://m.media-amazon.com/images/I/61vQyw4VFXL.jpg",
+   "is_available": true,
+   "category": 5,
+   "category_detail": {
+    "id": 5,
+    "name": "Tripods, Sliders & Supports",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T08:28:50.863697Z"
+  },
+  {
+   "id": 47,
+   "name": "Slider with Fluid Head (4ft)",
+   "description": "",
+   "price_per_day": 450,
+   "final_price": 382.5,
+   "image_url": "https://m.media-amazon.com/images/I/716XnlikYkL.jpg",
+   "is_available": true,
+   "category": 5,
+   "category_detail": {
+    "id": 5,
+    "name": "Tripods, Sliders & Supports",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T08:09:02.896408Z"
+  },
+  {
+   "id": 46,
+   "name": "Simpex VCT-888RM Tripod",
+   "description": "",
+   "price_per_day": 250,
+   "final_price": 212.5,
+   "image_url": "https://m.media-amazon.com/images/I/31U6qwm+hNL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 5,
+   "category_detail": {
+    "id": 5,
+    "name": "Tripods, Sliders & Supports",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T08:08:11.596460Z"
+  },
+  {
+   "id": 45,
+   "name": "Simpex Monopod",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://m.media-amazon.com/images/I/61IePWnarnL.jpg",
+   "is_available": true,
+   "category": 5,
+   "category_detail": {
+    "id": 5,
+    "name": "Tripods, Sliders & Supports",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T08:07:39.833308Z"
+  },
+  {
+   "id": 44,
+   "name": "4ft Manual Camera Slider",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://m.media-amazon.com/images/I/51S3dbsWWSL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 5,
+   "category_detail": {
+    "id": 5,
+    "name": "Tripods, Sliders & Supports",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T08:06:56.107488Z"
+  },
+  {
+   "id": 43,
+   "name": "impex E-Image Tripod",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/31uCGgpdZyL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 5,
+   "category_detail": {
+    "id": 5,
+    "name": "Tripods, Sliders & Supports",
+    "description": "",
+    "image": null
+   },
+   "brand": 6,
+   "brand_detail": {
+    "id": 6,
+    "name": "Simpex"
+   },
+   "created_at": "2026-01-26T08:06:22.954272Z"
+  },
+  {
+   "id": 42,
+   "name": "DJI Mobile Gimbal 8",
+   "description": "",
+   "price_per_day": 450,
+   "final_price": 382.5,
+   "image_url": "https://m.media-amazon.com/images/I/612zsTP6aOL.jpg",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T08:05:18.860499Z"
+  },
+  {
+   "id": 41,
+   "name": "DJI RS3 Mini",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://m.media-amazon.com/images/I/51JqazFAMlL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T08:04:50.872431Z"
+  },
+  {
+   "id": 40,
+   "name": "DJI RS4 Pro",
+   "description": "",
+   "price_per_day": 2000,
+   "final_price": 1700,
+   "image_url": "https://m.media-amazon.com/images/I/51oPUPALwML.jpg",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T08:03:30.793102Z"
+  },
+  {
+   "id": 39,
+   "name": "DJI Osmo 7P",
+   "description": "",
+   "price_per_day": 450,
+   "final_price": 382.5,
+   "image_url": "https://m.media-amazon.com/images/I/61iywJZXGNL.jpg",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T07:59:56.333996Z"
+  },
+  {
+   "id": 38,
+   "name": "Zhiyun Crane 3S Gimbal",
+   "description": "",
+   "price_per_day": 1500,
+   "final_price": 1275,
+   "image_url": "https://m.media-amazon.com/images/I/61NGuG1ri5L._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T07:59:27.571508Z"
+  },
+  {
+   "id": 37,
+   "name": "DJI RSC 2 Pro Combo",
+   "description": "",
+   "price_per_day": 1500,
+   "final_price": 1275,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCdQOWB9Xv9wYRYLKDYbarGZ93MIgdr4Im2w&s",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T07:58:24.831345Z"
+  },
+  {
+   "id": 36,
+   "name": "Horizontal-to-Vertical Mount",
+   "description": "",
+   "price_per_day": 100,
+   "final_price": 85,
+   "image_url": "https://www.hiffin.in/cdn/shop/files/L_BRACKET_NEW.jpg?v=1761560823&width=990",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T07:57:59.394574Z"
+  },
+  {
+   "id": 35,
+   "name": "DJI RSC (3-Axis Gimbal)",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2-hkQyJ_vxio4CzqWTD9eF1EyFZGfI8lOYw&s",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T07:56:47.424116Z"
+  },
+  {
+   "id": 34,
+   "name": "DJI Osmo Mobile 6",
+   "description": "",
+   "price_per_day": 350,
+   "final_price": 297.5,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDScoIzCTwzqWfatT3VlaLw_mEwxCp050AsA&s",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T07:56:22.019818Z"
+  },
+  {
+   "id": 33,
+   "name": "DJI RS3 Gimbal",
+   "description": "",
+   "price_per_day": 1300,
+   "final_price": 1105,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdJyYR-KvpQeB5RCwxUqDQAUpUK3pxIRvBbg&s",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T07:55:30.160826Z"
+  },
+  {
+   "id": 32,
+   "name": "DJI Mobile Gimbal 2",
+   "description": "",
+   "price_per_day": 250,
+   "final_price": 212.5,
+   "image_url": "https://www.theengineerstore.in/cdn/shop/files/750-grey-osmo-mobile-2-smartphone-action-camera-jsd-pro-dji-original-imafaugjdfa6umcq.webp?v=1724668278&width=150",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T07:54:41.555193Z"
+  },
+  {
+   "id": 31,
+   "name": "Zhiyun Crane 2 Gimbal",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZuU52uaB0-wg5nOGZmcO3wUFmmZ5SNOhtpw&s",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T07:54:03.358691Z"
+  },
+  {
+   "id": 30,
+   "name": "DJI Ronin-S (3-Axis Gimbal)",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://gppro.in/wp-content/uploads/2024/11/DJI-Ronin-S_10-1.jpg",
+   "is_available": true,
+   "category": 4,
+   "category_detail": {
+    "id": 4,
+    "name": "Gimbals & Mobile Gimbals",
+    "description": "",
+    "image": null
+   },
+   "brand": 5,
+   "brand_detail": {
+    "id": 5,
+    "name": "DJI"
+   },
+   "created_at": "2026-01-26T07:53:30.597877Z"
+  },
+  {
+   "id": 29,
+   "name": "Tokina 11–16mm Ultra-Wide Lens",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://m.media-amazon.com/images/I/41jHAj3CXCL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:52:24.056867Z"
+  },
+  {
+   "id": 28,
+   "name": "Canon EF 100–400mm Telephoto Lens",
+   "description": "",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFrrMYiwHsoGJv5yEw47o0QKHSmIy-UKKqXg&s",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:50:57.066262Z"
+  },
+  {
+   "id": 27,
+   "name": "Canon EF 40mm f/2.8 STM",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://m.media-amazon.com/images/I/71rcTKaGeuL.jpg",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:50:18.375064Z"
+  },
+  {
+   "id": 26,
+   "name": "(CANON EF MOUNT) Tamron SP 24–70mm f/2.8",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://tamron.in/v2/product_image/lens/a007/slide_02.jpg",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:49:37.952900Z"
+  },
+  {
+   "id": 25,
+   "name": "Canon EF 85mm f/1.8 USM",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://m.media-amazon.com/images/I/81XPZ7sQqsL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:49:13.488100Z"
+  },
+  {
+   "id": 24,
+   "name": "Canon EF 75–300mm",
+   "description": "",
+   "price_per_day": 350,
+   "final_price": 297.5,
+   "image_url": "https://m.media-amazon.com/images/I/71jaXsf9v0L.jpg",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:48:42.366318Z"
+  },
+  {
+   "id": 23,
+   "name": "Canon EF-S 55–250mm IS",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://m.media-amazon.com/images/I/61A-UCoCQJL.jpg",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:48:13.317404Z"
+  },
+  {
+   "id": 22,
+   "name": "Canon EF 16–35mm f/4L",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://m.media-amazon.com/images/I/71L2Nmv88RL.jpg",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:47:41.339454Z"
+  },
+  {
+   "id": 21,
+   "name": "Canon EF-EOS M Mount Adapter",
+   "description": "",
+   "price_per_day": 200,
+   "final_price": 170,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQrl3FupXn9D11w2KN7_hPP3Ui6v3g7zhigg&s",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:47:12.696229Z"
+  },
+  {
+   "id": 20,
+   "name": "Canon EF 50mm f/1.8 STM",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcxZAM4UoJoU8GKElMunw5YQragaD9qJf7bw&s",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:46:18.626150Z"
+  },
+  {
+   "id": 19,
+   "name": "Canon EF 24–105mm IS USM",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://m.media-amazon.com/images/I/413h8p5HrhL._AC_UF1000,1000_QL80_.jpg",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:45:46.148267Z"
+  },
+  {
+   "id": 18,
+   "name": "Canon EF 24mm f/2.8 STM",
+   "description": "",
+   "price_per_day": 300,
+   "final_price": 255,
+   "image_url": "https://www.dxomark.com/dakdata/measures/Optics/Canon_EF_S_24mm_F28_STM/Marketing_PV/Canon_EF_S_24mm_F28_STM.png",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:45:19.659928Z"
+  },
+  {
+   "id": 17,
+   "name": "Canon EF-S 10–18mm IS STM",
+   "description": "",
+   "price_per_day": 400,
+   "final_price": 340,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR5THv6B7Xv2yqRJ_nJbfpHIRNiIB6UAQ9NQ&s",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:44:23.093530Z"
+  },
+  {
+   "id": 16,
+   "name": "Tamron 70–200mm Telephoto Lens (Canon Mount)",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKQInwrJ4FwqnDlBm1syMqvKs2gRGHlOYoqA&s",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:43:50.308261Z"
+  },
+  {
+   "id": 15,
+   "name": "Canon EF 50mm f/1.4 USM",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_VetbwuSf-fl3US0sgk1BCQzkV92aAj2BDQ&s",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:43:21.873487Z"
+  },
+  {
+   "id": 14,
+   "name": "Canon EF-S 10–22mm f/3.5–4.5 USM",
+   "description": "",
+   "price_per_day": 400,
+   "final_price": 340,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf25po6W9Y1vab0-7raENpiVgnrV1qTZwZow&s",
+   "is_available": true,
+   "category": 3,
+   "category_detail": {
+    "id": 3,
+    "name": "Canon EF & EF-S Lenses",
+    "description": "",
+    "image": null
+   },
+   "brand": 4,
+   "brand_detail": {
+    "id": 4,
+    "name": "Canon"
+   },
+   "created_at": "2026-01-26T07:42:45.378030Z"
+  },
+  {
+   "id": 13,
+   "name": "Insta360 X4",
+   "description": "",
+   "price_per_day": 1000,
+   "final_price": 850,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2024/04/Insta360-X4-360%C2%B0-8K-Camera-1.webp",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 3,
+   "brand_detail": {
+    "id": 3,
+    "name": "Insta360"
+   },
+   "created_at": "2026-01-26T06:20:07.008339Z"
+  },
+  {
+   "id": 12,
+   "name": "Insta360 X5 Essentials Kit",
+   "description": "",
+   "price_per_day": 1500,
+   "final_price": 1275,
+   "image_url": "https://www.insta360india.com/cdn/shop/files/Insta360-X5-360-Action-Camera-Essentials-Bundle-Online-Buy-India_01.webp?v=1752303122",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 3,
+   "brand_detail": {
+    "id": 3,
+    "name": "Insta360"
+   },
+   "created_at": "2026-01-26T06:19:36.582323Z"
+  },
+  {
+   "id": 11,
+   "name": "Insta360 X5",
+   "description": "",
+   "price_per_day": 1200,
+   "final_price": 1020,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/2025/04/insta360-x5-action-camera-4-485x485.jpg",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 3,
+   "brand_detail": {
+    "id": 3,
+    "name": "Insta360"
+   },
+   "created_at": "2026-01-26T06:18:52.034142Z"
+  },
+  {
+   "id": 10,
+   "name": "GoPro HERO11 Black",
+   "description": "",
+   "price_per_day": 700,
+   "final_price": 595,
+   "image_url": "https://m.media-amazon.com/images/I/617sGSjmC1L._AC_UF350,350_QL80_.jpg",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 2,
+   "brand_detail": {
+    "id": 2,
+    "name": "GoPro"
+   },
+   "created_at": "2026-01-26T06:18:04.809102Z"
+  },
+  {
+   "id": 9,
+   "name": "GoPro HERO12 Black",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwqHcridPjoqsQ01arRjsoPT5RZjSm0bhnWg&s",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 2,
+   "brand_detail": {
+    "id": 2,
+    "name": "GoPro"
+   },
+   "created_at": "2026-01-26T06:17:21.630179Z"
+  },
+  {
+   "id": 8,
+   "name": "Insta360 ONE R 4K",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/4/8/0/4/8/48048-485x485.jpg",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 3,
+   "brand_detail": {
+    "id": 3,
+    "name": "Insta360"
+   },
+   "created_at": "2026-01-26T06:16:15.938041Z"
+  },
+  {
+   "id": 7,
+   "name": "GoPro HERO10 Black",
+   "description": "",
+   "price_per_day": 600,
+   "final_price": 510,
+   "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRl-NaVoklJ6nKjgpHLi1wuoDS8EX8vO6Kef5w1mKzBxv01zWcPtFg7xaRs3kpDgFewQsqk-gbUHSrtWoUNM384p1yqVAqSAQ",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 2,
+   "brand_detail": {
+    "id": 2,
+    "name": "GoPro"
+   },
+   "created_at": "2026-01-26T06:15:42.083557Z"
+  },
+  {
+   "id": 6,
+   "name": "Insta360 ONE X3",
+   "description": "",
+   "price_per_day": 800,
+   "final_price": 680,
+   "image_url": "https://www.designinfo.in/wp-content/uploads/nc/p/5/7/4/2/2/57422-485x485.jpg",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 3,
+   "brand_detail": {
+    "id": 3,
+    "name": "Insta360"
+   },
+   "created_at": "2026-01-26T06:15:03.179511Z"
+  },
+  {
+   "id": 5,
+   "name": "GoPro Max Lens Mod",
+   "description": "",
+   "price_per_day": 200,
+   "final_price": 170,
+   "image_url": "https://community.gopro.com/servlet/rtaImage?eid=ka0Uv0000000BYR&feoid=00NUv0000005NNX&refid=0EM3b0000029raW",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 2,
+   "brand_detail": {
+    "id": 2,
+    "name": "GoPro"
+   },
+   "created_at": "2026-01-26T06:12:11.222219Z"
+  },
+  {
+   "id": 4,
+   "name": "GoPro HERO9 Black",
+   "description": "",
+   "price_per_day": 500,
+   "final_price": 425,
+   "image_url": "https://pixelsperfect.in/wp-content/uploads/2023/06/41ZRUg5RQxL._SL1500_.jpg",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 2,
+   "brand_detail": {
+    "id": 2,
+    "name": "GoPro"
+   },
+   "created_at": "2026-01-26T06:10:36.692444Z"
+  },
+  {
+   "id": 3,
+   "name": "GoPro Mic Adapter 3.5mm",
+   "description": "",
+   "price_per_day": 150,
+   "final_price": 127.5,
+   "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR0FX_fW17RiMRBebQausCWT1TEBfejUlBPC4K3y_kctonKhs_z2KoW7FawbO9bpOoR1JQxAzWQBUG5i4kHx1BfqHrwollN4UneilPB5_C8g9P7-1WkeX0rIg",
+   "is_available": true,
+   "category": 2,
+   "category_detail": {
+    "id": 2,
+    "name": "GoPro & Insta360",
+    "description": "",
+    "image": null
+   },
+   "brand": 2,
+   "brand_detail": {
+    "id": 2,
+    "name": "GoPro"
+   },
+   "created_at": "2026-01-26T06:07:31.086004Z"
+  }
+ ],
+ "categories": [
+  {
+   "id": 2,
+   "name": "GoPro & Insta360",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 3,
+   "name": "Canon EF & EF-S Lenses",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 4,
+   "name": "Gimbals & Mobile Gimbals",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 5,
+   "name": "Tripods, Sliders & Supports",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 6,
+   "name": "Microphones & Audio Gear",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 7,
+   "name": "Batteries & Power Accessories",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 8,
+   "name": "Canon Cameras",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 9,
+   "name": "Nikon Cameras & Lenses",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 10,
+   "name": "Lens Adapters (Canon / EF / RF / EOS-M)",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 11,
+   "name": "Canon Mirrorless Cameras",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 12,
+   "name": "Sony Full-Frame & E-Mount (From long Sony list)",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 13,
+   "name": "Reflectors",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 14,
+   "name": "Canon RF Lenses",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 15,
+   "name": "Nikon Mirrorless",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 16,
+   "name": "Sony Crop (APS-C) Mirrorless",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 17,
+   "name": "Video Transmitter",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 18,
+   "name": "Drones",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 19,
+   "name": "Monitor",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 20,
+   "name": "Videography Lights",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 21,
+   "name": "Photography Lights & Flash",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 22,
+   "name": "Vlogging Cameras",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 23,
+   "name": "Canon EF-M Lenses",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 24,
+   "name": "Camcorders",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 25,
+   "name": "Walkie Talkie",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 26,
+   "name": "ND  AND CPL FILTERS",
+   "description": "",
+   "image": null
+  },
+  {
+   "id": 27,
+   "name": "CINEMATIC",
+   "description": "",
+   "image": null
+  }
+ ],
+ "durationDiscounts": [
+  {
+   "id": 5,
+   "min_days": 3,
+   "max_days": 5,
+   "discount_percentage": "10.00",
+   "label": "Jumbo5"
+  },
+  {
+   "id": 6,
+   "min_days": 6,
+   "max_days": 7,
+   "discount_percentage": "20.00",
+   "label": "Jumbo7"
+  },
+  {
+   "id": 8,
+   "min_days": 8,
+   "max_days": 10,
+   "discount_percentage": "25.00",
+   "label": "Jumbo 10"
+  },
+  {
+   "id": 7,
+   "min_days": 11,
+   "max_days": 15,
+   "discount_percentage": "30.00",
+   "label": "Jumbo 15"
+  },
+  {
+   "id": 2,
+   "min_days": 16,
+   "max_days": 20,
+   "discount_percentage": "40.00",
+   "label": "Jumbo 20"
+  },
+  {
+   "id": 10,
+   "min_days": 21,
+   "max_days": 30,
+   "discount_percentage": "50.00",
+   "label": "Jumbo 30"
+  }
+ ]
+}

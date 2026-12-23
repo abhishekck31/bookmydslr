@@ -5,8 +5,25 @@ import { DEFAULT_DURATION_TIERS, type DurationTier } from "@/lib/film";
 
 export { API_BASE_URL };
 
-/** True only in the Cloudflare build, where every page is built ahead of time. */
+/**
+ * True only in the Cloudflare build, where every page is built ahead of time.
+ * That build never calls the API: Cloudflare's build servers can't always reach
+ * it, so pages use the saved copy in data/catalogue.json
+ * (see scripts/update-catalogue.mjs).
+ */
 const STATIC_EXPORT = process.env.STATIC_EXPORT === "1";
+
+async function readCatalogue(endpoint: string): Promise<unknown> {
+    const { default: catalogue } = await import("@/data/catalogue.json");
+    const name = endpoint.replace(/^\//, "").split(/[/?]/)[0];
+    const lists: Record<string, unknown[]> = {
+        products: catalogue.products,
+        categories: catalogue.categories,
+        "duration-discounts": catalogue.durationDiscounts,
+    };
+    if (!lists[name]) throw new ApiUnavailableError(`[API] ${endpoint} is not in data/catalogue.json`);
+    return { count: lists[name].length, next: null, previous: null, results: lists[name] };
+}
 
 // Helper to slugify text
 function slugify(text: string): string {
@@ -66,6 +83,8 @@ function resolveUrl(endpoint: string): string {
 // Generic fetch wrapper with retries and a per-attempt timeout.
 // Returns null only for a genuine 404; other failures throw on the server.
 async function fetchAPI<T>(endpoint: string, options: RequestInit = {}, retries = 3): Promise<T | null> {
+    if (typeof window === "undefined" && STATIC_EXPORT) return (await readCatalogue(endpoint)) as T;
+
     const url = resolveUrl(endpoint);
     let lastError = "";
 
@@ -76,9 +95,7 @@ async function fetchAPI<T>(endpoint: string, options: RequestInit = {}, retries 
                 ...options,
                 signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
                 next: {
-                    // A static build asks the API once and shares the answer
-                    // between all pages (the build script clears this cache first).
-                    revalidate: STATIC_EXPORT ? 3600 : 30,
+                    revalidate: 30,
                     ...("next" in options ? (options as RequestInit & { next?: { revalidate?: number } }).next : {}),
                 },
                 headers: {
@@ -208,7 +225,7 @@ export const fetchCategories = cache(async (): Promise<Category[]> => {
 // revalidate). Without it, every statically generated page — 200+ locality
 // pages at build time — fetches all product pages in parallel and
 // PythonAnywhere throttles the burst. Only a non-empty result is shared.
-const PRODUCTS_TTL_MS = STATIC_EXPORT ? Infinity : 30_000;
+const PRODUCTS_TTL_MS = 30_000;
 let productsMemo: { at: number; promise: Promise<Product[]> } | null = null;
 
 export const fetchProducts = cache(async (): Promise<Product[]> => {
@@ -253,7 +270,6 @@ async function loadAllProducts(): Promise<Product[]> {
 
 
 export const fetchProduct = cache(async (id: string): Promise<Product | null> => {
-    // 200+ single-product calls in one build would get throttled; the list has the same fields.
     if (STATIC_EXPORT) return (await fetchProducts()).find((p) => p.id === id) ?? null;
     const data = await fetchAPI<ApiProduct>(`/products/${id}/`);
     if (!data) return null;
@@ -312,9 +328,6 @@ async function loadDurationTiers(): Promise<DurationTier[]> {
             .filter((t) => t.minDays >= 1 && t.percent > 0 && t.percent <= 100)
             .sort((a, b) => a.minDays - b.minDays);
     } catch (error) {
-        // A static page would keep the wrong discounts until the next build, so
-        // fail the build instead: the site that is already live stays up.
-        if (STATIC_EXPORT) throw error;
         console.warn("[API] Duration discounts unavailable, using defaults", error);
         tiersMemo = null; // retry on the next request instead of pinning the fallback
         return DEFAULT_DURATION_TIERS;
