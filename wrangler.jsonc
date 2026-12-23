@@ -1,0 +1,25 @@
+{
+  // Cloudflare Workers config for the website in frontend/. Vercel ignores it.
+  // `npx wrangler deploy` builds the site and puts it online, from this folder
+  // or from frontend/.
+  "$schema": "https://unpkg.com/wrangler@4/config-schema.json",
+  "name": "bookmydslr",
+  "main": "frontend/cloudflare/worker.js",
+  "compatibility_date": "2026-12-01",
+  "build": {
+    "command": "if [ -d frontend ]; then cd frontend; fi; node scripts/build-static.mjs"
+  },
+  "assets": {
+    "directory": "frontend/out",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page"
+  },
+  // Rebuild every 3 hours (UTC) to pick up product and price changes. Needs the
+  // secret DEPLOY_HOOK_URL on the Worker.
+  "triggers": {
+    "crons": ["0 */3 * * *"]
+  },
+  "observability": {
+    "enabled": true
+  }
+}

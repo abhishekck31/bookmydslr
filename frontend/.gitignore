@@ -41,7 +41,6 @@ next-env.d.ts
 /prisma/*.db-journal
 .vercel
 
-# cloudflare (OpenNext build output, local state)
-/.open-next/
-/.wrangler/
+# cloudflare local state
+.wrangler/
 .dev.vars*

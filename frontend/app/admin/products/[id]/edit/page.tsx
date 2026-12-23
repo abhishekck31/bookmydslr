@@ -1,10 +1,16 @@
-import { fetchProduct, fetchCategories } from "@/lib/api"
+import { fetchProduct, fetchProducts, fetchCategories } from "@/lib/api"
 import { Product, Category } from "@/types"
 import { ProductForm } from '@/components/admin/product-form'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import { ArrowLeft } from 'lucide-react'
+
+// Cloudflare build: one page per product. Elsewhere pages render on request.
+export async function generateStaticParams() {
+    if (process.env.STATIC_EXPORT !== "1") return []
+    return (await fetchProducts()).map((p) => ({ id: p.id }))
+}
 
 export default async function EditProductPage({ params }: { params: Promise<{ id: string }> }) {
     const { id } = await params

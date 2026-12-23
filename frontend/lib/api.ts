@@ -5,6 +5,9 @@ import { DEFAULT_DURATION_TIERS, type DurationTier } from "@/lib/film";
 
 export { API_BASE_URL };
 
+/** True only in the Cloudflare build, where every page is built ahead of time. */
+const STATIC_EXPORT = process.env.STATIC_EXPORT === "1";
+
 // Helper to slugify text
 function slugify(text: string): string {
     return text.toString().toLowerCase()
@@ -73,7 +76,9 @@ async function fetchAPI<T>(endpoint: string, options: RequestInit = {}, retries 
                 ...options,
                 signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
                 next: {
-                    revalidate: 30,
+                    // A static build asks the API once and shares the answer
+                    // between all pages (the build script clears this cache first).
+                    revalidate: STATIC_EXPORT ? 3600 : 30,
                     ...("next" in options ? (options as RequestInit & { next?: { revalidate?: number } }).next : {}),
                 },
                 headers: {
@@ -203,14 +208,7 @@ export const fetchCategories = cache(async (): Promise<Category[]> => {
 // revalidate). Without it, every statically generated page — 200+ locality
 // pages at build time — fetches all product pages in parallel and
 // PythonAnywhere throttles the burst. Only a non-empty result is shared.
-const PRODUCTS_TTL_MS = 30_000;
-
-// On Cloudflare Workers a pending load belongs to the visitor whose request
-// started it and stops if they leave, so other requests must never wait on it.
-// There, only finished results are shared; elsewhere the pending load is too.
-const SHARE_PENDING_LOADS =
-    typeof navigator === "undefined" || navigator.userAgent !== "Cloudflare-Workers";
-
+const PRODUCTS_TTL_MS = STATIC_EXPORT ? Infinity : 30_000;
 let productsMemo: { at: number; promise: Promise<Product[]> } | null = null;
 
 export const fetchProducts = cache(async (): Promise<Product[]> => {
@@ -218,10 +216,9 @@ export const fetchProducts = cache(async (): Promise<Product[]> => {
         return productsMemo.promise;
     }
     const memo = { at: Date.now(), promise: loadAllProducts() };
-    if (SHARE_PENDING_LOADS) productsMemo = memo;
+    productsMemo = memo;
     try {
         const products = await memo.promise;
-        if (!SHARE_PENDING_LOADS) productsMemo = memo;
         if (products.length === 0 && productsMemo === memo) productsMemo = null;
         return products;
     } catch (error) {
@@ -256,6 +253,8 @@ async function loadAllProducts(): Promise<Product[]> {
 
 
 export const fetchProduct = cache(async (id: string): Promise<Product | null> => {
+    // 200+ single-product calls in one build would get throttled; the list has the same fields.
+    if (STATIC_EXPORT) return (await fetchProducts()).find((p) => p.id === id) ?? null;
     const data = await fetchAPI<ApiProduct>(`/products/${id}/`);
     if (!data) return null;
     return mapProduct(data);
@@ -291,16 +290,10 @@ const TIERS_TTL_MS = 60_000;
 let tiersMemo: { at: number; promise: Promise<DurationTier[]> } | null = null;
 
 export const fetchDurationTiers = cache(async (): Promise<DurationTier[]> => {
-    if (tiersMemo && Date.now() - tiersMemo.at <= TIERS_TTL_MS) return tiersMemo.promise;
-    const memo = { at: Date.now(), promise: loadDurationTiers() };
-    if (SHARE_PENDING_LOADS) {
-        tiersMemo = memo;
-        return memo.promise;
+    if (!tiersMemo || Date.now() - tiersMemo.at > TIERS_TTL_MS) {
+        tiersMemo = { at: Date.now(), promise: loadDurationTiers() };
     }
-    const tiers = await memo.promise;
-    // The fallback is not kept, so the next request tries the API again.
-    if (tiers !== DEFAULT_DURATION_TIERS) tiersMemo = memo;
-    return tiers;
+    return tiersMemo.promise;
 });
 
 async function loadDurationTiers(): Promise<DurationTier[]> {
@@ -319,6 +312,9 @@ async function loadDurationTiers(): Promise<DurationTier[]> {
             .filter((t) => t.minDays >= 1 && t.percent > 0 && t.percent <= 100)
             .sort((a, b) => a.minDays - b.minDays);
     } catch (error) {
+        // A static page would keep the wrong discounts until the next build, so
+        // fail the build instead: the site that is already live stays up.
+        if (STATIC_EXPORT) throw error;
         console.warn("[API] Duration discounts unavailable, using defaults", error);
         tiersMemo = null; // retry on the next request instead of pinning the fallback
         return DEFAULT_DURATION_TIERS;

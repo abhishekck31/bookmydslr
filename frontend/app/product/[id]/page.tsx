@@ -14,6 +14,12 @@ import { buildCategoryLinks, buildProductFaqs, buildProductSections } from "@/li
 
 export const revalidate = 300
 
+// Cloudflare build: one page per product. Elsewhere pages render on request.
+export async function generateStaticParams() {
+  if (process.env.STATIC_EXPORT !== "1") return []
+  return (await fetchProducts()).map((p) => ({ id: p.id }))
+}
+
 export async function generateMetadata({
   params,
 }: {

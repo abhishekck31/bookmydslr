@@ -19,7 +19,12 @@ const LEGACY_SHOP_PRODUCTS = {
   "zoom-h6-6-track-portable-recorder-stereo-microphones-4-xlr-trs-87": 57,
 }
 
+// Set by scripts/build-static.mjs (the Cloudflare build): every page is written
+// to out/ as a plain file, so no server runs. Vercel builds don't set it.
+const staticExport = process.env.STATIC_EXPORT === "1"
+
 const nextConfig = {
+  ...(staticExport ? { output: "export" } : {}),
   compress: true,
   poweredByHeader: false,
   // Render <title>, description and canonical into <head> for every client.

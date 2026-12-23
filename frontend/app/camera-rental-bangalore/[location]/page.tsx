@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/seo/json-ld"
 import { LocalityPage } from "@/components/seo/locality-page"
 import {
   PRERENDERED_LOCALITIES,
+  PUBLISHED_LOCALITIES,
   findPublishedLocality,
   localityPath,
   validateLocalities,
@@ -25,18 +26,19 @@ import {
 } from "@/lib/seo/locality-content"
 
 export const revalidate = 300
-/**
- * Published pages beyond PRERENDERED_LOCALITIES render on first request.
- * Drafts and unknown slugs still 404 (findPublishedLocality → notFound).
- */
-export const dynamicParams = true
 
+/**
+ * The Cloudflare build writes every published page ahead of time. Elsewhere,
+ * pages beyond PRERENDERED_LOCALITIES render on first request (Next's default).
+ * Drafts and unknown slugs 404 either way.
+ */
 export async function generateStaticParams() {
   const problems = validateLocalities()
   if (problems.length) {
     throw new Error(`Locality dataset is invalid:\n- ${problems.join("\n- ")}`)
   }
-  return PRERENDERED_LOCALITIES.map((l) => ({ location: l.slug }))
+  const localities = process.env.STATIC_EXPORT === "1" ? PUBLISHED_LOCALITIES : PRERENDERED_LOCALITIES
+  return localities.map((l) => ({ location: l.slug }))
 }
 
 type Params = { params: Promise<{ location: string }> }

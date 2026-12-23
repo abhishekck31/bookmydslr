@@ -1,3 +1,6 @@
 
 # Django API response cache
 backend/bookmydslradmin/.api_cache/
+
+# Cloudflare local state
+.wrangler/
