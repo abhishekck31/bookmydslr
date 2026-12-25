@@ -108,6 +108,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/sony-fx30-rental-bangalore", label: "Sony FX30 Rental", description: "The Super 35 sibling of the FX3, often at a lower day rate." },
       { href: "/rentals/sony-g-master-lens-rental-bangalore", label: "Sony G Master Lenses", description: "Fast zooms and primes that suit the FX3." },
       { href: "/rentals/short-film-equipment-rental-bangalore", label: "Short Film Kit", description: "Camera, audio, light and support for a small crew." },
+      { href: "/guides/sony-fx3-vs-fx30", label: "FX3 vs FX30", description: "Which of the two to rent." },
     ],
   },
   {
@@ -227,6 +228,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/sony-a7-iv-rental-bangalore", label: "Sony A7 IV Rental", description: "Newer hybrid body with more resolution and better video." },
       { href: "/rentals/wedding-camera-rental-bangalore", label: "Wedding Camera Kits", description: "Bodies, lenses and flashes for a full wedding day." },
       { href: "/rentals/sony-g-master-lens-rental-bangalore", label: "Sony G Master Lenses", description: "Premium Sony zooms and primes." },
+      { href: "/guides/sony-a7-iii-vs-a7-iv", label: "A7 III vs A7 IV", description: "Which Sony to rent for your shoot." },
     ],
   },
   {
@@ -733,6 +735,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/youtube-vlogging-camera-rental-bangalore", label: "YouTube and Vlog Cameras", description: "More compact cameras for creators." },
       { href: "/rentals/wireless-mic-rental-bangalore", label: "Wireless Mics", description: "Clip-on mics that pair with the Pocket." },
       { href: "/rental-equipment/vlogging-cameras", label: "Vlogging Cameras", description: "The full vlogging camera category." },
+      { href: "/guides/osmo-pocket-3-vs-gopro", label: "Osmo Pocket vs GoPro", description: "Which to take on a trip." },
     ],
   },
   {
@@ -911,6 +914,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/mobile-gimbal-rental-bangalore", label: "Mobile Gimbal Rental", description: "Phone gimbals for reels and travel." },
       { href: "/rental-equipment/gimbals-mobile-gimbals", label: "All Gimbals", description: "Camera and phone gimbals in one list." },
       { href: "/rentals/sony-fx3-rental-bangalore", label: "Sony FX3 Rental", description: "A compact cinema body that suits the RS 4." },
+      { href: "/guides/choosing-a-gimbal-for-your-camera", label: "Choosing a Gimbal", description: "Match the gimbal to your setup." },
     ],
   },
   {
@@ -1485,6 +1489,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/cheap-dslr-rental-bangalore", label: "Budget DSLR Rental", description: "The lowest-cost cameras to rent." },
       { href: "/rental-equipment", label: "All Rental Equipment", description: "Every item with its live day rate." },
       { href: "/how-it-works", label: "How Renting Works", description: "Booking, pickup, return and deposit." },
+      { href: "/guides/camera-rental-vs-buying", label: "Rent or Buy?", description: "When renting makes more sense." },
     ],
   },
   /* ------------------------------------------------------------ */
@@ -2709,6 +2714,460 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/rgb-video-light-rental-bangalore", label: "RGB Video Lights", description: "Colour lights for the set." },
       { href: "/rentals/sony-fx3-rental-bangalore", label: "Sony FX3 Rental", description: "The full-frame cinema camera." },
       { href: "/rentals/short-film-equipment-rental-bangalore", label: "Short Film Equipment", description: "A complete small-crew package." },
+    ],
+  },
+  /* ------------------------------------------------------------ */
+  /* Batch added 2026-12-25                                        */
+  /* ------------------------------------------------------------ */
+  {
+    slug: "camera-slider-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-25",
+    title: "Camera Slider Rental Bangalore | Book My DSLR",
+    description:
+      "Rent a 4 ft camera slider in Bangalore, with or without a fluid head, for product videos, interviews, food reels and cinematic reveals.",
+    h1: "Camera Slider Rental in Bangalore",
+    intro:
+      "A slider moves the camera smoothly along a short rail, which adds slow, cinematic motion to product videos, interviews, food reels and establishing shots. We rent 4 ft sliders, one with a fluid head.",
+    primaryKeyword: "camera slider rental Bangalore",
+    keywordVariants: ["slider on rent", "camera slider rent", "video slider rental"],
+    heroBullets: [
+      "4 ft slider with fluid head",
+      "4 ft manual camera slider",
+      "Pairs with tripods for a stable base",
+    ],
+    filter: { nameIncludes: ["slider"] },
+    alsoShow: { nameIncludes: ["vct-888rm", "e-image tripod", "sony fx30", "zv-e10 mark ii", "godox ml100bi"] },
+    sections: [
+      {
+        title: "Shots a slider is good for",
+        bullets: [
+          "Slow push-in on a product or a plate of food",
+          "Sideways move past a foreground object to reveal the subject",
+          "Gentle movement during an interview so the frame feels alive",
+          "Timelapse with a slow move, for sunsets and city traffic",
+        ],
+        paragraphs: [],
+      },
+      {
+        title: "Setting up for smooth moves",
+        paragraphs: [
+          "Support both ends of the slider on tripods or a level surface so it doesn't sag in the middle. The fluid-head version lets you pan while you slide, which helps keep the subject centred. Move slowly and at a steady speed; a wide lens hides small bumps better than a telephoto. Check that your camera and lens are within what the slider can carry comfortably.",
+        ],
+      },
+      bookingSection("slider"),
+    ],
+    faqs: [
+      priceFaq("camera slider"),
+      {
+        question: "Do I need a tripod with the slider?",
+        answer: "For most shots, yes. One or two tripods hold the slider level off the ground. Short moves can also be done on a sturdy table.",
+      },
+      {
+        question: "Is it motorised?",
+        answer: "Our sliders are moved by hand. Ask us when you book if you need something different.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rental-equipment/tripods-sliders-supports", label: "Tripods and Supports", description: "Tripods, monopods and sliders." },
+      { href: "/rentals/product-photography-equipment-rental-bangalore", label: "Product Photography Kit", description: "Lights and lenses for products." },
+      { href: "/rentals/short-film-equipment-rental-bangalore", label: "Short Film Equipment", description: "A full small-crew package." },
+    ],
+  },
+  {
+    slug: "zoom-h6-recorder-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-25",
+    title: "Zoom H6 Recorder Rental Bangalore | Book My DSLR",
+    description:
+      "Rent the Zoom H6 six-track portable audio recorder in Bangalore for films, interviews, podcasts and events. Add shotgun and wireless mics.",
+    h1: "Zoom H6 Recorder Rental in Bangalore",
+    intro:
+      "The Zoom H6 is a portable recorder that captures clean sound separately from the camera. Plug in up to four XLR or jack inputs plus its built-in stereo mic, and record each on its own track for films, interviews, podcasts and events.",
+    primaryKeyword: "audio recorder rental Bangalore",
+    keywordVariants: ["zoom h6 rent", "sound recorder on rent", "field recorder rental"],
+    heroBullets: [
+      "Six-track portable recorder",
+      "Four XLR or jack inputs plus a stereo mic capsule",
+      "Records separately from the camera for cleaner sound",
+    ],
+    filter: { nameIncludes: ["zoom h6"] },
+    alsoShow: { nameIncludes: ["rode videomic", "shotgun microphone", "rodelink", "rode wireless go ii", "podcasting"] },
+    sections: [
+      {
+        title: "Why record audio separately",
+        paragraphs: [
+          "Camera mic inputs are fine for vlogs, but a dedicated recorder has better preamps and lets you set each mic's level on its own track. If one speaker is too loud or a mic is bumped, you fix it in the edit instead of losing the take.",
+          "Common setups: a shotgun mic on a boom plus a lapel mic for a film scene, two interview mics, or a feed from a venue's sound desk at an event.",
+        ],
+      },
+      {
+        title: "Working with it on a shoot",
+        bullets: [
+          "Clap once on camera at the start of every take to sync sound and picture in the edit",
+          "Set levels so loud moments stay below the top of the meter",
+          "Wear headphones the whole time to catch noise and cable rattle",
+          "Carry spare AA batteries and a fast SD card",
+        ],
+        paragraphs: [],
+      },
+      bookingSection("Zoom H6"),
+    ],
+    faqs: [
+      priceFaq("Zoom H6"),
+      {
+        question: "Which mics can I connect?",
+        answer: "XLR or jack mics such as a shotgun mic, the RodeLink receiver or podcast mics. Tell us what you'll plug in and we'll check the cables.",
+      },
+      {
+        question: "Can I use it as a USB audio interface?",
+        answer: "The H6 can work as a USB interface for a computer. Tell us your setup when you book and we'll confirm what you need.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/wireless-mic-rental-bangalore", label: "Wireless Mics", description: "Lapel mics to feed the recorder." },
+      { href: "/rentals/podcast-equipment-rental-bangalore", label: "Podcast Equipment", description: "Mics, mixer and lights." },
+      { href: "/rentals/documentary-equipment-rental-bangalore", label: "Documentary Kit", description: "Gear for long run-and-gun days." },
+    ],
+  },
+  {
+    slug: "macro-lens-rental-bangalore",
+    kind: "gear",
+    addedOn: "2026-12-25",
+    title: "Macro Lens Rental Bangalore | Sony FE 90mm | Book My DSLR",
+    description:
+      "Rent the Sony FE 90mm Macro lens in Bangalore for jewellery, cosmetics, food, insects and product close-ups. Fits Sony E-mount cameras.",
+    h1: "Macro Lens Rental in Bangalore",
+    intro:
+      "A macro lens focuses close enough to fill the frame with a ring, a watch dial, a drop of water or an insect. Rent the Sony FE 90mm Macro for product, jewellery, food and nature close-ups.",
+    primaryKeyword: "macro lens rental Bangalore",
+    keywordVariants: ["macro lens on rent", "sony 90mm macro rent", "jewellery photography lens rent"],
+    heroBullets: [
+      "Sony FE 90mm Macro for Sony E mount",
+      "Life-size close-ups of small products",
+      "Also a sharp lens for portraits",
+    ],
+    filter: { nameIncludes: ["90mm macro"] },
+    alsoShow: { nameIncludes: ["a7r iii", "a7rv", "a7 iii (full", "vct-888rm", "godox ml100bi", "octa softbox"] },
+    sections: [
+      {
+        title: "What to shoot with it",
+        paragraphs: [
+          "At its closest it shows small objects at life size on the sensor, so a ring or an earring can fill the frame. That's why jewellers, cosmetics brands and e-commerce sellers rent it. It also works as a sharp short-telephoto portrait lens.",
+        ],
+      },
+      {
+        title: "Close-up tips",
+        bullets: [
+          "Use a tripod; at this distance every small shake shows",
+          "Stop down to f/8 to f/16 for more of the item in focus",
+          "Use soft, even light, such as an LED panel through a softbox",
+          "For jewellery, place a white card near the item to control reflections",
+        ],
+        paragraphs: [],
+      },
+      bookingSection("macro lens"),
+    ],
+    faqs: [
+      priceFaq("Sony 90mm Macro"),
+      {
+        question: "Will it fit my camera?",
+        answer: "It fits Sony E-mount cameras, both full frame and APS-C. On APS-C it gives a narrower view, which suits small products.",
+      },
+      {
+        question: "Do you have macro lenses for Canon or Nikon?",
+        answer: "Not at the moment. Message us; we'll suggest the closest-focusing lens we have for your mount.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/product-photography-equipment-rental-bangalore", label: "Product Photography Kit", description: "Camera, lights and support for products." },
+      { href: "/rentals/food-photography-equipment-rental-bangalore", label: "Food Photography Kit", description: "Lights and lenses for food." },
+      { href: "/rentals/sony-a7r-v-rental-bangalore", label: "Sony A7R V Rental", description: "A high-resolution Sony body." },
+    ],
+  },
+  {
+    slug: "corporate-video-equipment-rental-bangalore",
+    kind: "use-case",
+    addedOn: "2026-12-25",
+    title: "Corporate Video Equipment Rental Bangalore",
+    description:
+      "Rent gear for corporate videos in Bangalore: two interview cameras, wireless lapel mics, soft LED lights and tripods for testimonials and talks.",
+    h1: "Corporate Video Equipment Rental in Bangalore",
+    intro:
+      "Leadership messages, customer testimonials, hiring videos and training modules all need the same thing: a clean, well-lit interview with clear sound. Rent a two-camera interview kit for a day at your office.",
+    primaryKeyword: "corporate video equipment rental Bangalore",
+    keywordVariants: ["best camera for corporate video shoot", "office video shoot equipment rent", "interview setup rental"],
+    heroBullets: [
+      "Two cameras: a wide and a close-up angle",
+      "Wireless lapel mics and a recorder",
+      "Soft LED lights and tripods",
+    ],
+    filter: { nameIncludes: ["a7m4", "a7 iii (full", "sony fx30", "rode wireless go ii", "lark m2", "godox ml100bi", "lp600r"] },
+    alsoShow: { nameIncludes: ["vct-888rm", "e-image tripod", "zoom h6", "octa softbox with stand"] },
+    sections: [
+      {
+        title: "A two-camera interview setup",
+        bullets: [
+          "Camera A: medium shot from the front, slightly off to one side",
+          "Camera B: a close-up from the other side, to cut between in the edit",
+          "Audio: a lapel mic on each speaker, recorded to camera and a backup recorder",
+          "Light: one soft key light at 45 degrees, a weaker fill on the other side, and a light behind for separation",
+        ],
+        paragraphs: [],
+      },
+      {
+        title: "Office shoots that look professional",
+        paragraphs: [
+          "Pick a quiet room, switch off the AC and fans while recording, and turn the speaker slightly away from windows to avoid mixed light. Leave space between the person and the wall so the background falls out of focus. For an important shoot, collect the gear the evening before and do a short test. Billing runs in 24-hour blocks from pickup, so an evening pickup still covers a daytime shoot the next day.",
+        ],
+      },
+      bookingSection("corporate video kit"),
+    ],
+    faqs: [
+      priceFaq("corporate video kit"),
+      {
+        question: "Can you deliver to our office?",
+        answer: `Yes. Delivery across Bangalore starts at ${formatINR(DELIVERY_FROM)} and depends on distance; we confirm the charge when you book.`,
+      },
+      {
+        question: "Do you provide a crew?",
+        answer: "Our photographers and cinematographers take on shoots too. See the services page or message us with your date.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/event-videography-equipment-rental-bangalore", label: "Event Video Kit", description: "For conferences and live events." },
+      { href: "/rentals/wireless-mic-rental-bangalore", label: "Wireless Mics", description: "Lapel mics for interviews." },
+      { href: "/services", label: "Shoot Services", description: "Our crew for corporate shoots." },
+    ],
+  },
+  {
+    slug: "documentary-equipment-rental-bangalore",
+    kind: "use-case",
+    addedOn: "2026-12-25",
+    title: "Documentary Equipment Rental Bangalore | Book My DSLR",
+    description:
+      "Rent documentary filmmaking gear in Bangalore: reliable cameras for long days, zoom lenses, wireless audio, a Zoom H6 and spare power.",
+    h1: "Documentary Equipment Rental in Bangalore",
+    intro:
+      "Documentary shoots run long, move fast and rarely give a second take. Rent a dependable camera, a versatile zoom, good audio and plenty of power for multi-day filming in the city or on the road.",
+    primaryKeyword: "documentary camera rental",
+    keywordVariants: ["camera rental for documentary", "best camera for documentary filmmaking rent", "documentary shoot equipment rental"],
+    heroBullets: [
+      "Sony FX30, FX3 and A7S III, or Canon XA40 camcorder",
+      "Zooms, wireless lapel mics and a shotgun mic",
+      "Zoom H6 recorder and spare batteries",
+    ],
+    filter: { nameIncludes: ["sony fx30", "alpha fx3", "a7s iii", "xa40"] },
+    alsoShow: { nameIncludes: ["tamron 17-70mm", "fe 24–105mm", "rode wireless go ii", "rode videomic", "zoom h6", "np-z100"] },
+    sections: [
+      {
+        title: "Choosing a camera for documentary",
+        bullets: [
+          "Sony FX30 with its power zoom: one lens for interviews and observational shots",
+          "Sony FX3 or A7S III: for low light, night scenes and indoor locations",
+          "Canon XA40 camcorder: long zoom and simple handling for event-style coverage",
+        ],
+        paragraphs: [
+          "Pick a zoom you can leave on the camera all day, such as the Tamron 17-70mm f/2.8 or Sony 24-105mm, so you never miss a moment changing lenses.",
+        ],
+      },
+      {
+        title: "Sound and power",
+        paragraphs: [
+          "Put a lapel mic on your main subject and a shotgun mic on the camera for everything else; record a backup on the Zoom H6 for important interviews. Pack enough batteries for a full day plus one, and offload cards every evening to two separate drives. For multi-day shoots, book the whole stretch; longer rentals can qualify for a duration discount.",
+        ],
+      },
+      bookingSection("documentary kit"),
+    ],
+    faqs: [
+      priceFaq("documentary kit"),
+      {
+        question: "Can I take the gear outside Bangalore for a shoot?",
+        answer: "Tell us where and for how long when you book and we'll confirm. Billing runs in 24-hour blocks from pickup.",
+      },
+      {
+        question: "Can you suggest a kit for our budget?",
+        answer: `Yes. Send the shoot days, locations and budget on WhatsApp or call ${PHONE}, and we'll suggest options free on your dates.`,
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/zoom-h6-recorder-rental-bangalore", label: "Zoom H6 Recorder", description: "Separate, cleaner sound." },
+      { href: "/rentals/sony-fx30-rental-bangalore", label: "Sony FX30 Rental", description: "A cinema camera with a power zoom." },
+      { href: "/rentals/short-film-equipment-rental-bangalore", label: "Short Film Equipment", description: "A scripted small-crew package." },
+    ],
+  },
+  {
+    slug: "food-photography-equipment-rental-bangalore",
+    kind: "use-case",
+    addedOn: "2026-12-25",
+    title: "Food Photography Equipment Rental Bangalore",
+    description:
+      "Rent food photography gear in Bangalore: cameras, the Sony 90mm macro and 50mm lenses, soft LED lights, softboxes, reflectors and tripods.",
+    h1: "Food Photography Equipment Rental in Bangalore",
+    intro:
+      "Restaurant menus, cloud-kitchen listings, food blogs and reels all look better with soft light and the right lens. Rent a compact food photography kit for a shoot at your kitchen or restaurant.",
+    primaryKeyword: "best camera for food photography rent",
+    keywordVariants: ["food photography equipment rental", "food shoot camera rent bangalore", "restaurant photography equipment rental"],
+    heroBullets: [
+      "Sony full-frame bodies with macro and 50mm lenses",
+      "Soft LED lights, softboxes and reflectors",
+      "Tripods for overhead and 45-degree shots",
+    ],
+    filter: { nameIncludes: ["fe 90mm macro", "fe 50mm f/1.8", "a7 iii (full", "a7m4 full"] },
+    alsoShow: { nameIncludes: ["godox ml100bi", "octa softbox with stand", "42-inch", "vct-888rm", "slider with fluid head"] },
+    sections: [
+      {
+        title: "The three classic food angles",
+        bullets: [
+          "Overhead (flat lay): for pizzas, thalis and table spreads",
+          "45 degrees: how a diner sees the plate, good for most dishes",
+          "Straight on: for burgers, cakes and drinks with height",
+        ],
+        paragraphs: [
+          "A 50mm lens suits most angles; the 90mm macro gets close for textures like a crisp dosa edge or a drizzle of syrup.",
+        ],
+      },
+      {
+        title: "Light it like a window",
+        paragraphs: [
+          "Food looks best lit from the side or slightly behind, like soft window light. Put an LED light through a softbox on one side and a white reflector on the other to lift shadows. Switch off the room's overhead lights so colours stay true. Shoot quickly once the dish is plated: steam, melt and gloss fade within minutes.",
+        ],
+      },
+      bookingSection("food photography kit"),
+    ],
+    faqs: [
+      priceFaq("food photography kit"),
+      {
+        question: "Can I shoot food reels with this kit?",
+        answer: "Yes. The LED lights work for video, and a slider adds smooth motion over the plate.",
+      },
+      {
+        question: "Can you deliver to our restaurant?",
+        answer: `Yes. Delivery across Bangalore starts at ${formatINR(DELIVERY_FROM)} and depends on distance; we confirm the charge when you book.`,
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/macro-lens-rental-bangalore", label: "Macro Lens Rental", description: "For textures and details." },
+      { href: "/rentals/product-photography-equipment-rental-bangalore", label: "Product Photography Kit", description: "Studio light and support." },
+      { href: "/rentals/camera-slider-rental-bangalore", label: "Camera Slider", description: "Smooth motion for food reels." },
+    ],
+  },
+  {
+    slug: "sports-photography-equipment-rental-bangalore",
+    kind: "use-case",
+    addedOn: "2026-12-25",
+    title: "Sports Photography Equipment Rental Bangalore",
+    description:
+      "Rent sports photography gear in Bangalore: fast cameras like the Canon EOS R7 and 7D Mark II, Sony A6700, and 70-200mm and longer lenses.",
+    h1: "Sports Photography Equipment Rental in Bangalore",
+    intro:
+      "School sports days, cricket and football matches, marathons and college fests all need a fast camera and a long lens. Rent a sports kit for the day and freeze the action from the sidelines.",
+    primaryKeyword: "sports photography equipment rental Bangalore",
+    keywordVariants: ["camera for sports day rent", "sports camera lens rent", "70-200mm lens rent bangalore"],
+    heroBullets: [
+      "Fast bodies: Canon EOS R7, 7D Mark II, Sony A6700",
+      "70-200mm f/2.8 lenses for Sony, Canon and Nikon",
+      "Longer zooms for big grounds",
+    ],
+    filter: { nameIncludes: ["eos r7", "7d mark ii", "a6700", "70-200mm", "70–200mm"] },
+    alsoShow: { nameIncludes: ["sigma 150-500mm f/5-6.3 dg", "ef 100–400mm", "200-600mm", "monopod"] },
+    sections: [
+      {
+        title: "Camera and lens choices",
+        paragraphs: [
+          "A crop-sensor body like the Canon EOS R7, Canon 7D Mark II or Sony A6700 adds reach to every lens and shoots fast bursts. Pair it with a 70-200mm f/2.8 for indoor courts and close-range field sports, or a 100-400mm, 150-500mm or 200-600mm for cricket and football from the boundary.",
+        ],
+      },
+      {
+        title: "Settings that freeze action",
+        bullets: [
+          "Shutter speed 1/1000 s or faster",
+          "Continuous autofocus with subject tracking turned on",
+          "Burst mode, and shoot a little before the peak moment",
+          "Use a monopod to carry long lenses through a full match",
+        ],
+        paragraphs: [],
+      },
+      bookingSection("sports kit"),
+    ],
+    faqs: [
+      priceFaq("sports photography kit"),
+      {
+        question: "Which lens is best for a school sports day?",
+        answer: "A 70-200mm f/2.8 covers most tracks and courts. For a large ground, a 100-400mm or 150-500mm gets closer.",
+      },
+      {
+        question: "Will the lens fit my camera?",
+        answer: "Check the mount in the product name, or tell us your camera and we'll match it. Canon EF lenses fit R-series bodies with the RF-to-EF adapter.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/telephoto-lens-rental-bangalore", label: "Telephoto Lenses", description: "Long lenses by mount." },
+      { href: "/rentals/canon-eos-r7-r10-rental-bangalore", label: "Canon EOS R7 and R10", description: "Fast crop-sensor bodies." },
+      { href: "/rentals/sony-a6700-rental-bangalore", label: "Sony A6700 Rental", description: "Compact with strong tracking." },
+    ],
+  },
+  {
+    slug: "family-function-camera-rental-bangalore",
+    kind: "use-case",
+    addedOn: "2026-12-25",
+    title: "Camera Rental for Family Functions in Bangalore",
+    description:
+      "Rent an easy camera for a birthday, naming ceremony, housewarming or anniversary in Bangalore: beginner DSLRs, mirrorless kits and flashes.",
+    h1: "Camera Rental for Family Functions in Bangalore",
+    intro:
+      "Birthdays, naming ceremonies, housewarmings and anniversaries deserve better photos than a phone in a dim hall. Rent an easy camera with a lens and a flash for the day, and hand it to whoever in the family loves taking pictures.",
+    primaryKeyword: "camera on rent for function",
+    keywordVariants: ["camera rent for birthday party", "dslr on rent for function", "one day camera rent"],
+    heroBullets: [
+      "Easy Canon and Nikon DSLR kits with lenses",
+      "Sony and Canon mirrorless kits",
+      "On-camera flash for indoor halls",
+    ],
+    filter: { nameIncludes: ["d5600 (dual", "d5300 (with", "1500d", "200d mark ii", "eos r50", "ilce-6100"] },
+    alsoShow: { nameIncludes: ["v1 flash for canon", "ef 50mm f/1.8", "nikon 50mm f/1.8", "dji osmo pocket 3"] },
+    sections: [
+      {
+        title: "An easy kit for the day",
+        bullets: [
+          "A camera that comes with a lens, like the Nikon D5600 dual-lens kit or Canon EOS R50",
+          "An on-camera flash for indoor halls and evening functions",
+          "A 50mm lens for portraits of the guest of honour",
+          "Optional: a DJI Osmo Pocket for smooth video clips",
+        ],
+        paragraphs: [],
+      },
+      {
+        title: "Tips for better function photos",
+        paragraphs: [
+          "Use auto or portrait mode, and switch the flash on indoors. Bounce the flash off a white ceiling for softer light. Take group photos early, before guests leave, with the light behind you. Capture the small moments too: the cake cutting, the elders' blessings, the kids playing. Collect the camera the evening before so you can charge the battery and try it out.",
+        ],
+      },
+      bookingSection("camera"),
+    ],
+    faqs: [
+      priceFaq("camera"),
+      {
+        question: "Can I rent a camera for just one day?",
+        answer: "Yes. The minimum rental is one day, 24 hours from pickup.",
+      },
+      {
+        question: "I've never used a DSLR. Will I manage?",
+        answer: "Yes. In auto mode these cameras are almost as simple as a phone. When you collect from Kalyan Nagar, ask us any quick questions.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/canon-1500d-rental-bangalore", label: "Canon 1500D Rental", description: "Low-cost beginner Canon DSLRs." },
+      { href: "/rentals/nikon-d5600-rental-bangalore", label: "Nikon D5600 Rental", description: "An easy dual-lens kit." },
+      { href: "/rentals/portable-flash-rental-bangalore", label: "Camera Flash Rental", description: "Speedlights for indoor halls." },
     ],
   },
 ]

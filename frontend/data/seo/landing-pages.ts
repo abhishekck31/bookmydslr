@@ -106,6 +106,7 @@ const coreLandingPages: MarketingLandingPageConfig[] = [
       { href: "/cameras", label: "All Cameras", description: "Browse the broader camera rental inventory." },
       { href: "/rentals/cheap-dslr-rental-bangalore", label: "Budget DSLR Rentals", description: "Lower-cost DSLR options for one-day shoots and students." },
       { href: "/rentals/lens-rental-bangalore", label: "Lens Rental Bangalore", description: "Pair DSLR bodies with the right portrait, telephoto, or wide lens." },
+      { href: "/guides/dslr-vs-mirrorless-for-renters", label: "DSLR vs Mirrorless", description: "Which type of camera to rent." },
     ],
   },
   {

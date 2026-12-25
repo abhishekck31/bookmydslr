@@ -3,6 +3,7 @@ import { fetchCategories, fetchProducts } from "@/lib/api"
 import { marketingLandingPages } from "@/data/seo/landing-pages"
 import { PUBLISHED_LOCALITIES, localityPath } from "@/data/seo/localities"
 import { siteConfig } from "@/lib/seo/site"
+import { guides } from "@/data/seo/guides"
 
 // Written at build time on Cloudflare, refreshed hourly elsewhere.
 export const dynamic = "force-static"
@@ -22,6 +23,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/how-it-works",
     "/terms",
     "/rentals",
+    "/guides",
   ].map((route) => ({
     url: `${siteConfig.url}${route}`,
     lastModified: new Date(),
@@ -60,11 +62,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.78,
   }))
 
+  const guidePages = guides.map((guide) => ({
+    url: `${siteConfig.url}/guides/${guide.slug}`,
+    lastModified: new Date(`${guide.addedOn}T00:00:00+05:30`),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }))
+
   return [
     ...staticPages,
     ...categoryPages,
     ...productPages,
     ...marketingPages,
     ...locationPages,
+    ...guidePages,
   ]
 }

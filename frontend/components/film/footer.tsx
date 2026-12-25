@@ -92,7 +92,13 @@ export function FilmFooter() {
             <li>
               <Link href="/rentals" className={linkCls}>
                 <span className="label-mono mr-3 w-6 text-primary">→</span>
-                Rental guides
+                Rental pages
+              </Link>
+            </li>
+            <li>
+              <Link href="/guides" className={linkCls}>
+                <span className="label-mono mr-3 w-6 text-primary">?</span>
+                Guides
               </Link>
             </li>
           </ul>

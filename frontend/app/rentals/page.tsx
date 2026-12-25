@@ -67,6 +67,9 @@ export default function RentalsHubPage() {
           <div className="mt-8 flex flex-wrap gap-3">
             <CallButton />
           </div>
+          <p className="mt-6 text-sm text-muted-foreground">
+            Want help choosing? <Link href="/guides" className="text-primary underline-offset-4 hover:underline">Read our rental guides</Link>.
+          </p>
         </div>
       </section>
 

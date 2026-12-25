@@ -12,6 +12,7 @@ export default function robots(): MetadataRoute.Robots {
           "/",
           "/camera-rental-bangalore",
           "/rentals",
+          "/guides",
           "/rentals/",
           "/rental-equipment",
           "/cameras",
