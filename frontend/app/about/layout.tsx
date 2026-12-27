@@ -3,7 +3,7 @@ import { buildMetadata, withContact } from "@/lib/seo/metadata"
 
 // The page is a client component, so its metadata lives here.
 export const metadata = buildMetadata({
-  title: "About Book My DSLR – Camera Rental in Kalyan Nagar, Bangalore",
+  title: "About Book My DSLR: Camera Rental in Kalyan Nagar",
   description: withContact("Book My DSLR rents cameras, lenses, drones and filmmaking gear from Hennur Main Road, Kalyan Nagar, Bangalore. Open 8am–10pm."),
   path: "/about",
 })
