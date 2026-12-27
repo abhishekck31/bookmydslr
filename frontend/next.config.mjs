@@ -39,6 +39,8 @@ const nextConfig = {
       ...["cameras", "lenses", "accessories"].map((section) => permanent(`/${section}/:id`, "/product/:id")),
       // Was a 307 from a page-level redirect(); 19k impressions in Search Console.
       permanent("/products", "/rental-equipment"),
+      // /lenses ranks for lens searches (position 8 vs 38); one page instead of two.
+      permanent("/rentals/lens-rental-bangalore", "/lenses"),
       // Old-site URLs that 404 today.
       permanent("/our-services", "/services"),
       permanent("/contactus", "/contact"),

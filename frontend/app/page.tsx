@@ -2,7 +2,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { HomeSeoAccordion } from "@/components/homepage/home-seo-accordion"
 import { fetchProducts } from "@/lib/api"
-import { BRAND_SUFFIX, buildMetadata, fitTitle, withContact } from "@/lib/seo/metadata"
+import { BRAND_SUFFIX, buildMetadata, fitDescription, fitTitle, withContact } from "@/lib/seo/metadata"
 import { JsonLd } from "@/components/seo/json-ld"
 import {
   buildBreadcrumbSchema,
@@ -18,6 +18,8 @@ import { ContactSheet, FilmProductCard } from "@/components/film/product-card"
 import { CategoryStrip, ReviewsBlock, StepsGrid } from "@/components/film/sections"
 import { FilmAccordion } from "@/components/film/faq"
 import { Reveal } from "@/components/film/reveal"
+import { CallButton } from "@/components/seo/call-button"
+import { TrackedWhatsAppLink } from "@/components/seo/contact-links"
 
 export const revalidate = 300
 
@@ -30,12 +32,12 @@ export async function generateMetadata() {
   const rate = from ? formatINR(from) : null
   return buildMetadata({
     title: fitTitle(
-      rate && `Camera Rental Bangalore – DSLR on Rent from ${rate}/day${BRAND_SUFFIX}`,
       rate && `Camera Rental Bangalore from ${rate}/day${BRAND_SUFFIX}`,
-      `Camera Rental Bangalore – DSLR & Mirrorless on Rent${BRAND_SUFFIX}`,
+      `Camera Rental Bangalore – DSLR & Mirrorless${BRAND_SUFFIX}`,
     ),
-    description: withContact(
-      "Rent DSLR & mirrorless cameras, lenses, GoPro, drones and gimbals in Bangalore. Pickup in Kalyan Nagar, 8am–10pm, or delivery.",
+    description: fitDescription(
+      withContact(`Cameras on rent in Bangalore${rate ? ` from ${rate}/day` : ""}: DSLR, mirrorless, GoPro, drones, lenses. Kalyan Nagar, 8am–10pm, or delivery.`),
+      withContact(`Camera rental in Bangalore${rate ? ` from ${rate}/day` : ""}. Pickup in Kalyan Nagar or delivery.`),
     ),
     path: "/",
     keywords: [
@@ -69,8 +71,8 @@ function pickFeatured(products: Product[], limit = 8): Product[] {
 export default async function HomePage() {
   const products = await fetchProducts()
   const featured = pickFeatured(products)
-  const available = products.filter((p) => p.isAvailable && p.price > 0)
-  const fromPrice = available.length ? Math.min(...available.map((p) => getPricing(p).price)) : null
+  // Same "from" figure as the page title: the cheapest camera, so the two never disagree.
+  const cameraFrom = fromPrice(products.filter((p) => groupOf(p).key === "cameras"))
 
   return (
     <>
@@ -107,10 +109,11 @@ export default async function HomePage() {
                 </Link>
               </FilmButton>
               <FilmButton asChild size="lg" variant="secondary">
-                <a href={whatsappLink(DEFAULT_WHATSAPP_MESSAGE)} target="_blank" rel="noopener noreferrer">
+                <TrackedWhatsAppLink>
                   <WhatsAppIcon className="text-whatsapp" /> WhatsApp
-                </a>
+                </TrackedWhatsAppLink>
               </FilmButton>
+              <CallButton />
             </div>
             <dl className="mt-10 grid max-w-md grid-cols-2 border-t border-border pt-5">
               <div>
@@ -135,11 +138,11 @@ export default async function HomePage() {
             />
             <span className="label-mono absolute left-4 top-4 text-amber-400">▸ 14A</span>
             <span className="label-mono absolute right-4 top-4 text-white/80">Cinema rig</span>
-            {fromPrice !== null ? (
+            {cameraFrom !== null ? (
               <div className="absolute bottom-4 left-4 border border-border-strong bg-background/90 px-4 py-3 backdrop-blur">
-                <p className="label-mono text-muted-foreground">From</p>
+                <p className="label-mono text-muted-foreground">Cameras from</p>
                 <p className="price text-[26px] leading-tight text-primary">
-                  {formatINR(fromPrice)}
+                  {formatINR(cameraFrom)}
                   <span className="ml-1 text-sm font-normal text-muted-foreground">/ day</span>
                 </p>
               </div>
@@ -219,10 +222,11 @@ export default async function HomePage() {
             </h2>
             <div className="mt-8 flex flex-wrap gap-3">
               <FilmButton asChild size="lg" variant="whatsapp">
-                <a href={whatsappLink(DEFAULT_WHATSAPP_MESSAGE)} target="_blank" rel="noopener noreferrer">
+                <TrackedWhatsAppLink>
                   <WhatsAppIcon /> Book on WhatsApp
-                </a>
+                </TrackedWhatsAppLink>
               </FilmButton>
+              <CallButton />
               <FilmButton asChild size="lg" variant="secondary">
                 <Link href="/rental-equipment">
                   Browse gear <Arrow />
@@ -250,8 +254,28 @@ export default async function HomePage() {
         links={[
           {
             href: "/camera-rental-bangalore",
-            label: "Camera Rental Bangalore",
-            description: "Pickup, delivery and rental areas across Bangalore.",
+            label: "Camera Rental Near You",
+            description: "Delivery areas across Bangalore and how far each is from Kalyan Nagar.",
+          },
+          {
+            href: "/rentals/dslr-camera-rental-bangalore",
+            label: "DSLR Camera on Rent",
+            description: "Canon and Nikon DSLRs, many with lenses.",
+          },
+          {
+            href: "/lenses",
+            label: "Lens Rental",
+            description: "Sony, Canon and Nikon lenses with live day rates.",
+          },
+          {
+            href: "/rental-equipment/drones",
+            label: "Drone Rental",
+            description: "DJI drones, and what to check before you fly.",
+          },
+          {
+            href: "/rentals/camera-rental-price-bangalore",
+            label: "Camera Rental Prices",
+            description: "Live per-day price ranges by type of gear.",
           },
           {
             href: "/rentals/sony-camera-rental-bangalore",

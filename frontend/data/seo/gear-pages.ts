@@ -446,7 +446,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       DEPOSIT_FAQ,
     ],
     internalLinks: [
-      { href: "/rentals/lens-rental-bangalore", label: "All Lens Rentals", description: "Canon, Nikon, Sony and third-party lenses." },
+      { href: "/lenses", label: "All Lens Rentals", description: "Canon, Nikon, Sony and third-party lenses." },
       { href: "/rentals/sony-a7-iv-rental-bangalore", label: "Sony A7 IV Rental", description: "A full-frame body to pair with G Master glass." },
       { href: "/rentals/telephoto-lens-rental-bangalore", label: "Telephoto Lenses", description: "Long lenses for wildlife, birds and sports." },
     ],
@@ -1132,7 +1132,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       DEPOSIT_FAQ,
     ],
     internalLinks: [
-      { href: "/rentals/lens-rental-bangalore", label: "All Lens Rentals", description: "Every lens, from wide to telephoto." },
+      { href: "/lenses", label: "All Lens Rentals", description: "Every lens, from wide to telephoto." },
       { href: "/rentals/sony-a6700-rental-bangalore", label: "Sony A6700 Rental", description: "An APS-C body that adds reach to any lens." },
       { href: "/rental-equipment/tripods-sliders-supports", label: "Tripods and Monopods", description: "Support for heavy lenses." },
       { href: "/rentals/canon-eos-r7-r10-rental-bangalore", label: "Canon EOS R7 and R10", description: "Crop-sensor bodies that add reach." },
@@ -2210,7 +2210,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
     ],
     internalLinks: [
       { href: "/rentals/real-estate-photography-equipment-rental-bangalore", label: "Real Estate Photography Kit", description: "A full kit for property shoots." },
-      { href: "/rentals/lens-rental-bangalore", label: "All Lens Rentals", description: "Every lens we rent." },
+      { href: "/lenses", label: "All Lens Rentals", description: "Every lens we rent." },
       { href: "/rentals/portrait-lens-rental-bangalore", label: "Portrait Lenses", description: "The opposite end: 50mm and 85mm." },
     ],
   },

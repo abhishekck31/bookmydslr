@@ -14,9 +14,11 @@ import { buildMainCityFaqs, buildMainCitySections, pickProducts } from "@/lib/se
 
 export const revalidate = 300
 
-const pageTitle = "Camera on Rent in Bangalore – Pickup & Delivery by Area | Book My DSLR"
+// The home page answers "camera rental Bangalore"; this page answers "near me":
+// which areas we deliver to and how far each is from the pickup point.
+const pageTitle = `Camera Rental Near You: ${PUBLISHED_LOCALITIES.length} Bangalore Areas`
 const pageDescription = withContact(
-  `Camera on rent across Bangalore: collect in Kalyan Nagar or get delivery to ${PUBLISHED_LOCALITIES.length} areas, from HSR Layout to Whitefield.`,
+  `Find camera rental near you: pick your area for delivery, or collect in Kalyan Nagar (8am–10pm). ${PUBLISHED_LOCALITIES.length} areas, HSR Layout to Yelahanka.`,
 )
 
 const faqs = buildMainCityFaqs()
@@ -57,9 +59,9 @@ export default async function CameraRentalBangalorePage() {
 
       <LandingPageTemplate
         eyebrow="Rentals · Bangalore"
-        titleEmphasis="Bangalore"
+        titleEmphasis="Near You"
         heroMarker="Kalyan Nagar · 560043"
-        title="Camera Rental in Bangalore for Shoots That Need Real Gear Fast"
+        title="Camera Rental Near You, Anywhere in Bangalore"
         description={pageDescription}
         bullets={[
           "DSLR, mirrorless, cinema cameras, drones, and accessories",
@@ -74,7 +76,7 @@ export default async function CameraRentalBangalorePage() {
         internalLinks={[
           { href: "/rentals/dslr-camera-rental-bangalore", label: "DSLR Rental Bangalore", description: "Budget and professional DSLR rental options." },
           { href: "/rentals/mirrorless-camera-rental-bangalore", label: "Mirrorless Camera Rentals", description: "Creator and hybrid camera options for modern shoots." },
-          { href: "/rentals/lens-rental-bangalore", label: "Lens Rental Bangalore", description: "Match bodies with portrait, zoom, and wide-angle glass." },
+          { href: "/lenses", label: "Lens Rental Bangalore", description: "Match bodies with portrait, zoom, and wide-angle glass." },
           { href: "/camera-rental-bangalore/kalyan-nagar", label: "Kalyan Nagar Rentals", description: "Our pickup point is here, on Hennur Main Road." },
           { href: "/rentals/camera-rental-price-bangalore", label: "Camera Rental Prices", description: "Live per-day price ranges by type of gear." },
           { href: "/rentals", label: "All Rental Guides", description: "Pages for popular cameras and kits for every kind of shoot." },

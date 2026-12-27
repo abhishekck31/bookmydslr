@@ -288,7 +288,7 @@ export function popularRentals(l: Locality, facts: InventoryFacts): PopularRenta
     if (facts.cameraBrands.includes("Canon")) out.push({ label: `Canon camera on rent in ${n}`, href: "/rentals/canon-camera-rental-bangalore", note: "Canon bodies" })
     out.push({ label: `Cheap camera rent near ${n}`, href: "/rentals/cheap-dslr-rental-bangalore", note: "Budget picks" })
   }
-  if (g.lenses.count) out.push({ label: `Lens rental in ${n}`, href: "/rentals/lens-rental-bangalore", note: from(g.lenses) })
+  if (g.lenses.count) out.push({ label: `Lens rental in ${n}`, href: "/lenses", note: from(g.lenses) })
   if (g.action.count) out.push({ label: `GoPro / Insta360 on rent in ${n}`, href: g.action.href, note: from(g.action) })
   if (g.drones.count) out.push({ label: `Drone on rent near ${n}`, href: g.drones.href, note: from(g.drones) })
   if (g.gimbals.count) out.push({ label: `Gimbal rental in ${n}`, href: g.gimbals.href, note: from(g.gimbals) })

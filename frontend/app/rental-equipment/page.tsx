@@ -23,11 +23,13 @@ export async function generateMetadata() {
   const rate = from ? formatINR(from) : null
   return buildMetadata({
     title: fitTitle(
-      rate && `Camera & Shooting Equipment on Rent in Bangalore from ${rate}/day`,
+      `Camera Equipment Rental Bangalore: ${n} Items${BRAND_SUFFIX}`,
+      `Camera Equipment Rental Bangalore: ${n} Items`,
       rate && `Camera Equipment Rental Bangalore from ${rate}/day${BRAND_SUFFIX}`,
       "Camera Equipment Rental Bangalore | Book My DSLR",
     ),
     description: fitDescription(
+      withContact(`Cameras, lenses, drones, gimbals, lights and mics: all ${n} items we rent in Bangalore, with live day rates. Pickup or delivery.`),
       withContact(`All ${n} items we rent in Bangalore${rate ? `, from ${rate}/day` : ""}: cameras, lenses, drones, gimbals, lights, audio. Pickup or delivery.`),
       withContact(`${n} cameras, lenses, drones and more on rent in Bangalore${rate ? ` from ${rate}/day` : ""}. Pickup or delivery.`),
     ),

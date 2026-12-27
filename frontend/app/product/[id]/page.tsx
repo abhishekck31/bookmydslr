@@ -3,7 +3,7 @@ import { notFound } from "next/navigation"
 import { ProductDetail } from "@/components/film/product-detail"
 import { JsonLd } from "@/components/seo/json-ld"
 import { SeoContent } from "@/components/seo/seo-content"
-import { BRAND_SUFFIX, buildMetadata, fitDescription, fitTitle, shortProductName, withContact } from "@/lib/seo/metadata"
+import { BRAND_SUFFIX, buildMetadata, fitDescription, fitTitle, shortProductName, TITLE_MAX, withContact } from "@/lib/seo/metadata"
 import { formatINR, getPricing } from "@/lib/film"
 import {
   buildBreadcrumbSchema,
@@ -18,6 +18,17 @@ export const revalidate = 300
 export async function generateStaticParams() {
   if (process.env.STATIC_EXPORT !== "1") return []
   return (await fetchProducts()).map((p) => ({ id: p.id }))
+}
+
+/** First words of `text` that fit in `max` characters, without a trailing comma or dash. */
+function clipWords(text: string, max: number): string {
+  if (text.length <= max) return text
+  const cut = text.slice(0, max + 1)
+  const atWord = cut
+    .slice(0, cut.lastIndexOf(" "))
+    .replace(/(\s+(for|with|and|the|of|to|in|&))+$/i, "")
+    .replace(/[\s,–(-]+$/, "")
+  return atWord || text.slice(0, max)
 }
 
 export async function generateMetadata({
@@ -50,6 +61,8 @@ export async function generateMetadata({
       rate && `${short} on Rent in Bangalore – ${rate}/day${BRAND_SUFFIX}`,
       rate && `${short} on Rent – ${rate}/day${BRAND_SUFFIX}`,
       rate && `${short} Rent ${rate}/day`,
+      // Long admin names: cut at a word so the price still shows, no "…".
+      rate && `${clipWords(short, TITLE_MAX - ` – ${rate}/day`.length)} – ${rate}/day`,
       `${short} Rental Bangalore${BRAND_SUFFIX}`,
       short,
     ),

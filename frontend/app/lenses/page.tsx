@@ -23,11 +23,12 @@ export async function generateMetadata() {
   const rate = from ? formatINR(from) : null
   return buildMetadata({
     title: fitTitle(
-      rate && `Camera Lens on Rent in Bangalore from ${rate}/day${BRAND_SUFFIX}`,
       rate && `Lens Rental Bangalore from ${rate}/day${BRAND_SUFFIX}`,
+      rate && `Camera Lens on Rent in Bangalore from ${rate}/day`,
       "Lens Rental Bangalore | Book My DSLR",
     ),
     description: fitDescription(
+      withContact(`${n} lenses on rent in Bangalore${rate ? ` from ${rate}/day` : ""}: Sony G Master, Canon EF and RF, Nikon, Sigma, Tamron. Pickup or delivery.`),
       withContact(`Rent camera lenses in Bangalore${rate ? ` from ${rate}/day` : ""}: ${n} Canon, Sony and Nikon primes and zooms. Pickup in Kalyan Nagar or delivery.`),
       withContact(`Rent camera lenses in Bangalore${rate ? ` from ${rate}/day` : ""}: Canon, Sony and Nikon mounts. Pickup or delivery.`),
     ),
@@ -75,7 +76,13 @@ export default async function LensesPage() {
           audience: "wedding teams, portrait photographers, creators, and filmmakers",
         })}
         faqs={faqs}
-        links={buildCategoryLinks({ id: "lens", name: "Lenses", slug: "lenses" })}
+        links={[
+          { href: "/rentals/sony-g-master-lens-rental-bangalore", label: "Sony G Master Lenses", description: "Sony's top zooms and primes." },
+          { href: "/rentals/portrait-lens-rental-bangalore", label: "Portrait Lenses", description: "85mm and 50mm lenses for every mount." },
+          { href: "/rentals/wide-angle-lens-rental-bangalore", label: "Wide Angle Lenses", description: "For interiors, real estate and landscapes." },
+          { href: "/rentals/telephoto-lens-rental-bangalore", label: "Telephoto Lenses", description: "For wildlife, birds and sports." },
+          ...buildCategoryLinks({ id: "lens", name: "Lenses", slug: "lenses" }),
+        ]}
       />
     </>
   )

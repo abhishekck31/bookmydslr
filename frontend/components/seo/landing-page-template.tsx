@@ -6,8 +6,8 @@ import { Arrow, FilmButton, FrameLabel, FrameSection, WhatsAppIcon } from "@/com
 import { ContactSheet, FilmProductCard } from "@/components/film/product-card"
 import { ReviewsBlock, StepsGrid } from "@/components/film/sections"
 import { Reveal } from "@/components/film/reveal"
-import { DEFAULT_WHATSAPP_MESSAGE, whatsappLink } from "@/lib/film"
 import { CallButton } from "@/components/seo/call-button"
+import { TrackedWhatsAppLink } from "@/components/seo/contact-links"
 
 interface LandingPageTemplateProps {
   title: string
@@ -74,9 +74,9 @@ export function LandingPageTemplate({
                 </Link>
               </FilmButton>
               <FilmButton asChild size="lg" variant="secondary">
-                <a href={whatsappLink(DEFAULT_WHATSAPP_MESSAGE)} target="_blank" rel="noopener noreferrer">
+                <TrackedWhatsAppLink>
                   <WhatsAppIcon className="text-whatsapp" /> WhatsApp
-                </a>
+                </TrackedWhatsAppLink>
               </FilmButton>
               <CallButton />
             </div>

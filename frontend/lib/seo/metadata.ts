@@ -91,7 +91,8 @@ export function buildMetadata({
 /* Titles & descriptions                                             */
 /* ---------------------------------------------------------------- */
 
-export const TITLE_MAX = 70
+// Google shows about 60 characters of a title on mobile; longer ones are cut.
+export const TITLE_MAX = 60
 export const BRAND_SUFFIX = " | Book My DSLR"
 
 /** First candidate that fits in TITLE_MAX characters; otherwise the last one, truncated. */

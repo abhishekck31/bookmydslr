@@ -23,12 +23,12 @@ export async function generateMetadata() {
   const rate = from ? formatINR(from) : null
   return buildMetadata({
     title: fitTitle(
-      rate && `DSLR & Mirrorless Camera on Rent in Bangalore from ${rate}/day`,
-      rate && `DSLR Camera on Rent in Bangalore from ${rate}/day${BRAND_SUFFIX}`,
-      rate && `Camera on Rent in Bangalore from ${rate}/day${BRAND_SUFFIX}`,
-      "DSLR & Mirrorless Camera Rental Bangalore | Book My DSLR",
+      rate && `All Cameras on Rent in Bangalore from ${rate}/day${BRAND_SUFFIX}`,
+      rate && `Sony, Canon & Nikon Cameras on Rent from ${rate}/day`,
+      "Cameras on Rent in Bangalore | Book My DSLR",
     ),
     description: fitDescription(
+      withContact(`All ${n} cameras we rent, in one list${rate ? `, from ${rate}/day` : ""}: Sony, Canon, Nikon, DJI and GoPro, with live availability. Pickup or delivery.`),
       withContact(`Rent DSLR, mirrorless and cinema cameras in Bangalore${rate ? ` from ${rate}/day` : ""}: ${n} Canon, Sony and Nikon bodies. Pickup in Kalyan Nagar or delivery.`),
       withContact(`Rent DSLR & mirrorless cameras in Bangalore${rate ? ` from ${rate}/day` : ""}. Canon, Sony, Nikon. Pickup or delivery.`),
     ),
@@ -76,7 +76,12 @@ export default async function CamerasPage() {
           audience: "creators, wedding teams, photographers, filmmakers, and students",
         })}
         faqs={faqs}
-        links={buildCategoryLinks({ id: "camera", name: "Cameras", slug: "cameras" })}
+        links={[
+          { href: "/rentals/dslr-camera-rental-bangalore", label: "DSLR Camera on Rent", description: "Canon and Nikon DSLRs, many with lenses." },
+          { href: "/rentals/mirrorless-camera-rental-bangalore", label: "Mirrorless Cameras", description: "Sony, Canon and Nikon mirrorless bodies." },
+          { href: "/guides/dslr-vs-mirrorless-for-renters", label: "DSLR or Mirrorless?", description: "Which type to rent for your shoot." },
+          ...buildCategoryLinks({ id: "camera", name: "Cameras", slug: "cameras" }),
+        ]}
       />
     </>
   )
