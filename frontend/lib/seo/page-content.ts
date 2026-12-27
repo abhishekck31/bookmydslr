@@ -242,10 +242,29 @@ export function buildProductFaqs(product: Product): FAQItem[] {
   ]
 }
 
+/** Rental pages and guides that answer the searches each category gets. */
+const CATEGORY_LINKS: Record<string, InternalLink[]> = {
+  "gopro-insta360": [
+    { href: "/rentals/gopro-rental-bangalore", label: "GoPro Rental Bangalore", description: "GoPro action cameras on rent, by the day." },
+    { href: "/rentals/insta360-rental-bangalore", label: "Insta360 Rental Bangalore", description: "360 and action cameras from Insta360 on rent." },
+    { href: "/rentals/dji-osmo-pocket-rental-bangalore", label: "DJI Osmo Pocket Rental", description: "Pocket gimbal cameras for vlogs and travel." },
+    { href: "/guides/osmo-pocket-3-vs-gopro", label: "Osmo Pocket 3 vs GoPro", description: "Which one to rent for your trip or shoot." },
+  ],
+  "gimbals-mobile-gimbals": [
+    { href: "/rentals/camera-gimbal-rental-bangalore", label: "Camera Gimbal Rental", description: "Gimbals for DSLR and mirrorless cameras." },
+    { href: "/rentals/mobile-gimbal-rental-bangalore", label: "Mobile Gimbal Rental", description: "Phone gimbals for reels and vlogs." },
+    { href: "/guides/choosing-a-gimbal-for-your-camera", label: "Choosing a Gimbal", description: "Match the gimbal to your camera and lens." },
+  ],
+  drones: [
+    { href: "/rentals/dji-mini-4-pro-rental-bangalore", label: "DJI Mini 4 Pro Rental", description: "A light drone for travel and event aerials." },
+  ],
+}
+
 export function buildCategoryLinks(category?: Category): InternalLink[] {
   const label = category?.name ?? "Rental Equipment"
 
   return [
+    ...((category && CATEGORY_LINKS[category.slug]) || []),
     { href: "/camera-rental-bangalore", label: "Camera Rental Bangalore", description: "Pickup, delivery and rental areas across Bangalore." },
     { href: "/rental-equipment", label: "All Rental Equipment", description: `Go beyond ${label} and browse the full inventory.` },
     { href: "/contact", label: "Need a Custom Kit?", description: `Call or WhatsApp ${PHONE} and we'll put a kit together.` },

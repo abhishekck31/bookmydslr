@@ -45,6 +45,8 @@ export interface Locality {
   focus?: InventoryGroupKey[]
   /** Extra locality-specific FAQs, on top of the generated ones. */
   faqs?: LocalityFaq[]
+  /** Replaces the generated pickup/delivery phrase in the meta description. Facts only. */
+  pickupLine?: string
 }
 
 const DEFAULT_FOCUS: InventoryGroupKey[] = ["cameras", "lenses", "gimbals", "audio"]
@@ -63,6 +65,7 @@ const PUBLISHED: Locality[] = [
     nearby: ["HRBR Layout", "HBR Layout", "Kammanahalli", "Banaswadi", "Hennur", "Horamavu"],
     about:
       "Kalyan Nagar is a residential and commercial area in North-East Bangalore, along Hennur Main Road and the Outer Ring Road. Book My DSLR's pickup point is here, on Hennur Main Road.",
+    pickupLine: "Pickup right here on Hennur Main Road",
     focus: ["cameras", "lenses", "lighting", "audio"],
     faqs: [
       {
@@ -132,6 +135,7 @@ const PUBLISHED: Locality[] = [
     nearby: ["Kalyan Nagar", "HBR Layout", "Thanisandra", "Kothanur", "Horamavu"],
     about:
       "Hennur stretches along Hennur Main Road in North-East Bangalore, from Kalyan Nagar out towards Kothanur and Bagalur. Our pickup point is on Hennur Main Road.",
+    pickupLine: "Pickup on Hennur Main Road or delivery from ₹200",
   },
   {
     name: "Hebbal",

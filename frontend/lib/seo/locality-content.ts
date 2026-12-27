@@ -204,6 +204,7 @@ export function localitySeoTitle(l: Locality, facts?: InventoryFacts | null): st
   return fitTitle(
     rate && `Camera Rental in ${n}, Bangalore – from ${rate}/day${BRAND_SUFFIX}`,
     rate && `Camera Rental ${n}, Bangalore from ${rate}/day${BRAND_SUFFIX}`,
+    rate && `Camera Rental ${n} from ${rate}/day${BRAND_SUFFIX}`,
     `Camera & DSLR Rental in ${n}, Bangalore${BRAND_SUFFIX}`,
     `Camera Rental in ${n}, Bangalore${BRAND_SUFFIX}`,
     `Camera Rental ${n}${BRAND_SUFFIX}`,
@@ -213,12 +214,12 @@ export function localitySeoTitle(l: Locality, facts?: InventoryFacts | null): st
 export function localityMetaDescription(l: Locality, facts: InventoryFacts | null): string {
   const min = facts ? fromPrice(facts.groups.cameras.products) : null
   const from = min ? ` from ${formatINR(min)}/day` : ""
-  const how =
-    l.proximity === "pickup"
+  const how = l.pickupLine ??
+    (l.proximity === "pickup"
       ? "Pickup right here"
       : l.proximity === "outskirts"
         ? "Pickup in Kalyan Nagar; delivery on request"
-        : `Pickup in Kalyan Nagar or delivery from ${formatINR(DELIVERY_FROM)}`
+        : `Pickup in Kalyan Nagar or delivery from ${formatINR(DELIVERY_FROM)}`)
   return fitDescription(
     withContact(`Camera on rent in ${l.name}: DSLR & mirrorless${from}, lenses, GoPro, drones. ${how}.`),
     withContact(`Camera on rent in ${l.name}: DSLR & mirrorless${from}, lenses, drones. ${how}.`),
