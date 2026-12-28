@@ -10,7 +10,8 @@ import {
   buildFaqSchema,
   buildProductSchema,
 } from "@/lib/seo/schema"
-import { buildCategoryLinks, buildProductFaqs, buildProductSections } from "@/lib/seo/page-content"
+import { buildCategoryLinks, buildProductFaqs, buildProductSections, matchesProductFilter } from "@/lib/seo/page-content"
+import { marketingLandingPages } from "@/data/seo/landing-pages"
 
 export const revalidate = 300
 
@@ -123,7 +124,14 @@ export default async function ProductDetailPage({
           intro={`Rates, pickup and delivery, and what to pair with the ${product.name}.`}
           sections={buildProductSections(product)}
           faqs={faqs}
-          links={buildCategoryLinks(product.category)}
+          links={[
+            // The model page for this exact camera or lens, when there is one.
+            ...marketingLandingPages
+              .filter((page) => page.kind === "gear" && page.filter && matchesProductFilter(product, page.filter))
+              .slice(0, 2)
+              .map((page) => ({ href: `/rentals/${page.slug}`, label: page.h1, description: page.description })),
+            ...buildCategoryLinks(product.category),
+          ].filter((link, i, all) => all.findIndex((l) => l.href === link.href) === i)}
         />
       </>
     )
