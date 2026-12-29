@@ -41,7 +41,7 @@ A comprehensive Next.js-based camera and photography equipment rental platform b
 ### Development Tools
 - **Package Manager**: npm
 - **Code Quality**: ESLint + TypeScript
-- **Deployment**: Vercel-ready
+- **Deployment**: Cloudflare Workers (static export)
 
 ## 📁 Project Structure
 
@@ -364,10 +364,10 @@ npx prisma db seed     # Seed database
 
 ## 📦 Deployment
 
-### Vercel (Recommended)
-1. Connect repository to Vercel
-2. Set environment variables in Vercel dashboard
-3. Deploy automatically on push to main
+### Cloudflare (current)
+1. The `bookmydslr` Worker builds from this repo's `main` branch (Settings > Builds), deploy command `npx wrangler deploy`, root `/`
+2. `wrangler.jsonc` runs `node frontend/scripts/build-static.mjs` and serves `frontend/out`
+3. Every push to `main` starts a build. If none starts, check Settings > Builds for a "disconnected from your Git account" notice and reconnect GitHub there
 
 ### Manual Deployment
 1. Build the application: `npm run build`
