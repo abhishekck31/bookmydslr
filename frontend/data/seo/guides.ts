@@ -474,6 +474,82 @@ export const guides: GuideConfig[] = [
       { href: "/rentals/sony-fx3-rental-bangalore", label: "Sony FX3 Rental", description: "A popular gimbal camera." },
     ],
   },
+  {
+    slug: "drone-rules-bangalore-for-renters",
+    addedOn: "2027-01-02",
+    title: "Drone Rules in Bangalore: A Guide for Renters",
+    description:
+      "Where you can fly a rented drone in Bangalore, which zones need permission, and when a remote pilot licence is needed, from India's Drone Rules, 2021.",
+    h1: "Drone Rules in Bangalore for Renters",
+    intro:
+      "Renting a drone for a trip, a wedding or a property shoot? Here is what India's Drone Rules, 2021 say about where you can fly and who needs a licence, in plain words. Rules can change, so always check DGCA's Digital Sky platform before you fly.",
+    rentHref: "/rental-equipment/drones",
+    rentLabel: "See drones on rent",
+    sections: [
+      {
+        title: "Check the airspace map first",
+        paragraphs: [
+          "The Ministry of Civil Aviation's airspace map on DGCA's Digital Sky platform splits India into green, yellow and red zones. It is free to use and needs no login. Look up the exact spot you plan to fly from before the shoot, because zones can change and Bangalore has airports and other restricted areas.",
+        ],
+        bullets: [
+          "Green zone: no permission is needed to fly, up to 400 feet, or up to 200 feet in the area 8 to 12 km from an operational airport's perimeter",
+          "Yellow zone: you need permission from the air traffic control authority for that area",
+          "Red zone: a no-drone zone, where flying needs approval from the Central Government",
+        ],
+      },
+      {
+        title: "Drone categories by weight",
+        bullets: [
+          "Nano: 250 grams or less",
+          "Micro: more than 250 grams, up to 2 kg",
+          "Small: more than 2 kg, up to 25 kg",
+        ],
+        paragraphs: [
+          "The DJI Mini 4 Pro weighs under 250 g, so it's a nano drone. The DJI Phantom 4 weighs well over 250 g, so it's in the micro category.",
+        ],
+      },
+      {
+        title: "Do you need a remote pilot licence?",
+        paragraphs: [
+          "Under the Drone Rules, 2021, no remote pilot licence is needed to fly a nano drone, or a micro drone for non-commercial use. If you fly a micro or larger drone for paid or business work, the rules require a remote pilot licence from a DGCA-authorised drone school.",
+          "If your shoot is for a client, check what your drone and your work need on Digital Sky before the shoot day.",
+        ],
+      },
+      {
+        title: "Good habits on the day",
+        bullets: [
+          "Check the zone again on the day you fly, at the exact spot",
+          "Keep the drone in sight and away from crowds",
+          "Ask the venue or property owner before you fly over their space",
+          "Charge every battery the night before",
+        ],
+        paragraphs: [],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I fly a drone anywhere in Bangalore?",
+        answer: "No. Some areas, such as the zones around airports, are yellow or red on DGCA's Digital Sky airspace map and need permission. Check the map for your exact location before you fly.",
+      },
+      {
+        question: "Do I need a licence to fly the DJI Mini 4 Pro?",
+        answer: "It weighs under 250 g, which makes it a nano drone, and the Drone Rules, 2021 say nano drones don't need a remote pilot licence. You still have to follow the zone rules on the airspace map.",
+      },
+      {
+        question: "What is the highest I can fly in a green zone?",
+        answer: "Up to 400 feet, or up to 200 feet in the area 8 to 12 km from an operational airport's perimeter.",
+      },
+      {
+        question: "Which drone should I rent for a first flight?",
+        answer: `A light drone with obstacle sensing, such as the DJI Mini 4 Pro, is easiest to learn on. Call ${PHONE} and tell us what you're shooting.`,
+      },
+    ],
+    internalLinks: [
+      { href: "/rentals/dji-mini-4-pro-rental-bangalore", label: "DJI Mini 4 Pro Rental", description: "A light drone for travel and event aerials." },
+      { href: "/rental-equipment/drones", label: "All Drones", description: "Every drone we rent, with daily rates." },
+      { href: "/rentals/real-estate-photography-equipment-rental-bangalore", label: "Real Estate Photography", description: "Cameras, lenses and drones for property shoots." },
+    ],
+  },
 ]
 
 {

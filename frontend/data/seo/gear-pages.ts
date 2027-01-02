@@ -446,6 +446,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       DEPOSIT_FAQ,
     ],
     internalLinks: [
+      { href: "/rentals/35mm-lens-rental-bangalore", label: "35mm Lens Rental", description: "The everyday lens for travel, street and weddings." },
       { href: "/lenses", label: "All Lens Rentals", description: "Canon, Nikon, Sony and third-party lenses." },
       { href: "/rentals/sony-a7-iv-rental-bangalore", label: "Sony A7 IV Rental", description: "A full-frame body to pair with G Master glass." },
       { href: "/rentals/telephoto-lens-rental-bangalore", label: "Telephoto Lenses", description: "Long lenses for wildlife, birds and sports." },
@@ -1379,10 +1380,10 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
     slug: "event-videography-equipment-rental-bangalore",
     kind: "use-case",
     addedOn: "2026-12-20",
-    title: "Event Videography Equipment Rental Bangalore",
+    title: "Camcorder & Event Video Gear Rental Bangalore | Book My DSLR",
     description:
       "Rent event video gear in Bangalore: Canon XA40, Sony NX200 and Panasonic camcorders, tripods, wireless mics, intercoms and video transmitters.",
-    h1: "Event Videography Equipment Rental in Bangalore",
+    h1: "Camcorder Rental in Bangalore",
     intro:
       "Conferences, college fests, corporate events and stage shows need cameras that record for hours with a long zoom. Rent professional camcorders and the audio, support and communication gear that goes with them.",
     primaryKeyword: "camera rental for corporate event",
@@ -2154,6 +2155,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       DEPOSIT_FAQ,
     ],
     internalLinks: [
+      { href: "/guides/drone-rules-bangalore-for-renters", label: "Drone Rules for Renters", description: "Where you can fly in Bangalore and what needs permission." },
       { href: "/rental-equipment/drones", label: "All Drones", description: "Every drone we rent, with live rates." },
       { href: "/rentals/real-estate-photography-equipment-rental-bangalore", label: "Real Estate Photography Kit", description: "Wide lenses, 360 cameras and aerials." },
       { href: "/rentals/pre-wedding-shoot-camera-rental-bangalore", label: "Pre-Wedding Shoot Kit", description: "Cameras, lenses and a drone for couples." },
@@ -2263,6 +2265,7 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       DEPOSIT_FAQ,
     ],
     internalLinks: [
+      { href: "/rentals/35mm-lens-rental-bangalore", label: "35mm Lens Rental", description: "The everyday lens for travel, street and weddings." },
       { href: "/rentals/pre-wedding-shoot-camera-rental-bangalore", label: "Pre-Wedding Shoot Kit", description: "Bodies, portrait lenses and a reflector." },
       { href: "/rentals/sony-g-master-lens-rental-bangalore", label: "Sony G Master Lenses", description: "Including the 85mm f/1.4 GM." },
       { href: "/rentals/wide-angle-lens-rental-bangalore", label: "Wide Angle Lenses", description: "For interiors, landscapes and groups." },
@@ -3168,6 +3171,73 @@ export const gearLandingPages: MarketingLandingPageConfig[] = [
       { href: "/rentals/canon-1500d-rental-bangalore", label: "Canon 1500D Rental", description: "Low-cost beginner Canon DSLRs." },
       { href: "/rentals/nikon-d5600-rental-bangalore", label: "Nikon D5600 Rental", description: "An easy dual-lens kit." },
       { href: "/rentals/portable-flash-rental-bangalore", label: "Camera Flash Rental", description: "Speedlights for indoor halls." },
+    ],
+  },
+  {
+    slug: "35mm-lens-rental-bangalore",
+    kind: "gear",
+    addedOn: "2027-01-02",
+    title: "35mm Lens Rental Bangalore for Sony | Book My DSLR",
+    description:
+      "Rent a 35mm lens for Sony E-mount in Bangalore: Sony FE 35mm f/1.4 GM, Sigma and Samyang 35mm f/1.4, or the light Tamron 35mm f/2.8.",
+    h1: "35mm Lens Rental in Bangalore",
+    intro:
+      "A 35mm lens sees roughly what your eyes see, which makes it the everyday lens for street, travel, weddings and documentary work. Rent one for your Sony E-mount camera, from the Sony FE 35mm f/1.4 GM to the small Tamron 35mm f/2.8.",
+    primaryKeyword: "35mm lens rental Bangalore",
+    keywordVariants: ["sony 35mm f1.4 gm rent", "35mm lens on rent", "sigma 35mm rent"],
+    heroBullets: [
+      "Sony FE 35mm f/1.4 GM, Sigma and Samyang 35mm f/1.4",
+      "Tamron 35mm f/2.8 when size and weight matter",
+      "All fit Sony E-mount cameras",
+    ],
+    filter: { nameIncludes: ["35mm f/1.4", "35mm f/2.8"], nameExcludes: ["16-35", "16–35"] },
+    alsoShow: { nameIncludes: ["a7m4 full-frame", "a7 iii (full", "a7s iii", "alpha a6700", "zv-e10", "rs3 gimbal"] },
+    sections: [
+      {
+        title: "Why 35mm",
+        paragraphs: [
+          "At 35mm you can stand close to people and still show where they are, so a wedding couple, a street scene or a cafe interview keeps its background. It's wide enough for small rooms and tight enough that faces don't stretch at the edges of the frame.",
+          "An f/1.4 lens also lets in a lot of light, so you can keep shooting in dim halls and evening streets, and blur the background when you want the subject to stand out.",
+        ],
+      },
+      {
+        title: "Which 35mm to rent",
+        bullets: [
+          "Sony FE 35mm f/1.4 GM: Sony's own G Master, fast autofocus and very sharp, the pick for paid work",
+          "Sigma 35mm f/1.4: a heavier, well-proven lens for the same kind of shoots",
+          "Samyang 35mm f/1.4 AF II: a lighter f/1.4 for long days",
+          "Tamron 35mm f/2.8: small and light for travel and walkaround shooting",
+        ],
+        paragraphs: [],
+      },
+      {
+        title: "On a crop-sensor Sony",
+        paragraphs: [
+          "On an APS-C body such as the a6700 or ZV-E10, a 35mm lens frames like about 50mm on full frame. That makes it a natural portrait and vlog-talking-head lens on those cameras.",
+        ],
+      },
+      bookingSection("35mm lens"),
+    ],
+    faqs: [
+      priceFaq("35mm lens"),
+      {
+        question: "Will these lenses fit my Canon or Nikon camera?",
+        answer: "These 35mm lenses are for Sony E-mount. If you shoot Canon or Nikon, tell us your camera and we'll suggest a lens that fits.",
+      },
+      {
+        question: "Is 35mm good for weddings?",
+        answer: "Yes. Many wedding shooters keep a 35mm on one body for candid moments and groups, and an 85mm on another for close portraits.",
+      },
+      {
+        question: "Can I rent a 35mm lens with a camera?",
+        answer: "Yes. Add a Sony body from the list on this page and we'll check both are free for your dates.",
+      },
+      DEPOSIT_FAQ,
+    ],
+    internalLinks: [
+      { href: "/rentals/portrait-lens-rental-bangalore", label: "Portrait Lens Rental", description: "50mm and 85mm lenses for close portraits." },
+      { href: "/rentals/sony-g-master-lens-rental-bangalore", label: "Sony G Master Lenses", description: "Sony's top lenses, zooms and primes." },
+      { href: "/rentals/wedding-camera-rental-bangalore", label: "Wedding Camera Kit", description: "Bodies, lenses and lights for wedding days." },
     ],
   },
 ]

@@ -257,6 +257,7 @@ const CATEGORY_LINKS: Record<string, InternalLink[]> = {
   ],
   drones: [
     { href: "/rentals/dji-mini-4-pro-rental-bangalore", label: "DJI Mini 4 Pro Rental", description: "A light drone for travel and event aerials." },
+    { href: "/guides/drone-rules-bangalore-for-renters", label: "Drone Rules for Renters", description: "Where you can fly in Bangalore and what needs permission." },
   ],
 }
 
